@@ -1,0 +1,36 @@
+name: Publish store listing
+
+# Ручной запуск: заливает тексты и графику листинга из androidApp/src/main/play без новой сборки.
+on:
+  workflow_dispatch:
+
+jobs:
+  listing:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - name: Write Play service account credentials
+        run: echo '${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}' > androidApp/play-service-account.json
+
+      - name: Restore upload keystore
+        run: echo '${{ secrets.RELEASE_KEYSTORE_BASE64 }}' | base64 -d > release-key.keystore
+
+      - name: Publish listing
+        env:
+          RELEASE_STORE_PASSWORD: ${{ secrets.RELEASE_STORE_PASSWORD }}
+          RELEASE_KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
+          RELEASE_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
+        run: chmod +x gradlew && ./gradlew :androidApp:publishListing
+
+      - name: Clean up credentials
+        if: always()
+        run: rm -f androidApp/play-service-account.json release-key.keystore
