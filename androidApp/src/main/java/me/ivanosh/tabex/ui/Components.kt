@@ -24,16 +24,23 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TimePicker
 import androidx.compose.material3.rememberTimePickerState
+import androidx.annotation.StringRes
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import me.ivanosh.tabex.domain.Advice
+import me.ivanosh.tabex.R
 import me.ivanosh.tabex.domain.AdviceLevel
+import me.ivanosh.tabex.domain.DayPlan
+import me.ivanosh.tabex.domain.Phase
+import me.ivanosh.tabex.domain.SmokingStage
+import me.ivanosh.tabex.domain.TabexGuide
+import me.ivanosh.tabex.domain.TabexSchedule
 import kotlinx.datetime.LocalTime
 
 /** Ряд кружков-таблеток, как на блистере: заполненные — принятые. */
@@ -54,8 +61,8 @@ fun PillDots(taken: Int, total: Int, modifier: Modifier = Modifier, size: Dp = 1
 }
 
 @Composable
-fun AdviceCard(advice: Advice, modifier: Modifier = Modifier) {
-    val colors = when (advice.level) {
+fun AdviceCard(title: String, text: String, level: AdviceLevel, modifier: Modifier = Modifier) {
+    val colors = when (level) {
         AdviceLevel.Info -> CardDefaults.cardColors(
             containerColor = MaterialTheme.colorScheme.secondaryContainer,
         )
@@ -68,8 +75,8 @@ fun AdviceCard(advice: Advice, modifier: Modifier = Modifier) {
     }
     Card(modifier.fillMaxWidth(), colors = colors) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            Text(advice.title, style = MaterialTheme.typography.titleMedium)
-            Text(advice.text, style = MaterialTheme.typography.bodyMedium)
+            Text(title, style = MaterialTheme.typography.titleMedium)
+            Text(text, style = MaterialTheme.typography.bodyMedium)
         }
     }
 }
@@ -89,7 +96,7 @@ fun Stepper(label: String, value: Int, range: IntRange, onChange: (Int) -> Unit)
             textAlign = TextAlign.Center,
         )
         FilledTonalIconButton(onClick = { onChange(value + 1) }, enabled = value < range.last) {
-            Icon(Icons.Default.Add, contentDescription = "Больше")
+            Icon(Icons.Default.Add, contentDescription = stringResource(R.string.more))
         }
     }
 }
@@ -118,9 +125,9 @@ fun TimePickerDialog(
             }
         },
         confirmButton = {
-            TextButton(onClick = { onConfirm(picked) }, enabled = error == null) { Text("Готово") }
+            TextButton(onClick = { onConfirm(picked) }, enabled = error == null) { Text(stringResource(R.string.done)) }
         },
-        dismissButton = { TextButton(onClick = onDismiss) { Text("Отмена") } },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.cancel)) } },
     )
 }
 
@@ -135,6 +142,53 @@ fun ConfirmDialog(title: String, text: String, confirm: String, onConfirm: () ->
                 Text(confirm, color = MaterialTheme.colorScheme.error)
             }
         },
-        dismissButton = { TextButton(onClick = onDismiss) { Text("Отмена") } },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.cancel)) } },
     )
+}
+
+@get:StringRes
+val Phase.descriptionRes: Int
+    get() = when (this) {
+        Phase.First -> R.string.phase_first
+        Phase.Second -> R.string.phase_second
+        Phase.Third -> R.string.phase_third
+        Phase.Fourth -> R.string.phase_fourth
+        Phase.Fifth -> R.string.phase_fifth
+    }
+
+@get:StringRes
+val Phase.tipRes: Int
+    get() = when (this) {
+        Phase.First -> R.string.phase_tip_first
+        Phase.Second -> R.string.phase_tip_second
+        Phase.Third -> R.string.phase_tip_third
+        Phase.Fourth -> R.string.phase_tip_fourth
+        Phase.Fifth -> R.string.phase_tip_fifth
+    }
+
+@Composable
+fun dayPlanDescription(plan: DayPlan): String =
+    if (plan.day == TabexSchedule.COURSE_DAYS) {
+        stringResource(R.string.phase_last_day)
+    } else {
+        stringResource(plan.phase.descriptionRes)
+    }
+
+@Composable
+fun SmokingAdviceCard(day: Int) {
+    val stage = TabexGuide.smokingStage(day)
+    val (title, text) = when (stage) {
+        SmokingStage.ReduceAllowed -> stringResource(R.string.smoking_reduce_title) to stringResource(
+            R.string.smoking_reduce_text,
+            TabexSchedule.QUIT_SMOKING_DEADLINE_DAY,
+            TabexGuide.daysUntilQuitDeadline(day),
+        )
+        SmokingStage.QuitTomorrow ->
+            stringResource(R.string.smoking_tomorrow_title) to stringResource(R.string.smoking_tomorrow_text)
+        SmokingStage.QuitToday ->
+            stringResource(R.string.smoking_today_title) to stringResource(R.string.smoking_today_text)
+        SmokingStage.NoSmoking ->
+            stringResource(R.string.smoking_none_title) to stringResource(R.string.smoking_none_text)
+    }
+    AdviceCard(title, text, stage.level)
 }

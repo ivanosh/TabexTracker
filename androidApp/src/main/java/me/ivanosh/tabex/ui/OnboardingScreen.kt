@@ -26,8 +26,9 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import me.ivanosh.tabex.domain.TabexGuide
+import me.ivanosh.tabex.R
 import me.ivanosh.tabex.domain.TabexSchedule
 import kotlinx.datetime.Clock
 import kotlinx.datetime.Instant
@@ -50,48 +51,48 @@ fun OnboardingScreen(onStart: (currentDay: Int, takenToday: Int, lastTakenAt: In
                 .padding(20.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
-            Text("Табекс", style = MaterialTheme.typography.displaySmall)
+            Text(stringResource(R.string.app_name), style = MaterialTheme.typography.displaySmall)
             Text(
-                "Помощник по курсу: напомнит о каждой таблетке и подстроит график под фактическое время приёма.",
+                stringResource(R.string.onboarding_subtitle),
                 style = MaterialTheme.typography.bodyLarge,
             )
             Card(Modifier.fillMaxWidth()) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                    Text("Курс в двух словах", style = MaterialTheme.typography.titleMedium)
-                    Text("• 25 дней, 100 таблеток")
-                    Text("• Первые дни — таблетка каждые 2 часа, затем реже")
-                    Text("• Курить можно первые дни, бросить — не позднее 5-го дня")
+                    Text(stringResource(R.string.onboarding_summary_title), style = MaterialTheme.typography.titleMedium)
+                    Text(stringResource(R.string.onboarding_summary_1))
+                    Text(stringResource(R.string.onboarding_summary_2))
+                    Text(stringResource(R.string.onboarding_summary_3))
                 }
             }
 
-            Text("С чего начинаем?", style = MaterialTheme.typography.titleMedium)
+            Text(stringResource(R.string.onboarding_question), style = MaterialTheme.typography.titleMedium)
             SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
                 SegmentedButton(
                     selected = !alreadyTaking,
                     onClick = { alreadyTaking = false },
                     shape = SegmentedButtonDefaults.itemShape(0, 2),
-                ) { Text("Начинаю сегодня") }
+                ) { Text(stringResource(R.string.onboarding_start_today)) }
                 SegmentedButton(
                     selected = alreadyTaking,
                     onClick = { alreadyTaking = true },
                     shape = SegmentedButtonDefaults.itemShape(1, 2),
-                ) { Text("Уже принимаю") }
+                ) { Text(stringResource(R.string.onboarding_already_taking)) }
             }
 
             if (alreadyTaking) {
-                Stepper("Какой сегодня день курса?", day, 1..TabexSchedule.COURSE_DAYS) {
+                Stepper(stringResource(R.string.onboarding_current_day), day, 1..TabexSchedule.COURSE_DAYS) {
                     day = it
                     taken = taken.coerceAtMost(TabexSchedule.planFor(it).pills)
                 }
                 Text(
-                    "День $day: ${plan.phase.description}. Дни до сегодняшнего будут отмечены как пройденные.",
+                    stringResource(R.string.onboarding_day_hint, day, dayPlanDescription(plan)),
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
-                Stepper("Сколько таблеток уже выпито сегодня?", taken, 0..plan.pills) { taken = it }
+                Stepper(stringResource(R.string.onboarding_taken_today), taken, 0..plan.pills) { taken = it }
                 if (taken > 0) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        Text("Последняя таблетка в", Modifier.weight(1f))
+                        Text(stringResource(R.string.onboarding_last_pill), Modifier.weight(1f))
                         OutlinedButton(onClick = { pickTime = true }) {
                             Text(minutesToTime(lastMinutes).format())
                         }
@@ -99,14 +100,13 @@ fun OnboardingScreen(onStart: (currentDay: Int, takenToday: Int, lastTakenAt: In
                 }
             } else {
                 Text(
-                    "Отметьте первую таблетку в приложении, как только выпьете её, — " +
-                        "от этого времени рассчитаются следующие.",
+                    stringResource(R.string.onboarding_first_pill_hint),
                     style = MaterialTheme.typography.bodyMedium,
                 )
             }
 
             Text(
-                TabexGuide.disclaimer,
+                stringResource(R.string.disclaimer),
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -121,20 +121,21 @@ fun OnboardingScreen(onStart: (currentDay: Int, takenToday: Int, lastTakenAt: In
                     }
                 },
                 modifier = Modifier.fillMaxWidth(),
-            ) { Text("Начать курс") }
+            ) { Text(stringResource(R.string.onboarding_start)) }
         }
     }
 
     if (pickTime) {
+        val futureError = stringResource(R.string.error_future_time)
         TimePickerDialog(
-            title = "Время последней таблетки",
+            title = stringResource(R.string.last_pill_time_title),
             initial = minutesToTime(lastMinutes),
             onConfirm = {
                 lastMinutes = it.toMinutes()
                 pickTime = false
             },
             onDismiss = { pickTime = false },
-            validate = { if (it > Clock.System.now().localTime()) "Время ещё не наступило" else null },
+            validate = { if (it > Clock.System.now().localTime()) futureError else null },
         )
     }
 }

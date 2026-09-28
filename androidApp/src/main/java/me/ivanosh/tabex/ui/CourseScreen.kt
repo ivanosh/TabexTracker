@@ -24,8 +24,11 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import me.ivanosh.tabex.R
 import me.ivanosh.tabex.domain.CourseSnapshot
 import me.ivanosh.tabex.domain.DayProgress
 import me.ivanosh.tabex.domain.Phase
@@ -43,7 +46,7 @@ fun CourseScreen(snapshot: CourseSnapshot) {
         fullWidth { PhasesCard(snapshot) }
         fullWidth {
             Text(
-                "По дням · 🚭 — крайний срок отказа от курения",
+                stringResource(R.string.course_by_day),
                 style = MaterialTheme.typography.titleMedium,
                 modifier = Modifier.padding(top = 8.dp),
             )
@@ -70,20 +73,24 @@ private fun OverviewCard(snapshot: CourseSnapshot) {
             }
             Column(Modifier.padding(start = 16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text(
-                    "${snapshot.totalTaken} из ${TabexSchedule.TOTAL_PILLS} таблеток",
+                    stringResource(R.string.course_pills_of, snapshot.totalTaken, TabexSchedule.TOTAL_PILLS),
                     style = MaterialTheme.typography.titleMedium,
                 )
                 val daysLeft = (TabexSchedule.COURSE_DAYS - snapshot.courseDay).coerceAtLeast(0)
-                Text("Осталось дней после сегодняшнего: $daysLeft")
+                Text(stringResource(R.string.course_days_left, daysLeft))
                 Text(
-                    "Старт: ${snapshot.days.first().date.formatShort()} · финиш: ${snapshot.days.last().date.formatShort()}",
+                    stringResource(
+                        R.string.course_dates,
+                        snapshot.days.first().date.formatShort(),
+                        snapshot.days.last().date.formatShort(),
+                    ),
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
                 val missed = snapshot.days.filter { it.isPast && !it.isComplete }.sumOf { it.plan.pills - it.taken }
                 if (missed > 0) {
                     Text(
-                        "Пропущено: ${pluralPills(missed)}",
+                        pluralStringResource(R.plurals.course_missed, missed, missed),
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.error,
                     )
@@ -98,18 +105,18 @@ private fun PhasesCard(snapshot: CourseSnapshot) {
     val current = snapshot.todayPlan?.phase
     Card(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            Text("Схема приёма", style = MaterialTheme.typography.titleMedium)
+            Text(stringResource(R.string.course_schedule), style = MaterialTheme.typography.titleMedium)
             Phase.entries.forEach { phase ->
                 val isCurrent = phase == current
                 Row {
                     Text(
-                        "Дни ${phase.days.first}–${phase.days.last}",
+                        stringResource(R.string.phase_days, phase.days.first, phase.days.last),
                         Modifier.weight(0.35f),
                         fontWeight = if (isCurrent) FontWeight.Bold else FontWeight.Normal,
                         color = if (isCurrent) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface,
                     )
                     Text(
-                        phase.description,
+                        stringResource(phase.descriptionRes),
                         Modifier.weight(0.65f),
                         fontWeight = if (isCurrent) FontWeight.Bold else FontWeight.Normal,
                         color = if (isCurrent) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface,

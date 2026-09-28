@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Табекс</string>
+
+    <string name="channel_doses_name">Приём таблеток</string>
+    <string name="channel_doses_description">Напоминания о приёме Табекса</string>
+    <string name="notification_title">Время принять Табекс</string>
+    <string name="notification_text">День %1$d · таблетка %2$d из %3$d</string>
+    <string name="notification_action_taken">Принял</string>
+
+    <string name="tab_today">Сегодня</string>
+    <string name="tab_course">Курс</string>
+    <string name="tab_guide">Инструкция</string>
+    <string name="settings">Настройки</string>
+
+    <string name="done">Готово</string>
+    <string name="cancel">Отмена</string>
+    <string name="close">Закрыть</string>
+    <string name="more">Больше</string>
+    <string name="error_future_time">Это время ещё не наступило</string>
+    <string name="duration_days_hours">%1$d дн %2$d ч</string>
+    <string name="duration_hours_minutes">%1$d ч %2$d мин</string>
+    <string name="duration_minutes">%1$d мин</string>
+    <plurals name="pills">
+        <item quantity="one">%d таблетка</item>
+        <item quantity="few">%d таблетки</item>
+        <item quantity="many">%d таблеток</item>
+        <item quantity="other">%d таблетки</item>
+    </plurals>
+
+    <string name="onboarding_subtitle">Помощник по курсу: напомнит о каждой таблетке и подстроит график под фактическое время приёма.</string>
+    <string name="onboarding_summary_title">Курс в двух словах</string>
+    <string name="onboarding_summary_1">• 25 дней, 100 таблеток</string>
+    <string name="onboarding_summary_2">• Первые дни — таблетка каждые 2 часа, затем реже</string>
+    <string name="onboarding_summary_3">• Первые дни можно курить между приёмами таблеток, постепенно сокращая сигареты; бросить — не позднее 5-го дня</string>
+    <string name="onboarding_question">С чего начинаем?</string>
+    <string name="onboarding_start_today">Начинаю сегодня</string>
+    <string name="onboarding_already_taking">Уже принимаю</string>
+    <string name="onboarding_current_day">Какой сегодня день курса?</string>
+    <string name="onboarding_day_hint">День %1$d: %2$s. Дни до сегодняшнего будут отмечены как пройденные.</string>
+    <string name="onboarding_taken_today">Сколько таблеток уже выпито сегодня?</string>
+    <string name="onboarding_last_pill">Последняя таблетка в</string>
+    <string name="onboarding_first_pill_hint">Отметьте первую таблетку в приложении, как только выпьете её, — от этого времени рассчитаются следующие.</string>
+    <string name="onboarding_start">Начать курс</string>
+    <string name="last_pill_time_title">Время последней таблетки</string>
+
+    <string name="phase_days">Дни %1$d–%2$d</string>
+    <string name="phase_first">6 таблеток, каждые 2 часа</string>
+    <string name="phase_second">5 таблеток, каждые 2,5 часа</string>
+    <string name="phase_third">4 таблетки, каждые 3 часа</string>
+    <string name="phase_fourth">3 таблетки, каждые 5 часов</string>
+    <string name="phase_fifth">1–2 таблетки в день</string>
+    <string name="phase_last_day">Последний день: 1 таблетка</string>
+    <string name="phase_tip_first">Дни 1–3: самая плотная схема — таблетка каждые 2 часа. Постепенно сокращайте сигареты.</string>
+    <string name="phase_tip_second">Дни 4–12: таблетка каждые 2,5 часа. Не позднее 5-го дня курение прекращается полностью.</string>
+    <string name="phase_tip_third">Дни 13–16: интервал увеличивается до 3 часов.</string>
+    <string name="phase_tip_fourth">Дни 17–20: таблетка каждые 5 часов.</string>
+    <string name="phase_tip_fifth">Дни 21–25: 1–2 таблетки в день. Финишная прямая!</string>
+
+    <string name="smoking_reduce_title">Курить пока можно</string>
+    <string name="smoking_reduce_text">Между приёмами таблеток курить можно, но каждый день сокращайте число сигарет: таблетка помогает растянуть паузы между ними. Бросить нужно не позднее %1$d-го дня. Осталось дней: %2$d.</string>
+    <string name="smoking_tomorrow_title">Завтра — день отказа</string>
+    <string name="smoking_tomorrow_text">Инструкция рекомендует отказаться от курения не позднее 5-го дня. Сегодня сведите сигареты к минимуму и приготовьтесь.</string>
+    <string name="smoking_today_title">Сегодня — последний срок</string>
+    <string name="smoking_today_text">5-й день: курение нужно прекратить полностью. Уберите сигареты, зажигалки и пепельницы.</string>
+    <string name="smoking_none_title">Не курите</string>
+    <string name="smoking_none_text">Курение на фоне приёма Табекса усиливает побочные эффекты никотина (тошнота, тахикардия, головная боль).</string>
+    <string name="still_smoking_title">Всё ещё курите?</string>
+    <string name="still_smoking_text">Если после 5-го дня вы всё ещё курите, инструкция советует прекратить курс и повторить его через 2–3 месяца. Курить на фоне препарата опасно — усиливаются побочные эффекты никотина.</string>
+    <plurals name="leftover_title">
+        <item quantity="one">Сегодня не успеть ещё %d таблетку</item>
+        <item quantity="few">Сегодня не успеть ещё %d таблетки</item>
+        <item quantity="many">Сегодня не успеть ещё %d таблеток</item>
+        <item quantity="other">Сегодня не успеть ещё %d таблетки</item>
+    </plurals>
+    <string name="leftover_text">Оставшиеся таблетки не помещаются в график до отбоя. Не сокращайте интервалы и не принимайте две таблетки сразу — нельзя превышать рекомендованную дозу. Завтра продолжайте по схеме.</string>
+    <string name="important">Важно</string>
+    <string name="disclaimer">Приложение помогает соблюдать схему приёма и не заменяет консультацию врача. Перед началом курса прочитайте инструкцию к препарату.</string>
+
+    <string name="not_started_title">Курс ещё не начался</string>
+    <string name="not_started_text">Первый день — %1$s.</string>
+    <string name="finished_title">Курс завершён 🎉</string>
+    <string name="finished_text">Принято %1$d из %2$d таблеток. Теперь самое важное — не возвращаться к сигаретам.</string>
+    <string name="day_of">День %1$d из %2$d</string>
+    <string name="course_progress">Курс: %1$d из %2$d таблеток</string>
+    <string name="next_pill">Следующая таблетка</string>
+    <string name="time_to_take">Пора принять таблетку</string>
+    <string name="pill_n_of">Таблетка %1$d из %2$d</string>
+    <string name="late_by">опоздание %1$s</string>
+    <string name="due_in">через %1$s</string>
+    <string name="take_now">Принял сейчас</string>
+    <string name="take_at_time">Указать время</string>
+    <string name="done_for_today">На сегодня всё</string>
+    <string name="enough_for_today">На сегодня хватит</string>
+    <string name="tomorrow_first_pill">Завтра, день %1$d: первая таблетка в %2$s</string>
+    <string name="log_manually">Отметить приём вручную</string>
+    <string name="cigarettes_today">Сигарет сегодня: %1$d</string>
+    <string name="cigarettes_hint">Отмечайте каждую — так видно, как сокращается курение</string>
+    <string name="smoke_free_for">Без сигарет уже %1$s</string>
+    <string name="cigarette_add">Выкурил сигарету</string>
+    <string name="taken_today">Принято сегодня</string>
+    <string name="nothing_logged">Пока ничего не отмечено</string>
+    <string name="dose_row">Таблетка %1$d</string>
+    <string name="dose_row_backfilled">Таблетка %1$d · внесена при старте</string>
+    <string name="edit_time">Изменить время</string>
+    <string name="delete">Удалить</string>
+    <string name="when_taken_title">Когда вы приняли таблетку?</string>
+    <string name="edit_dose_title">Изменить время приёма</string>
+    <string name="delete_dose_title">Удалить приём?</string>
+    <string name="delete_dose_text">Запись о таблетке в %1$s будет удалена, график пересчитается.</string>
+    <string name="exact_alarm_title">Напоминания могут опаздывать</string>
+    <string name="exact_alarm_text">Разрешите точные будильники, чтобы уведомления приходили минута в минуту.</string>
+    <string name="allow">Разрешить</string>
+
+    <string name="course_by_day">По дням · 🚭 — крайний срок отказа от курения</string>
+    <string name="course_pills_of">%1$d из %2$d таблеток</string>
+    <string name="course_days_left">Осталось дней после сегодняшнего: %1$d</string>
+    <string name="course_dates">Старт: %1$s · финиш: %2$s</string>
+    <plurals name="course_missed">
+        <item quantity="one">Пропущена %d таблетка</item>
+        <item quantity="few">Пропущено %d таблетки</item>
+        <item quantity="many">Пропущено %d таблеток</item>
+        <item quantity="other">Пропущено %d таблетки</item>
+    </plurals>
+    <string name="course_schedule">Схема приёма</string>
+
+    <string name="settings_reminders">Напоминания</string>
+    <string name="settings_first_pill">Первая таблетка дня</string>
+    <string name="settings_quiet_after">Не напоминать после</string>
+    <string name="settings_repeat">Повторять, если не отмечено</string>
+    <string name="repeat_off">Нет</string>
+    <string name="repeat_minutes">%1$d мин</string>
+    <string name="settings_reset">Сбросить курс и начать заново</string>
+    <string name="reset_title">Сбросить курс?</string>
+    <string name="reset_text">Вся история приёма и сигарет будет удалена.</string>
+    <string name="reset">Сбросить</string>
+    <string name="error_wake_before_bed">Утро должно быть раньше отбоя</string>
+
+    <string name="guide_how_title">Как принимать</string>
+    <string-array name="guide_how">
+        <item>Внутрь, целиком, запивая достаточным количеством воды.</item>
+        <item>Курс — 25 дней, 100 таблеток по 1,5 мг цитизина.</item>
+        <item>Дни 1–3: 1 таблетка каждые 2 часа (6 в день).</item>
+        <item>Дни 4–12: каждые 2,5 часа (5 в день).</item>
+        <item>Дни 13–16: каждые 3 часа (4 в день).</item>
+        <item>Дни 17–20: каждые 5 часов (3 в день).</item>
+        <item>Дни 21–25: 1–2 таблетки в день.</item>
+        <item>Не превышайте рекомендованную дозу.</item>
+    </string-array>
+    <string name="guide_smoking_title">Курение</string>
+    <string-array name="guide_smoking">
+        <item>В первые дни можно курить между приёмами таблеток, постепенно сокращая количество сигарет: таблетка помогает удлинить паузы между ними.</item>
+        <item>Отказаться от курения нужно не позднее 5-го дня лечения.</item>
+        <item>Курение во время лечения усиливает побочные эффекты никотина.</item>
+        <item>Если отказаться от курения не удалось (после 5-го дня вы всё ещё курите), курс прекращают и повторяют через 2–3 месяца.</item>
+    </string-array>
+    <string name="guide_side_effects_title">Возможные побочные эффекты</string>
+    <string-array name="guide_side_effects">
+        <item>Сухость во рту, тошнота, изменение вкуса и аппетита, запор или диарея.</item>
+        <item>Головная боль, головокружение, раздражительность, нарушения сна.</item>
+        <item>Учащённое сердцебиение, небольшое повышение давления.</item>
+        <item>Обычно эффекты слабые и проходят сами. Если выражены — обратитесь к врачу.</item>
+    </string-array>
+    <string name="guide_overdose_title">Передозировка — срочно к врачу</string>
+    <string-array name="guide_overdose">
+        <item>Тошнота, рвота, расширение зрачков, общая слабость.</item>
+        <item>Тахикардия, судороги, нарушение дыхания.</item>
+    </string-array>
+    <string name="guide_contraindications_title">Противопоказания</string>
+    <string-array name="guide_contraindications">
+        <item>Острый инфаркт миокарда, нестабильная стенокардия, недавний инсульт.</item>
+        <item>Выраженный атеросклероз, аритмии, тяжёлая артериальная гипертензия.</item>
+        <item>Беременность и грудное вскармливание.</item>
+        <item>Возраст до 18 и старше 65 лет.</item>
+        <item>Повышенная чувствительность к компонентам препарата.</item>
+    </string-array>
+    <string name="guide_caution_title">С осторожностью</string>
+    <string-array name="guide_caution">
+        <item>Ишемическая болезнь сердца, сердечная недостаточность, гипертензия.</item>
+        <item>Язвенная болезнь желудка и ДПК, ГЭРБ.</item>
+        <item>Заболевания почек и печени, феохромоцитома, сахарный диабет, шизофрения.</item>
+        <item>Не принимать вместе с противотуберкулёзными препаратами.</item>
+    </string-array>
+</resources>

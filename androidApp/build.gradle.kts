@@ -31,6 +31,10 @@ android {
     buildFeatures {
         compose = true
     }
+    androidResources {
+        // Выбор языка приложения в системных настройках (Android 13+).
+        generateLocaleConfig = true
+    }
 }
 
 kotlin {

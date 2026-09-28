@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Табекс</string>
+
+    <!-- Notifications -->
+    <string name="channel_doses_name">Напомняния за таблетки</string>
+    <string name="channel_doses_description">Напомняния за прием на Табекс</string>
+    <string name="notification_title">Време е за Табекс</string>
+    <string name="notification_text">Ден %1$d · таблетка %2$d от %3$d</string>
+    <string name="notification_action_taken">Взета</string>
+
+    <!-- Navigation -->
+    <string name="tab_today">Днес</string>
+    <string name="tab_course">Курс</string>
+    <string name="tab_guide">Справка</string>
+    <string name="settings">Настройки</string>
+
+    <!-- Common -->
+    <string name="done">Готово</string>
+    <string name="cancel">Отказ</string>
+    <string name="close">Затвори</string>
+    <string name="more">Още</string>
+    <string name="error_future_time">Този час още не е настъпил</string>
+    <string name="duration_days_hours">%1$d д %2$d ч</string>
+    <string name="duration_hours_minutes">%1$d ч %2$d мин</string>
+    <string name="duration_minutes">%1$d мин</string>
+    <plurals name="pills">
+        <item quantity="one">%d таблетка</item>
+        <item quantity="other">%d таблетки</item>
+    </plurals>
+
+    <!-- Onboarding -->
+    <string name="onboarding_subtitle">Вашият помощник по време на курса: напомня за всяка таблетка и нагласява графика според реалното време на прием.</string>
+    <string name="onboarding_summary_title">Курсът накратко</string>
+    <string name="onboarding_summary_1">• 25 дни, 100 таблетки</string>
+    <string name="onboarding_summary_2">• Първите дни: таблетка на всеки 2 часа, после по-рядко</string>
+    <string name="onboarding_summary_3">• През първите дни може да пушите между таблетките, като намалявате цигарите; спрете най-късно до 5-ия ден</string>
+    <string name="onboarding_question">Как започвате?</string>
+    <string name="onboarding_start_today">Започвам днес</string>
+    <string name="onboarding_already_taking">Вече приемам</string>
+    <string name="onboarding_current_day">Кой ден от курса е днес?</string>
+    <string name="onboarding_day_hint">Ден %1$d: %2$s. Предишните дни ще бъдат отбелязани като завършени.</string>
+    <string name="onboarding_taken_today">Колко таблетки сте взели днес?</string>
+    <string name="onboarding_last_pill">Последна таблетка в</string>
+    <string name="onboarding_first_pill_hint">Отбележете първата таблетка в приложението веднага щом я вземете. Следващите се изчисляват спрямо този час.</string>
+    <string name="onboarding_start">Започни курса</string>
+    <string name="last_pill_time_title">Час на последната таблетка</string>
+
+    <!-- Phases -->
+    <string name="phase_days">Дни %1$d–%2$d</string>
+    <string name="phase_first">6 таблетки, на всеки 2 часа</string>
+    <string name="phase_second">5 таблетки, на всеки 2,5 часа</string>
+    <string name="phase_third">4 таблетки, на всеки 3 часа</string>
+    <string name="phase_fourth">3 таблетки, на всеки 5 часа</string>
+    <string name="phase_fifth">1–2 таблетки дневно</string>
+    <string name="phase_last_day">Последен ден: 1 таблетка</string>
+    <string name="phase_tip_first">Дни 1–3: най-интензивната част, таблетка на всеки 2 часа. Постепенно намалявайте цигарите.</string>
+    <string name="phase_tip_second">Дни 4–12: таблетка на всеки 2,5 часа. Спрете напълно пушенето най-късно до 5-ия ден.</string>
+    <string name="phase_tip_third">Дни 13–16: интервалът се увеличава до 3 часа.</string>
+    <string name="phase_tip_fourth">Дни 17–20: таблетка на всеки 5 часа.</string>
+    <string name="phase_tip_fifth">Дни 21–25: 1–2 таблетки дневно. Финалната права!</string>
+
+    <!-- Smoking -->
+    <string name="smoking_reduce_title">Все още може да пушите</string>
+    <string name="smoking_reduce_text">Може да пушите между таблетките, но намалявайте всеки ден: таблетката помага да удължите паузите между цигарите. Спрете най-късно до ден %1$d. Оставащи дни: %2$d.</string>
+    <string name="smoking_tomorrow_title">Утре е денят за спиране</string>
+    <string name="smoking_tomorrow_text">Листовката препоръчва да спрете най-късно до 5-ия ден. Днес сведете цигарите до минимум и се подгответе.</string>
+    <string name="smoking_today_title">Днес е крайният срок</string>
+    <string name="smoking_today_text">Ден 5: спрете напълно пушенето. Изхвърлете цигарите, запалките и пепелниците.</string>
+    <string name="smoking_none_title">Не пушете</string>
+    <string name="smoking_none_text">Пушенето по време на лечението с Табекс засилва нежеланите ефекти на никотина (гадене, ускорен пулс, главоболие).</string>
+    <string name="still_smoking_title">Още пушите?</string>
+    <string name="still_smoking_text">Ако все още пушите след 5-ия ден, листовката съветва да прекратите курса и да започнете отново след 2–3 месеца. Пушенето по време на приема е опасно, защото нежеланите ефекти на никотина се засилват.</string>
+    <plurals name="leftover_title">
+        <item quantity="one">Още %d таблетка не се побира в днешния ден</item>
+        <item quantity="other">Още %d таблетки не се побират в днешния ден</item>
+    </plurals>
+    <string name="leftover_text">Оставащите таблетки не се побират в графика преди лягане. Не съкращавайте интервалите и не вземайте две таблетки наведнъж: никога не превишавайте препоръчаната доза. Продължете по графика утре.</string>
+    <string name="important">Важно</string>
+    <string name="disclaimer">Приложението помага да следвате схемата на прием и не замества съвета на лекар. Прочетете листовката преди да започнете курса.</string>
+
+    <!-- Today -->
+    <string name="not_started_title">Курсът още не е започнал</string>
+    <string name="not_started_text">Първият ден е %1$s.</string>
+    <string name="finished_title">Курсът е завършен 🎉</string>
+    <string name="finished_text">Взети: %1$d от %2$d таблетки. Сега най-важното е да не се връщате към цигарите.</string>
+    <string name="day_of">Ден %1$d от %2$d</string>
+    <string name="course_progress">Курс: %1$d от %2$d таблетки</string>
+    <string name="next_pill">Следваща таблетка</string>
+    <string name="time_to_take">Време е за таблетката</string>
+    <string name="pill_n_of">Таблетка %1$d от %2$d</string>
+    <string name="late_by">закъснение %1$s</string>
+    <string name="due_in">след %1$s</string>
+    <string name="take_now">Взех сега</string>
+    <string name="take_at_time">Друг час</string>
+    <string name="done_for_today">Това е всичко за днес</string>
+    <string name="enough_for_today">Стига за днес</string>
+    <string name="tomorrow_first_pill">Утре, ден %1$d: първа таблетка в %2$s</string>
+    <string name="log_manually">Добави таблетка ръчно</string>
+    <string name="cigarettes_today">Цигари днес: %1$d</string>
+    <string name="cigarettes_hint">Отбелязвайте всяка, за да виждате как пушенето намалява</string>
+    <string name="smoke_free_for">Без цигари от %1$s</string>
+    <string name="cigarette_add">Изпуших цигара</string>
+    <string name="taken_today">Взети днес</string>
+    <string name="nothing_logged">Още няма записи</string>
+    <string name="dose_row">Таблетка %1$d</string>
+    <string name="dose_row_backfilled">Таблетка %1$d · добавена при старта</string>
+    <string name="edit_time">Промени часа</string>
+    <string name="delete">Изтрий</string>
+    <string name="when_taken_title">Кога взехте таблетката?</string>
+    <string name="edit_dose_title">Промяна на часа на прием</string>
+    <string name="delete_dose_title">Да се изтрие ли този прием?</string>
+    <string name="delete_dose_text">Таблетката, отбелязана в %1$s, ще бъде премахната и графикът ще бъде преизчислен.</string>
+    <string name="exact_alarm_title">Напомнянията може да закъсняват</string>
+    <string name="exact_alarm_text">Разрешете точните аларми, за да пристигат известията навреме.</string>
+    <string name="allow">Разреши</string>
+
+    <!-- Course -->
+    <string name="course_by_day">По дни · 🚭 краен срок за спиране на цигарите</string>
+    <string name="course_pills_of">%1$d от %2$d таблетки</string>
+    <string name="course_days_left">Оставащи дни след днес: %1$d</string>
+    <string name="course_dates">Начало: %1$s · край: %2$s</string>
+    <plurals name="course_missed">
+        <item quantity="one">Пропусната: %d таблетка</item>
+        <item quantity="other">Пропуснати: %d таблетки</item>
+    </plurals>
+    <string name="course_schedule">Схема на прием</string>
+
+    <!-- Settings -->
+    <string name="settings_reminders">Напомняния</string>
+    <string name="settings_first_pill">Първа таблетка за деня</string>
+    <string name="settings_quiet_after">Без напомняния след</string>
+    <string name="settings_repeat">Повтаряне, ако не е отбелязано</string>
+    <string name="repeat_off">Изкл.</string>
+    <string name="repeat_minutes">%1$d мин</string>
+    <string name="settings_reset">Нулирай курса и започни отначало</string>
+    <string name="reset_title">Нулиране на курса?</string>
+    <string name="reset_text">Цялата история на таблетките и цигарите ще бъде изтрита.</string>
+    <string name="reset">Нулирай</string>
+    <string name="error_wake_before_bed">Сутрешният час трябва да е преди часа за лягане</string>
+
+    <!-- Guide: from the official Tabex (cytisine 1.5 mg) package leaflet -->
+    <string name="guide_how_title">Начин на приложение</string>
+    <string-array name="guide_how">
+        <item>Таблетките се поглъщат цели с достатъчно количество вода.</item>
+        <item>Курсът продължава 25 дни: 100 таблетки по 1,5 mg цитизин.</item>
+        <item>Дни 1–3: по 1 таблетка на всеки 2 часа (6 дневно).</item>
+        <item>Дни 4–12: на всеки 2,5 часа (5 дневно).</item>
+        <item>Дни 13–16: на всеки 3 часа (4 дневно).</item>
+        <item>Дни 17–20: на всеки 5 часа (3 дневно).</item>
+        <item>Дни 21–25: по 1–2 таблетки дневно.</item>
+        <item>Не превишавайте препоръчаната доза.</item>
+    </string-array>
+    <string name="guide_smoking_title">Тютюнопушене</string>
+    <string-array name="guide_smoking">
+        <item>През първите дни може да пушите между таблетките, като постепенно намалявате цигарите: таблетката помага да удължите паузите между тях.</item>
+        <item>Спрете тютюнопушенето не по-късно от 5-ия ден от лечението.</item>
+        <item>Пушенето по време на лечението засилва нежеланите ефекти на никотина.</item>
+        <item>Ако не успеете да спрете (все още пушите след 5-ия ден), прекратете курса и опитайте отново след 2–3 месеца.</item>
+    </string-array>
+    <string name="guide_side_effects_title">Възможни нежелани лекарствени реакции</string>
+    <string-array name="guide_side_effects">
+        <item>Сухота в устата, гадене, промени във вкуса и апетита, запек или диария.</item>
+        <item>Главоболие, световъртеж, раздразнителност, нарушения на съня.</item>
+        <item>Ускорен сърдечен ритъм, леко повишаване на кръвното налягане.</item>
+        <item>Обикновено тези реакции са леки и отминават сами. Ако са изразени, потърсете лекар.</item>
+    </string-array>
+    <string name="guide_overdose_title">Предозиране: незабавно потърсете лекар</string>
+    <string-array name="guide_overdose">
+        <item>Гадене, повръщане, разширени зеници, обща слабост.</item>
+        <item>Ускорен сърдечен ритъм, гърчове, затруднено дишане.</item>
+    </string-array>
+    <string name="guide_contraindications_title">Противопоказания</string>
+    <string-array name="guide_contraindications">
+        <item>Остър миокарден инфаркт, нестабилна стенокардия, скорошен мозъчен инсулт.</item>
+        <item>Тежка атеросклероза, аритмии, тежка хипертония.</item>
+        <item>Бременност и кърмене.</item>
+        <item>Възраст под 18 или над 65 години.</item>
+        <item>Свръхчувствителност към някоя от съставките.</item>
+    </string-array>
+    <string name="guide_caution_title">Прилагайте с повишено внимание</string>
+    <string-array name="guide_caution">
+        <item>Исхемична болест на сърцето, сърдечна недостатъчност, хипертония.</item>
+        <item>Язва на стомаха или дванадесетопръстника, гастроезофагеална рефлуксна болест.</item>
+        <item>Бъбречни или чернодробни заболявания, феохромоцитом, диабет, шизофрения.</item>
+        <item>Не приемайте едновременно с противотуберкулозни лекарства.</item>
+    </string-array>
+</resources>

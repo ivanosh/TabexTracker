@@ -3,6 +3,7 @@ package me.ivanosh.tabex.ui
 import android.Manifest
 import android.content.pm.PackageManager
 import android.os.Build
+import androidx.annotation.StringRes
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.layout.Box
@@ -31,8 +32,10 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import me.ivanosh.tabex.R
 import me.ivanosh.tabex.data.TabexCourse
 import me.ivanosh.tabex.domain.CourseCalculator
 import me.ivanosh.tabex.domain.CourseState
@@ -40,10 +43,10 @@ import kotlinx.coroutines.delay
 import kotlinx.datetime.Clock
 import kotlinx.datetime.Instant
 
-private enum class Tab(val title: String, val icon: ImageVector) {
-    Today("Сегодня", Icons.Default.Home),
-    Course("Курс", Icons.Default.DateRange),
-    Guide("Инструкция", Icons.Default.Info),
+private enum class Tab(@StringRes val title: Int, val icon: ImageVector) {
+    Today(R.string.tab_today, Icons.Default.Home),
+    Course(R.string.tab_course, Icons.Default.DateRange),
+    Guide(R.string.tab_guide, Icons.Default.Info),
 }
 
 @Composable
@@ -70,10 +73,10 @@ private fun MainScreen(course: TabexCourse, state: CourseState) {
     Scaffold(
         topBar = {
             TopAppBar(
-                title = { Text(tab.title) },
+                title = { Text(stringResource(tab.title)) },
                 actions = {
                     IconButton(onClick = { showSettings = true }) {
-                        Icon(Icons.Default.Settings, contentDescription = "Настройки")
+                        Icon(Icons.Default.Settings, contentDescription = stringResource(R.string.settings))
                     }
                 },
             )
@@ -85,7 +88,7 @@ private fun MainScreen(course: TabexCourse, state: CourseState) {
                         selected = tab == it,
                         onClick = { tab = it },
                         icon = { Icon(it.icon, contentDescription = null) },
-                        label = { Text(it.title) },
+                        label = { Text(stringResource(it.title)) },
                     )
                 }
             }
