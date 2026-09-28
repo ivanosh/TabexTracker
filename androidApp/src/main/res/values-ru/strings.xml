@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Табекс</string>
+    <string name="app_name">Табекс Трекер</string>
 
     <string name="channel_doses_name">Приём таблеток</string>
     <string name="channel_doses_description">Напоминания о приёме Табекса</string>
