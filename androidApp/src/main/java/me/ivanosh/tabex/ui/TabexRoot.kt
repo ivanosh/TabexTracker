@@ -2,25 +2,25 @@ package me.ivanosh.tabex.ui
 
 import androidx.annotation.StringRes
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.SnackbarHost
-import androidx.compose.material3.SnackbarHostState
-import androidx.compose.material3.TextButton
-import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.DateRange
 import androidx.compose.material.icons.filled.Home
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -36,20 +36,20 @@ import androidx.compose.ui.res.stringArrayResource
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.compose.LifecycleResumeEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+import kotlinx.datetime.Clock
+import kotlinx.datetime.Instant
 import me.ivanosh.tabex.R
 import me.ivanosh.tabex.data.TabexCourse
 import me.ivanosh.tabex.domain.CourseCalculator
 import me.ivanosh.tabex.domain.CourseState
 import me.ivanosh.tabex.domain.Milestone
-import kotlinx.coroutines.delay
-import kotlinx.coroutines.launch
-import kotlinx.datetime.Clock
-import kotlinx.datetime.Instant
 
 private enum class Tab(@StringRes val title: Int, val icon: ImageVector) {
     Today(R.string.tab_today, Icons.Default.Home),
     Course(R.string.tab_course, Icons.Default.DateRange),
-    Guide(R.string.tab_guide, Icons.Default.Info),
+    Guide(R.string.tab_guide, Icons.Default.Info)
 }
 
 @Composable
@@ -96,7 +96,7 @@ private fun MainScreen(course: TabexCourse, state: CourseState) {
                     IconButton(onClick = { showSettings = true }) {
                         Icon(Icons.Default.Settings, contentDescription = stringResource(R.string.settings))
                     }
-                },
+                }
             )
         },
         snackbarHost = { SnackbarHost(snackbar) },
@@ -107,11 +107,11 @@ private fun MainScreen(course: TabexCourse, state: CourseState) {
                         selected = tab == it,
                         onClick = { tab = it },
                         icon = { Icon(it.icon, contentDescription = null) },
-                        label = { Text(stringResource(it.title)) },
+                        label = { Text(stringResource(it.title)) }
                     )
                 }
             }
-        },
+        }
     ) { padding ->
         Box(Modifier.padding(padding)) {
             when (tab) {
@@ -119,7 +119,7 @@ private fun MainScreen(course: TabexCourse, state: CourseState) {
                     snapshot = snapshot,
                     course = course,
                     onTakePill = onTakePill,
-                    onOpenNotificationSetup = { showNotificationSetup = true },
+                    onOpenNotificationSetup = { showNotificationSetup = true }
                 )
                 Tab.Course -> CourseScreen(snapshot)
                 Tab.Guide -> GuideScreen()
@@ -136,7 +136,7 @@ private fun MainScreen(course: TabexCourse, state: CourseState) {
                 showNotificationSetup = true
             },
             onReset = course::reset,
-            onDismiss = { showSettings = false },
+            onDismiss = { showSettings = false }
         )
     }
 
@@ -149,7 +149,7 @@ private fun MainScreen(course: TabexCourse, state: CourseState) {
             text = { NotificationSetup(Modifier.verticalScroll(rememberScrollState())) },
             confirmButton = {
                 TextButton(onClick = { showNotificationSetup = false }) { Text(stringResource(R.string.close)) }
-            },
+            }
         )
     }
 }

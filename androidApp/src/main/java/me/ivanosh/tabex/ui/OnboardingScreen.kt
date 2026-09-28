@@ -28,10 +28,10 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import me.ivanosh.tabex.R
-import me.ivanosh.tabex.domain.TabexSchedule
 import kotlinx.datetime.Clock
 import kotlinx.datetime.Instant
+import me.ivanosh.tabex.R
+import me.ivanosh.tabex.domain.TabexSchedule
 
 @Composable
 fun OnboardingScreen(onStart: (currentDay: Int, takenToday: Int, lastTakenAt: Instant?) -> Unit) {
@@ -60,7 +60,7 @@ fun OnboardingScreen(onStart: (currentDay: Int, takenToday: Int, lastTakenAt: In
                     .padding(padding)
                     .verticalScroll(rememberScrollState())
                     .padding(20.dp),
-                verticalArrangement = Arrangement.spacedBy(16.dp),
+                verticalArrangement = Arrangement.spacedBy(16.dp)
             ) {
                 Text(stringResource(R.string.notif_setup_title), style = MaterialTheme.typography.headlineMedium)
                 NotificationSetup()
@@ -82,12 +82,12 @@ fun OnboardingScreen(onStart: (currentDay: Int, takenToday: Int, lastTakenAt: In
                 .padding(padding)
                 .verticalScroll(rememberScrollState())
                 .padding(20.dp),
-            verticalArrangement = Arrangement.spacedBy(16.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
             Text(stringResource(R.string.app_name), style = MaterialTheme.typography.displaySmall)
             Text(
                 stringResource(R.string.onboarding_subtitle),
-                style = MaterialTheme.typography.bodyLarge,
+                style = MaterialTheme.typography.bodyLarge
             )
             Card(Modifier.fillMaxWidth()) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
@@ -103,12 +103,12 @@ fun OnboardingScreen(onStart: (currentDay: Int, takenToday: Int, lastTakenAt: In
                 SegmentedButton(
                     selected = !alreadyTaking,
                     onClick = { alreadyTaking = false },
-                    shape = SegmentedButtonDefaults.itemShape(0, 2),
+                    shape = SegmentedButtonDefaults.itemShape(0, 2)
                 ) { Text(stringResource(R.string.onboarding_start_today)) }
                 SegmentedButton(
                     selected = alreadyTaking,
                     onClick = { alreadyTaking = true },
-                    shape = SegmentedButtonDefaults.itemShape(1, 2),
+                    shape = SegmentedButtonDefaults.itemShape(1, 2)
                 ) { Text(stringResource(R.string.onboarding_already_taking)) }
             }
 
@@ -120,7 +120,7 @@ fun OnboardingScreen(onStart: (currentDay: Int, takenToday: Int, lastTakenAt: In
                 Text(
                     stringResource(R.string.onboarding_day_hint, day, dayPlanDescription(plan)),
                     style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
                 Stepper(stringResource(R.string.onboarding_taken_today), taken, 0..plan.pills) { taken = it }
                 if (taken > 0) {
@@ -134,14 +134,14 @@ fun OnboardingScreen(onStart: (currentDay: Int, takenToday: Int, lastTakenAt: In
             } else {
                 Text(
                     stringResource(R.string.onboarding_first_pill_hint),
-                    style = MaterialTheme.typography.bodyMedium,
+                    style = MaterialTheme.typography.bodyMedium
                 )
             }
 
             Text(
                 stringResource(R.string.disclaimer),
                 style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
             )
 
             Button(onClick = { step = 1 }, modifier = Modifier.fillMaxWidth()) {
@@ -160,8 +160,7 @@ fun OnboardingScreen(onStart: (currentDay: Int, takenToday: Int, lastTakenAt: In
                 pickTime = false
             },
             onDismiss = { pickTime = false },
-            validate = { if (it > Clock.System.now().localTime()) futureError else null },
+            validate = { if (it > Clock.System.now().localTime()) futureError else null }
         )
     }
 }
-

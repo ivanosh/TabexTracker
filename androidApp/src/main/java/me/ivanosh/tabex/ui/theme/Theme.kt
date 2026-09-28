@@ -14,13 +14,13 @@ import androidx.compose.ui.platform.LocalContext
 private val LightColors = lightColorScheme(
     primary = Color(0xFF2E7D6B),
     secondary = Color(0xFF4F6358),
-    tertiary = Color(0xFF3C6472),
+    tertiary = Color(0xFF3C6472)
 )
 
 private val DarkColors = darkColorScheme(
     primary = Color(0xFF8BD6BE),
     secondary = Color(0xFFB6CCBF),
-    tertiary = Color(0xFFA4CDDD),
+    tertiary = Color(0xFFA4CDDD)
 )
 
 @Composable

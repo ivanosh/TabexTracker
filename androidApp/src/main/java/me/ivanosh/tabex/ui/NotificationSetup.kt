@@ -90,10 +90,10 @@ fun NotificationSetup(modifier: Modifier = Modifier) {
                 } else {
                     context.openSettings(
                         Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS)
-                            .putExtra(Settings.EXTRA_APP_PACKAGE, context.packageName),
+                            .putExtra(Settings.EXTRA_APP_PACKAGE, context.packageName)
                     )
                 }
-            },
+            }
         )
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
             PermissionCard(
@@ -103,9 +103,9 @@ fun NotificationSetup(modifier: Modifier = Modifier) {
                 action = stringResource(R.string.allow),
                 onAction = {
                     context.openSettings(
-                        Intent(Settings.ACTION_REQUEST_SCHEDULE_EXACT_ALARM, Uri.parse("package:${context.packageName}")),
+                        Intent(Settings.ACTION_REQUEST_SCHEDULE_EXACT_ALARM, Uri.parse("package:${context.packageName}"))
                     )
-                },
+                }
             )
         }
         PermissionCard(
@@ -114,25 +114,18 @@ fun NotificationSetup(modifier: Modifier = Modifier) {
             granted = false,
             action = stringResource(R.string.open_settings),
             outlined = true,
-            onAction = { context.openSettings(Intent(Settings.ACTION_ZEN_MODE_PRIORITY_SETTINGS)) },
+            onAction = { context.openSettings(Intent(Settings.ACTION_ZEN_MODE_PRIORITY_SETTINGS)) }
         )
     }
 }
 
 @Composable
-private fun PermissionCard(
-    title: String,
-    text: String,
-    granted: Boolean,
-    action: String,
-    onAction: () -> Unit,
-    outlined: Boolean = false,
-) {
+private fun PermissionCard(title: String, text: String, granted: Boolean, action: String, onAction: () -> Unit, outlined: Boolean = false) {
     Card(
         Modifier.fillMaxWidth(),
         colors = CardDefaults.cardColors(
-            containerColor = if (granted) MaterialTheme.colorScheme.tertiaryContainer else MaterialTheme.colorScheme.surfaceVariant,
-        ),
+            containerColor = if (granted) MaterialTheme.colorScheme.tertiaryContainer else MaterialTheme.colorScheme.surfaceVariant
+        )
     ) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -143,7 +136,7 @@ private fun PermissionCard(
                         stringResource(R.string.status_allowed),
                         Modifier.padding(start = 4.dp),
                         style = MaterialTheme.typography.labelLarge,
-                        color = MaterialTheme.colorScheme.primary,
+                        color = MaterialTheme.colorScheme.primary
                     )
                 }
             }

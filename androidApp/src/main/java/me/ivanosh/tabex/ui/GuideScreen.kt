@@ -27,14 +27,14 @@ private val sections = listOf(
     R.string.guide_side_effects_title to R.array.guide_side_effects,
     R.string.guide_overdose_title to R.array.guide_overdose,
     R.string.guide_contraindications_title to R.array.guide_contraindications,
-    R.string.guide_caution_title to R.array.guide_caution,
+    R.string.guide_caution_title to R.array.guide_caution
 )
 
 @Composable
 fun GuideScreen() {
     LazyColumn(
         contentPadding = PaddingValues(16.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         item {
             AdviceCard(stringResource(R.string.important), stringResource(R.string.disclaimer), AdviceLevel.Info)

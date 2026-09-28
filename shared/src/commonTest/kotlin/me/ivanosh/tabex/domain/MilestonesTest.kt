@@ -1,26 +1,25 @@
 package me.ivanosh.tabex.domain
 
+import kotlin.test.Test
+import kotlin.test.assertEquals
+import kotlin.test.assertNull
 import kotlinx.datetime.Instant
 import kotlinx.datetime.LocalDate
 import kotlinx.datetime.LocalDateTime
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.toInstant
-import kotlin.test.Test
-import kotlin.test.assertEquals
-import kotlin.test.assertNull
 
 class MilestonesTest {
     private val tz = TimeZone.UTC
     private val start = LocalDate(2026, 9, 1)
 
-    private fun at(day: Int, hour: Int, minute: Int = 0): Instant =
-        LocalDateTime(2026, 9, day, hour, minute).toInstant(tz)
+    private fun at(day: Int, hour: Int, minute: Int = 0): Instant = LocalDateTime(2026, 9, day, hour, minute).toInstant(tz)
 
     /** Состояние на день [day] с [takenToday] таблетками сегодня; предыдущие дни пройдены до приложения. */
     private fun state(day: Int, takenToday: Int, backfilled: Boolean = false) = CourseState(
         startDate = start,
         trackedFromDay = day,
-        doses = (0 until takenToday).map { DoseLog(it.toLong(), day, at(day, 8 + it).toEpochMilliseconds(), backfilled) },
+        doses = (0 until takenToday).map { DoseLog(it.toLong(), day, at(day, 8 + it).toEpochMilliseconds(), backfilled) }
     )
 
     private fun milestone(day: Int, takenBefore: Int, backfilledBefore: Boolean = true): Milestone? {
@@ -29,7 +28,7 @@ class MilestonesTest {
         val after = before.copy(doses = before.doses + DoseLog(99, day, now.toEpochMilliseconds()))
         return Milestones.afterPill(
             CourseCalculator.snapshot(before, now, tz),
-            CourseCalculator.snapshot(after, now, tz),
+            CourseCalculator.snapshot(after, now, tz)
         )
     }
 

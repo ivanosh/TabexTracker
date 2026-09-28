@@ -1,5 +1,6 @@
 package me.ivanosh.tabex.ui
 
+import androidx.annotation.StringRes
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -14,17 +15,18 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.Icon
+import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TimePicker
 import androidx.compose.material3.rememberTimePickerState
-import androidx.annotation.StringRes
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -34,6 +36,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import kotlinx.datetime.LocalTime
 import me.ivanosh.tabex.R
 import me.ivanosh.tabex.domain.AdviceLevel
 import me.ivanosh.tabex.domain.DayPlan
@@ -41,7 +44,6 @@ import me.ivanosh.tabex.domain.Phase
 import me.ivanosh.tabex.domain.SmokingStage
 import me.ivanosh.tabex.domain.TabexGuide
 import me.ivanosh.tabex.domain.TabexSchedule
-import kotlinx.datetime.LocalTime
 
 /** Ряд кружков-таблеток, как на блистере: заполненные — принятые. */
 @Composable
@@ -54,29 +56,23 @@ fun PillDots(taken: Int, total: Int, modifier: Modifier = Modifier, size: Dp = 1
                 Modifier
                     .size(size)
                     .background(if (filled) color else Color.Transparent, CircleShape)
-                    .border(2.dp, color, CircleShape),
+                    .border(2.dp, color, CircleShape)
             )
         }
     }
 }
 
 @Composable
-fun AdviceCard(
-    title: String,
-    text: String,
-    level: AdviceLevel,
-    modifier: Modifier = Modifier,
-    action: (@Composable () -> Unit)? = null,
-) {
+fun AdviceCard(title: String, text: String, level: AdviceLevel, modifier: Modifier = Modifier, action: (@Composable () -> Unit)? = null) {
     val colors = when (level) {
         AdviceLevel.Info -> CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.secondaryContainer,
+            containerColor = MaterialTheme.colorScheme.secondaryContainer
         )
         AdviceLevel.Warning -> CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.errorContainer,
+            containerColor = MaterialTheme.colorScheme.errorContainer
         )
         AdviceLevel.Success -> CardDefaults.cardColors(
-            containerColor = MaterialTheme.colorScheme.tertiaryContainer,
+            containerColor = MaterialTheme.colorScheme.tertiaryContainer
         )
     }
     Card(modifier.fillMaxWidth(), colors = colors) {
@@ -100,7 +96,7 @@ fun Stepper(label: String, value: Int, range: IntRange, onChange: (Int) -> Unit)
             Modifier.width(40.dp),
             style = MaterialTheme.typography.titleLarge,
             fontWeight = FontWeight.Bold,
-            textAlign = TextAlign.Center,
+            textAlign = TextAlign.Center
         )
         FilledTonalIconButton(onClick = { onChange(value + 1) }, enabled = value < range.last) {
             Icon(Icons.Default.Add, contentDescription = stringResource(R.string.more))
@@ -115,7 +111,7 @@ fun TimePickerDialog(
     initial: LocalTime,
     onConfirm: (LocalTime) -> Unit,
     onDismiss: () -> Unit,
-    validate: (LocalTime) -> String? = { null },
+    validate: (LocalTime) -> String? = { null }
 ) {
     val state = rememberTimePickerState(initial.hour, initial.minute, is24Hour = true)
     val picked = LocalTime(state.hour, state.minute)
@@ -134,7 +130,7 @@ fun TimePickerDialog(
         confirmButton = {
             TextButton(onClick = { onConfirm(picked) }, enabled = error == null) { Text(stringResource(R.string.done)) }
         },
-        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.cancel)) } },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.cancel)) } }
     )
 }
 
@@ -145,11 +141,14 @@ fun ConfirmDialog(title: String, text: String, confirm: String, onConfirm: () ->
         title = { Text(title) },
         text = { Text(text) },
         confirmButton = {
-            TextButton(onClick = { onConfirm(); onDismiss() }) {
+            TextButton(onClick = {
+                onConfirm()
+                onDismiss()
+            }) {
                 Text(confirm, color = MaterialTheme.colorScheme.error)
             }
         },
-        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.cancel)) } },
+        dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.cancel)) } }
     )
 }
 
@@ -174,12 +173,11 @@ val Phase.tipRes: Int
     }
 
 @Composable
-fun dayPlanDescription(plan: DayPlan): String =
-    if (plan.day == TabexSchedule.COURSE_DAYS) {
-        stringResource(R.string.phase_last_day)
-    } else {
-        stringResource(plan.phase.descriptionRes)
-    }
+fun dayPlanDescription(plan: DayPlan): String = if (plan.day == TabexSchedule.COURSE_DAYS) {
+    stringResource(R.string.phase_last_day)
+} else {
+    stringResource(plan.phase.descriptionRes)
+}
 
 @Composable
 fun SmokingAdviceCard(day: Int) {
@@ -188,7 +186,7 @@ fun SmokingAdviceCard(day: Int) {
         SmokingStage.ReduceAllowed -> stringResource(R.string.smoking_reduce_title) to stringResource(
             R.string.smoking_reduce_text,
             TabexSchedule.QUIT_SMOKING_DEADLINE_DAY,
-            TabexGuide.daysUntilQuitDeadline(day),
+            TabexGuide.daysUntilQuitDeadline(day)
         )
         SmokingStage.QuitTomorrow ->
             stringResource(R.string.smoking_tomorrow_title) to stringResource(R.string.smoking_tomorrow_text)
@@ -198,4 +196,15 @@ fun SmokingAdviceCard(day: Int) {
             stringResource(R.string.smoking_none_title) to stringResource(R.string.smoking_none_text)
     }
     AdviceCard(title, text, stage.level)
+}
+
+/** Кнопка-действие внутри [AdviceCard]: цвет берётся от карточки, иначе на цветном фоне текст теряется. */
+@Composable
+fun AdviceAction(text: String, onClick: () -> Unit) {
+    TextButton(
+        onClick = onClick,
+        colors = ButtonDefaults.textButtonColors(contentColor = LocalContentColor.current)
+    ) {
+        Text(text, fontWeight = FontWeight.Bold)
+    }
 }

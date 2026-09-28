@@ -26,32 +26,32 @@ fun MilestoneDialog(milestone: Milestone, onDismiss: () -> Unit) {
         Milestone.FirstPill -> Triple(
             "🚀",
             stringResource(R.string.milestone_first_title),
-            stringResource(R.string.milestone_first_text),
+            stringResource(R.string.milestone_first_text)
         )
         is Milestone.DayComplete -> Triple(
             "✅",
             stringResource(R.string.milestone_day_title, milestone.day),
-            stringResource(R.string.milestone_day_text, TabexSchedule.COURSE_DAYS - milestone.day),
+            stringResource(R.string.milestone_day_text, TabexSchedule.COURSE_DAYS - milestone.day)
         )
         Milestone.QuitDayPassed -> Triple(
             "🚭",
             stringResource(R.string.milestone_quit_day_title),
-            stringResource(R.string.milestone_quit_day_text),
+            stringResource(R.string.milestone_quit_day_text)
         )
         is Milestone.PhaseComplete -> Triple(
             "📉",
             stringResource(R.string.milestone_phase_title),
-            stringResource(R.string.milestone_phase_text, stringResource(milestone.next.descriptionRes)),
+            stringResource(R.string.milestone_phase_text, stringResource(milestone.next.descriptionRes))
         )
         Milestone.HalfCourse -> Triple(
             "🌓",
             stringResource(R.string.milestone_half_title),
-            stringResource(R.string.milestone_half_text),
+            stringResource(R.string.milestone_half_text)
         )
         Milestone.CourseComplete -> Triple(
             "🏆",
             stringResource(R.string.milestone_complete_title),
-            stringResource(R.string.milestone_complete_text),
+            stringResource(R.string.milestone_complete_text)
         )
     }
     AlertDialog(
@@ -59,7 +59,7 @@ fun MilestoneDialog(milestone: Milestone, onDismiss: () -> Unit) {
         icon = { Text(emoji, style = MaterialTheme.typography.displayMedium) },
         title = { Text(title, textAlign = TextAlign.Center) },
         text = { Text(text, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth()) },
-        confirmButton = { Button(onClick = onDismiss) { Text(stringResource(R.string.milestone_continue)) } },
+        confirmButton = { Button(onClick = onDismiss) { Text(stringResource(R.string.milestone_continue)) } }
     )
 }
 
@@ -83,7 +83,7 @@ fun SmokingCheckDialog(day: Int, onQuit: () -> Unit, onStillSmoking: () -> Unit,
                     Text(stringResource(R.string.smoking_check_later))
                 }
             }
-        },
+        }
     )
 }
 
@@ -105,6 +105,6 @@ fun StopCourseDialog(onStop: (retryInDays: Int) -> Unit, onContinue: () -> Unit)
                     Text(stringResource(R.string.stop_course_continue))
                 }
             }
-        },
+        }
     )
 }

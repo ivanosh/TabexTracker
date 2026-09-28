@@ -1,5 +1,6 @@
 package me.ivanosh.tabex.domain
 
+import kotlin.time.Duration.Companion.minutes
 import kotlinx.datetime.DatePeriod
 import kotlinx.datetime.Instant
 import kotlinx.datetime.LocalDate
@@ -10,7 +11,6 @@ import kotlinx.datetime.daysUntil
 import kotlinx.datetime.plus
 import kotlinx.datetime.toInstant
 import kotlinx.datetime.toLocalDateTime
-import kotlin.time.Duration.Companion.minutes
 
 enum class CourseStatus { NotStarted, InProgress, Finished, Stopped }
 
@@ -20,7 +20,7 @@ data class NextDose(
     val index: Int,
     val pillsInDay: Int,
     val at: Instant,
-    val isOverdue: Boolean,
+    val isOverdue: Boolean
 )
 
 data class DayProgress(
@@ -31,7 +31,7 @@ data class DayProgress(
     val isToday: Boolean,
     val isPast: Boolean,
     /** День прошёл до начала учёта в приложении. */
-    val beforeTracking: Boolean,
+    val beforeTracking: Boolean
 ) {
     val isComplete: Boolean get() = taken >= plan.pills
 }
@@ -55,7 +55,7 @@ data class CourseSnapshot(
     val loggedDoses: Int,
     /** Пора спросить, удалось ли бросить курить. */
     val needsSmokingCheck: Boolean,
-    val retryReminderAt: Instant?,
+    val retryReminderAt: Instant?
 ) {
     val courseDay: Int get() = rawCourseDay.coerceIn(1, TabexSchedule.COURSE_DAYS)
     val progress: Float get() = totalTaken.toFloat() / TabexSchedule.TOTAL_PILLS
@@ -65,8 +65,7 @@ object CourseCalculator {
 
     fun courseDayOf(state: CourseState, date: LocalDate): Int = state.startDate.daysUntil(date) + 1
 
-    fun dateOf(state: CourseState, courseDay: Int): LocalDate =
-        state.startDate.plus(DatePeriod(days = courseDay - 1))
+    fun dateOf(state: CourseState, courseDay: Int): LocalDate = state.startDate.plus(DatePeriod(days = courseDay - 1))
 
     fun snapshot(state: CourseState, now: Instant, timeZone: TimeZone): CourseSnapshot {
         val today = now.toLocalDateTime(timeZone).date
@@ -94,7 +93,7 @@ object CourseCalculator {
                 cigarettes = cigarettesByDay[plan.day] ?: 0,
                 isToday = plan.day == rawDay,
                 isPast = plan.day < rawDay,
-                beforeTracking = beforeTracking,
+                beforeTracking = beforeTracking
             )
         }
 
@@ -118,7 +117,7 @@ object CourseCalculator {
             needsSmokingCheck = status == CourseStatus.InProgress &&
                 rawDay > TabexSchedule.QUIT_SMOKING_DEADLINE_DAY &&
                 state.smokingCheck == null,
-            retryReminderAt = state.retryReminderAtEpochMs?.let(Instant::fromEpochMilliseconds),
+            retryReminderAt = state.retryReminderAtEpochMs?.let(Instant::fromEpochMilliseconds)
         )
     }
 
@@ -133,7 +132,7 @@ object CourseCalculator {
         rawDay: Int,
         takenToday: List<DoseLog>,
         now: Instant,
-        timeZone: TimeZone,
+        timeZone: TimeZone
     ): Pair<NextDose?, Int> {
         if (rawDay > TabexSchedule.COURSE_DAYS) return null to 0
         if (rawDay < 1) return firstDoseOf(state, 1, now, timeZone) to 0

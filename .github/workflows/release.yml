@@ -1,0 +1,61 @@
+name: Release to Play Store
+
+on:
+  push:
+    tags:
+      - '[0-9]+.[0-9]+'
+      - '[0-9]+.[0-9]+.[0-9]+'
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: gradle
+
+      - name: Verify tag matches versionName
+        run: |
+          TAG_NAME="${GITHUB_REF_NAME}"
+          VERSION_NAME=$(grep -oP 'versionName\s*=\s*"\K[^"]+' androidApp/build.gradle.kts)
+          if [ "$TAG_NAME" != "$VERSION_NAME" ]; then
+            echo "::error::Tag ($TAG_NAME) does not match versionName in androidApp/build.gradle.kts ($VERSION_NAME). Bump versionName before tagging."
+            exit 1
+          fi
+
+      - name: Write Play service account credentials
+        run: echo '${{ secrets.PLAY_SERVICE_ACCOUNT_JSON }}' > androidApp/play-service-account.json
+
+      - name: Restore upload keystore
+        run: echo '${{ secrets.RELEASE_KEYSTORE_BASE64 }}' | base64 -d > release-key.keystore
+
+      - name: Grant execute permission for gradlew
+        run: chmod +x gradlew
+
+      - name: Ktlint and unit tests
+        run: ./gradlew ktlintCheck :shared:testDebugUnitTest
+
+      - name: Publish release bundle to Play Store (closed testing)
+        env:
+          BILLKEEPER_STORE_PASSWORD: ${{ secrets.BILLKEEPER_STORE_PASSWORD }}
+          BILLKEEPER_ALIAS: ${{ secrets.BILLKEEPER_ALIAS }}
+          BILLKEEPER_KEY_PASSWORD: ${{ secrets.BILLKEEPER_KEY_PASSWORD }}
+        run: ./gradlew :androidApp:publishBundle
+
+      - name: Upload AAB artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-aab
+          path: androidApp/build/outputs/bundle/release/*.aab
+          if-no-files-found: ignore
+
+      - name: Clean up credentials
+        if: always()
+        run: rm -f androidApp/play-service-account.json release-key.keystore

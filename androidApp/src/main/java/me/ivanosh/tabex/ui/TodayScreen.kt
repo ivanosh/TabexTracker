@@ -39,6 +39,9 @@ import androidx.compose.ui.res.stringArrayResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import kotlin.time.Duration.Companion.minutes
+import kotlinx.datetime.Instant
+import kotlinx.datetime.LocalDate
 import me.ivanosh.tabex.R
 import me.ivanosh.tabex.data.TabexCourse
 import me.ivanosh.tabex.domain.AdviceLevel
@@ -50,17 +53,9 @@ import me.ivanosh.tabex.domain.NextDose
 import me.ivanosh.tabex.domain.SmokingCheck
 import me.ivanosh.tabex.domain.TabexGuide
 import me.ivanosh.tabex.domain.TabexSchedule
-import kotlinx.datetime.Instant
-import kotlinx.datetime.LocalDate
-import kotlin.time.Duration.Companion.minutes
 
 @Composable
-fun TodayScreen(
-    snapshot: CourseSnapshot,
-    course: TabexCourse,
-    onTakePill: (Instant?) -> Unit,
-    onOpenNotificationSetup: () -> Unit,
-) {
+fun TodayScreen(snapshot: CourseSnapshot, course: TabexCourse, onTakePill: (Instant?) -> Unit, onOpenNotificationSetup: () -> Unit) {
     // Время приёма, которое пользователь указывает вручную; null — диалог закрыт.
     var logAtDate by remember { mutableStateOf<LocalDate?>(null) }
     var editing by remember { mutableStateOf<DoseLog?>(null) }
@@ -72,7 +67,7 @@ fun TodayScreen(
 
     LazyColumn(
         contentPadding = PaddingValues(16.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         item { RemindersBanner(onOpenNotificationSetup) }
         item { DayHeaderCard(snapshot) }
@@ -82,7 +77,7 @@ fun TodayScreen(
                 AdviceCard(
                     stringResource(R.string.not_started_title),
                     stringResource(R.string.not_started_text, snapshot.days.first().date.formatShort()),
-                    AdviceLevel.Info,
+                    AdviceLevel.Info
                 )
             }
 
@@ -90,7 +85,7 @@ fun TodayScreen(
                 AdviceCard(
                     stringResource(R.string.finished_title),
                     stringResource(R.string.finished_text, snapshot.totalTaken, TabexSchedule.TOTAL_PILLS),
-                    AdviceLevel.Success,
+                    AdviceLevel.Success
                 )
             }
 
@@ -106,7 +101,7 @@ fun TodayScreen(
                     level = AdviceLevel.Info,
                     action = {
                         Button(onClick = course::reset) { Text(stringResource(R.string.start_new_course)) }
-                    },
+                    }
                 )
             }
 
@@ -121,7 +116,7 @@ fun TodayScreen(
                             val early = dose != null && dose.index > 1 && dose.at - snapshot.now > 30.minutes
                             if (early) confirmEarlyAt = dose!!.at else onTakePill(null)
                         },
-                        onTakeAt = { logAtDate = snapshot.today },
+                        onTakeAt = { logAtDate = snapshot.today }
                     )
                 }
                 if (snapshot.leftoverToday > 0) {
@@ -129,7 +124,7 @@ fun TodayScreen(
                         AdviceCard(
                             pluralStringResource(R.plurals.leftover_title, snapshot.leftoverToday, snapshot.leftoverToday),
                             stringResource(R.string.leftover_text),
-                            AdviceLevel.Warning,
+                            AdviceLevel.Warning
                         )
                     }
                 }
@@ -141,10 +136,8 @@ fun TodayScreen(
                             stringResource(R.string.still_smoking_text),
                             AdviceLevel.Warning,
                             action = {
-                                TextButton(onClick = { showStopDialog = true }) {
-                                    Text(stringResource(R.string.stop_course_action))
-                                }
-                            },
+                                AdviceAction(stringResource(R.string.stop_course_action)) { showStopDialog = true }
+                            }
                         )
                     }
                 }
@@ -154,7 +147,7 @@ fun TodayScreen(
                     Text(
                         stringResource(TabexSchedule.phaseFor(day).tipRes),
                         style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                 }
                 item { Text(stringResource(R.string.taken_today), style = MaterialTheme.typography.titleMedium) }
@@ -166,7 +159,7 @@ fun TodayScreen(
                         dose = dose,
                         index = index + 1,
                         onEdit = { editing = dose },
-                        onDelete = { deleting = dose },
+                        onDelete = { deleting = dose }
                     )
                 }
             }
@@ -176,7 +169,7 @@ fun TodayScreen(
             Text(
                 stringResource(R.string.disclaimer),
                 style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
             )
         }
     }
@@ -187,7 +180,7 @@ fun TodayScreen(
             text = stringResource(R.string.early_pill_text, dueAt.formatTime()),
             confirm = stringResource(R.string.early_pill_confirm),
             onConfirm = { onTakePill(null) },
-            onDismiss = { confirmEarlyAt = null },
+            onDismiss = { confirmEarlyAt = null }
         )
     }
 
@@ -196,7 +189,7 @@ fun TodayScreen(
             day = snapshot.rawCourseDay,
             onQuit = { course.answerSmokingCheck(SmokingCheck.Quit) },
             onStillSmoking = { showStopDialog = true },
-            onLater = { smokingCheckPostponed = true },
+            onLater = { smokingCheckPostponed = true }
         )
     }
 
@@ -209,7 +202,7 @@ fun TodayScreen(
             onContinue = {
                 course.answerSmokingCheck(SmokingCheck.StillSmoking)
                 showStopDialog = false
-            },
+            }
         )
     }
 
@@ -222,7 +215,7 @@ fun TodayScreen(
                 logAtDate = null
             },
             onDismiss = { logAtDate = null },
-            validate = { if (date.at(it) > snapshot.now) futureError else null },
+            validate = { if (date.at(it) > snapshot.now) futureError else null }
         )
     }
 
@@ -237,7 +230,7 @@ fun TodayScreen(
                 editing = null
             },
             onDismiss = { editing = null },
-            validate = { if (date.at(it) > snapshot.now) futureError else null },
+            validate = { if (date.at(it) > snapshot.now) futureError else null }
         )
     }
 
@@ -246,11 +239,11 @@ fun TodayScreen(
             title = stringResource(R.string.delete_dose_title),
             text = stringResource(
                 R.string.delete_dose_text,
-                Instant.fromEpochMilliseconds(dose.takenAtEpochMs).formatTime(),
+                Instant.fromEpochMilliseconds(dose.takenAtEpochMs).formatTime()
             ),
             confirm = stringResource(R.string.delete),
             onConfirm = { course.deleteDose(dose.id) },
-            onDismiss = { deleting = null },
+            onDismiss = { deleting = null }
         )
     }
 }
@@ -266,23 +259,23 @@ private fun DayHeaderCard(snapshot: CourseSnapshot) {
                 } else {
                     snapshot.today.formatShort()
                 },
-                style = MaterialTheme.typography.headlineSmall,
+                style = MaterialTheme.typography.headlineSmall
             )
             if (plan != null) {
                 Text(
                     dayPlanDescription(plan),
-                    style = MaterialTheme.typography.bodyMedium,
+                    style = MaterialTheme.typography.bodyMedium
                 )
                 PillDots(taken = snapshot.takenToday.size, total = plan.pills)
             }
             LinearProgressIndicator(
                 progress = { snapshot.progress },
-                modifier = Modifier.fillMaxWidth(),
+                modifier = Modifier.fillMaxWidth()
             )
             Text(
                 stringResource(R.string.course_progress, snapshot.totalTaken, TabexSchedule.TOTAL_PILLS),
                 style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
             )
         }
     }
@@ -304,12 +297,12 @@ private fun NextDoseCard(snapshot: CourseSnapshot, onTakeNow: () -> Unit, onTake
                 dose!!
                 Text(
                     stringResource(if (overdue) R.string.time_to_take else R.string.next_pill),
-                    style = MaterialTheme.typography.titleMedium,
+                    style = MaterialTheme.typography.titleMedium
                 )
                 Text(
                     if (overdue && dose.index == 1) snapshot.now.formatTime() else dose.at.formatTime(),
                     style = MaterialTheme.typography.displayMedium,
-                    fontWeight = FontWeight.Bold,
+                    fontWeight = FontWeight.Bold
                 )
                 // Первая таблетка дня привязана к условному времени подъёма — опоздание от него не считаем.
                 val timing = when {
@@ -320,7 +313,7 @@ private fun NextDoseCard(snapshot: CourseSnapshot, onTakeNow: () -> Unit, onTake
                 Text(
                     listOfNotNull(stringResource(R.string.pill_n_of, dose.index, dose.pillsInDay), timing)
                         .joinToString(" · "),
-                    style = MaterialTheme.typography.bodyMedium,
+                    style = MaterialTheme.typography.bodyMedium
                 )
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     Button(onClick = onTakeNow) {
@@ -335,13 +328,13 @@ private fun NextDoseCard(snapshot: CourseSnapshot, onTakeNow: () -> Unit, onTake
                     Text(
                         stringResource(if (snapshot.leftoverToday > 0) R.string.enough_for_today else R.string.done_for_today),
                         Modifier.padding(start = 8.dp),
-                        style = MaterialTheme.typography.titleMedium,
+                        style = MaterialTheme.typography.titleMedium
                     )
                 }
                 if (dose != null) {
                     Text(
                         stringResource(R.string.tomorrow_first_pill, dose.courseDay, dose.at.formatTime()),
-                        style = MaterialTheme.typography.bodyMedium,
+                        style = MaterialTheme.typography.bodyMedium
                     )
                 }
                 // Ручная отметка нужна, только если сегодняшние таблетки не уместились в график;
@@ -368,7 +361,7 @@ private fun CigarettesCard(snapshot: CourseSnapshot, onAdd: () -> Unit, onRemove
                         stringResource(R.string.smoke_free_for, (snapshot.now - last).humanize())
                     },
                     style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
             FilledTonalIconButton(onClick = onRemove, enabled = snapshot.cigarettesToday > 0) {
@@ -393,7 +386,7 @@ private fun DoseRow(dose: DoseLog, index: Int, onEdit: () -> Unit, onDelete: () 
                 IconButton(onClick = onEdit) { Icon(Icons.Default.Edit, contentDescription = stringResource(R.string.edit_time)) }
                 IconButton(onClick = onDelete) { Icon(Icons.Default.Delete, contentDescription = stringResource(R.string.delete)) }
             }
-        },
+        }
     )
 }
 
@@ -405,7 +398,7 @@ private fun RemindersBanner(onSetup: () -> Unit) {
         title = stringResource(R.string.reminders_not_set_title),
         text = stringResource(R.string.reminders_not_set_text),
         level = AdviceLevel.Warning,
-        action = { TextButton(onClick = onSetup) { Text(stringResource(R.string.set_up)) } },
+        action = { AdviceAction(stringResource(R.string.set_up), onSetup) }
     )
 }
 
@@ -420,9 +413,9 @@ private fun BenefitCard(day: Int) {
         text = todays[shown % todays.size],
         level = AdviceLevel.Success,
         action = if (todays.size > 1) {
-            { TextButton(onClick = { shown++ }) { Text(stringResource(R.string.benefit_more)) } }
+            { AdviceAction(stringResource(R.string.benefit_more)) { shown++ } }
         } else {
             null
-        },
+        }
     )
 }

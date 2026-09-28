@@ -11,3 +11,6 @@ build/
 xcuserdata/
 *.xcworkspace/xcuserdata/
 iosApp/Pods/
+/androidApp/play-service-account.json
+*.keystore
+*.jks
