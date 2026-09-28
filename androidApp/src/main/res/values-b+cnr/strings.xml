@@ -34,7 +34,7 @@
     <string name="onboarding_subtitle">Vaš saputnik kroz terapiju: podsjeća vas na svaku tabletu i prilagođava raspored stvarnom vremenu uzimanja.</string>
     <string name="onboarding_summary_title">Terapija ukratko</string>
     <string name="onboarding_summary_1">• 25 dana, 100 tableta</string>
-    <string name="onboarding_summary_2">• Prvih dana: tableta na svaka 2 sata, zatim rjeđe</string>
+    <string name="onboarding_summary_2">• Dani 1–3: 6 tableta dnevno, u razmaku od 2 sata; kasnije manje tableta s dužim pauzama</string>
     <string name="onboarding_summary_3">• Prvih dana smijete pušiti između tableta, uz smanjivanje; prestanite najkasnije do 5. dana</string>
     <string name="onboarding_question">Kako počinjete?</string>
     <string name="onboarding_start_today">Počinjem danas</string>
@@ -49,16 +49,16 @@
 
     <!-- Phases -->
     <string name="phase_days">Dani %1$d–%2$d</string>
-    <string name="phase_first">6 tableta, na svaka 2 sata</string>
-    <string name="phase_second">5 tableta, na svaka 2,5 sata</string>
-    <string name="phase_third">4 tablete, na svaka 3 sata</string>
-    <string name="phase_fourth">3 tablete, na svakih 5 sati</string>
+    <string name="phase_first">6 tableta dnevno, u razmaku od 2 sata</string>
+    <string name="phase_second">5 tableta dnevno, u razmaku od 2,5 sata</string>
+    <string name="phase_third">4 tablete dnevno, u razmaku od 3 sata</string>
+    <string name="phase_fourth">3 tablete dnevno, u razmaku od 5 sati</string>
     <string name="phase_fifth">1–2 tablete dnevno</string>
     <string name="phase_last_day">Posljednji dan: 1 tableta</string>
-    <string name="phase_tip_first">Dani 1–3: najintenzivniji dio, tableta na svaka 2 sata. Postepeno smanjujte broj cigareta.</string>
-    <string name="phase_tip_second">Dani 4–12: tableta na svaka 2,5 sata. Potpuno prestanite da pušite najkasnije do 5. dana.</string>
-    <string name="phase_tip_third">Dani 13–16: razmak se povećava na 3 sata.</string>
-    <string name="phase_tip_fourth">Dani 17–20: tableta na svakih 5 sati.</string>
+    <string name="phase_tip_first">Dani 1–3: najintenzivnija faza, 6 tableta dnevno, u razmaku od 2 sata. Postepeno smanjujte broj cigareta.</string>
+    <string name="phase_tip_second">Dani 4–12: 5 tableta dnevno, u razmaku od 2,5 sata. Potpuno prestanite da pušite najkasnije do 5. dana.</string>
+    <string name="phase_tip_third">Dani 13–16: 4 tablete dnevno, u razmaku od 3 sata.</string>
+    <string name="phase_tip_fourth">Dani 17–20: 3 tablete dnevno, u razmaku od 5 sati.</string>
     <string name="phase_tip_fifth">Dani 21–25: 1–2 tablete dnevno. Završnica!</string>
 
     <!-- Smoking -->
@@ -113,8 +113,6 @@
     <string name="edit_dose_title">Izmjena vremena uzimanja</string>
     <string name="delete_dose_title">Obrisati ovo uzimanje?</string>
     <string name="delete_dose_text">Tableta unesena u %1$s biće uklonjena, a raspored ponovo izračunat.</string>
-    <string name="exact_alarm_title">Podsjetnici mogu kasniti</string>
-    <string name="exact_alarm_text">Dozvolite precizne alarme kako bi obavještenja stizala tačno na vrijeme.</string>
     <string name="allow">Dozvoli</string>
 
     <!-- Course -->
@@ -132,15 +130,11 @@
     <!-- Settings -->
     <string name="settings_reminders">Podsjetnici</string>
     <string name="settings_first_pill">Prva tableta u danu</string>
-    <string name="settings_quiet_after">Bez podsjetnika poslije</string>
-    <string name="settings_repeat">Ponovi ako nije uneseno</string>
     <string name="repeat_off">Isključeno</string>
-    <string name="repeat_minutes">%1$d min</string>
     <string name="settings_reset">Poništi terapiju i počni ispočetka</string>
     <string name="reset_title">Poništiti terapiju?</string>
     <string name="reset_text">Cijela istorija tableta i cigareta biće obrisana.</string>
     <string name="reset">Poništi</string>
-    <string name="error_wake_before_bed">Jutro mora biti prije vremena za spavanje</string>
 
     <!-- Guide: from the official Tabex (cytisine 1.5 mg) package leaflet -->
     <string name="guide_how_title">Kako uzimati</string>
@@ -188,4 +182,115 @@
         <item>Bolesti bubrega ili jetre, feohromocitom, dijabetes, šizofrenija.</item>
         <item>Ne uzimati zajedno s lijekovima protiv tuberkuloze.</item>
     </string-array>
+
+    <!-- Onboarding steps & reminder setup -->
+    <string name="next">Dalje</string>
+    <string name="back">Nazad</string>
+    <string name="notif_setup_title">Podešavanje podsjetnika</string>
+    <string name="notif_setup_subtitle">Raspored funkcioniše samo ako ne propuštate tablete. Dajte aplikaciji nekoliko dozvola kako bi vas podsjetnici uvijek stigli.</string>
+    <string name="notif_perm_title">Obavještenja</string>
+    <string name="notif_perm_text">Potrebna su da vas podsjete na svaku tabletu.</string>
+    <string name="exact_perm_title">Precizni alarmi</string>
+    <string name="exact_perm_text">Da podsjetnici stižu tačno na vrijeme, a ne nekoliko minuta kasnije.</string>
+    <string name="dnd_title">Ne uznemiravaj</string>
+    <string name="dnd_text">Opciono. Ako koristite režim Ne uznemiravaj, dodajte Tabex među dozvoljene aplikacije kako bi podsjetnici ipak stizali: Režimi → Ne uznemiravaj → Aplikacije.</string>
+    <string name="status_allowed">Dozvoljeno</string>
+    <string name="open_settings">Otvori podešavanja</string>
+    <string name="reminders_not_set_title">Podsjetnici možda neće stići</string>
+    <string name="reminders_not_set_text">Nedostaju neke dozvole. Bez njih možete propustiti tabletu.</string>
+    <string name="set_up">Podesi</string>
+    <string name="settings_notifications">Podešavanje obavještenja</string>
+    <string name="retry_notification_title">Spremni da ponovo probate Tabex?</string>
+    <string name="retry_notification_text">Prošlo je nekoliko mjeseci. Ako i dalje želite da prestanete da pušite, možete započeti novu terapiju.</string>
+
+    <!-- Motivation -->
+    <string name="milestone_continue">Nastavi</string>
+    <string name="milestone_first_title">Put je počeo</string>
+    <string name="milestone_first_text">Prva tableta je unesena. Svaka sljedeća vas približava životu bez cigareta.</string>
+    <string name="milestone_day_title">%1$d. dan završen!</string>
+    <string name="milestone_day_text">Sve današnje tablete su uzete. Odlična disciplina! Preostalo dana: %1$d.</string>
+    <string name="milestone_quit_day_title">Dan prestanka savladan</string>
+    <string name="milestone_quit_day_text">5. dan je iza vas, a to je bio najteži dio. Od sada je svaki dan bez cigareta pobjeda.</string>
+    <string name="milestone_phase_title">Faza završena</string>
+    <string name="milestone_phase_text">Od sjutra je raspored lakši: %1$s.</string>
+    <string name="milestone_half_title">Pola puta je iza vas</string>
+    <string name="milestone_half_text">50 tableta je iza vas. Samo tako nastavite, druga polovina je lakša.</string>
+    <string name="milestone_complete_title">Terapija završena!</string>
+    <string name="milestone_complete_text">25 dana, gotovo. Uspjeli ste! Klonite se cigareta: najtežu bitku ste već dobili.</string>
+    <string-array name="motivation">
+        <item>Samo tako! 💪</item>
+        <item>Odlično, tačno po rasporedu!</item>
+        <item>Korak bliže životu bez dima.</item>
+        <item>Sjajno vam ide!</item>
+        <item>Svaka tableta se računa. Bravo!</item>
+        <item>Budite jaki, možete vi to!</item>
+        <item>Tako treba! 🙌</item>
+        <item>Pluća vam zahvaljuju.</item>
+    </string-array>
+
+    <!-- Smoking check and pausing the course -->
+    <string name="smoking_check_title">%1$d. dan: jeste li prestali da pušite?</string>
+    <string name="smoking_check_text">Prema uputstvu, pušenje treba prekinuti do 5. dana. Iskren odgovor pomaže da odlučite da li da nastavite terapiju.</string>
+    <string name="smoking_check_quit">Da, ne pušim</string>
+    <string name="smoking_check_still">Ne, još pušim</string>
+    <string name="smoking_check_later">Pitaj me kasnije</string>
+    <string name="stop_course_title">Razmislite o pauziranju terapije</string>
+    <string name="stop_course_text">Ako ne možete da prestanete da pušite, uputstvo preporučuje prekid terapije i novi pokušaj za 2–3 mjeseca. Pušenje tokom uzimanja Tabexa pojačava neželjena dejstva nikotina. Kada da vas podsjetimo?</string>
+    <string name="stop_course_remind_in">Podsjeti me za %1$d dana</string>
+    <string name="stop_course_continue">Ipak nastavi terapiju</string>
+    <string name="stop_course_action">Pauziraj terapiju</string>
+    <string name="stopped_title">Terapija pauzirana</string>
+    <string name="stopped_text">Podsjetićemo vas na novu terapiju %1$s. Do tada pokušajte da pušite manje i vratite se kada budete spremni.</string>
+    <string name="stopped_text_no_date">Započnite novu terapiju kada god budete spremni.</string>
+    <string name="start_new_course">Započni novu terapiju</string>
+
+    <!-- Daily quit-smoking benefits (NHS, American Cancer Society), ordered along the course -->
+    <string name="benefit_title">Zašto se isplati</string>
+    <string name="benefit_more">Još jedna</string>
+    <string-array name="quit_benefits">
+        <item>Svaka cigareta koju preskočite smanjuje ugljen-monoksid u krvi, gas koji tijelu oduzima kiseonik.</item>
+        <item>Smanjivanje već štedi novac. Izračunajte koliko mjesečno potrošite na cigarete i pomnožite s dvanaest.</item>
+        <item>Svaka cigareta oduzima 5–7 minuta. Pola paklice dnevno znači više od sat vremena vašeg dana.</item>
+        <item>Porodica i prijatelji više ne udišu pasivni dim, koji je posebno štetan za djecu i kućne ljubimce.</item>
+        <item>Dajete primjer: djeca nepušača rjeđe počinju da puše.</item>
+        <item>Vaš dom, automobil i odjeća prestaće da mirišu na dim.</item>
+        <item>Dah i kosa biće svježi, bez žvakaćih guma i parfema koji bi prikrivali miris.</item>
+        <item>Nema više planiranja dana oko pauza za cigaretu niti izlazaka napolje po kiši i hladnoći.</item>
+        <item>20 minuta poslije posljednje cigarete puls i krvni pritisak počinju da opadaju.</item>
+        <item>Poslije 8 sati ugljen-monoksid u krvi se prepolovljava, a nivo kiseonika se vraća ka normalnom.</item>
+        <item>U roku od 24 sata do nekoliko dana ugljen-monoksid u krvi pada na normalan nivo, a nikotin na nulu.</item>
+        <item>Poslije 48 sati nervni završeci počinju da se oporavljaju, a ukus i miris da se poboljšavaju.</item>
+        <item>Hrana je ukusnija: čula ukusa se oporavljaju u roku od nekoliko dana od prestanka.</item>
+        <item>Poslije 72 sata lakše se diše jer se disajni putevi opuštaju, a energija raste.</item>
+        <item>Pluća počinju da izbacuju sluz i katran. Privremeni kašalj je znak čišćenja, a ne pogoršanja.</item>
+        <item>Nikotinska apstinencija je najjača prvih dana, a zatim svakog dana slabi. Najteži dio prolazi.</item>
+        <item>Žudnja traje samo nekoliko minuta. Popijte malo vode ili se kratko prošetajte i proći će.</item>
+        <item>Zubi i nokti prestaju da žute.</item>
+        <item>Koža dobija više kiseonika i hranljivih materija, pa ten postaje svjetliji.</item>
+        <item>Kada apstinencija prođe, san se poboljšava: nikotin vas više ne budi noću.</item>
+        <item>U roku od 2–12 nedjelja cirkulacija se poboljšava, pa su hodanje i trčanje lakši.</item>
+        <item>Stepenice postaju lakše: nedostatak vazduha pri svakodnevnim aktivnostima se smanjuje.</item>
+        <item>Bolja cirkulacija znači toplije šake i stopala.</item>
+        <item>Čulo mirisa se vraća i osjetićete mirise koje ste zaboravili.</item>
+        <item>Desni dobijaju bolji dotok krvi, što smanjuje rizik od bolesti desni i gubitka zuba.</item>
+        <item>Imunitet se oporavlja: s vremenom ćete rjeđe dobijati prehlade i infekcije grudnog koša.</item>
+        <item>Rane i modrice brže zarastaju kada krv nosi više kiseonika.</item>
+        <item>Tokom 1–9 mjeseci kašalj i zviždanje u grudima se smanjuju jer se sitne dlačice u plućima (cilije) obnavljaju.</item>
+        <item>U roku od 3–9 mjeseci funkcija pluća može se poboljšati do 10%.</item>
+        <item>Već 6 nedjelja poslije prestanka anksioznost, depresija i stres se smanjuju u poređenju s nastavkom pušenja.</item>
+        <item>Pušenje ne ublažava stres, već samo nikotinsku apstinenciju. Bez nikotina svakodnevno raspoloženje se popravlja.</item>
+        <item>Prestanak pušenja poboljšava plodnost i povećava šanse za začeće i kod žena i kod muškaraca.</item>
+        <item>Kod muškaraca bolji protok krvi smanjuje rizik od erektilne disfunkcije.</item>
+        <item>Vježbanje je prijatnije: do mišića stiže više kiseonika.</item>
+        <item>Poslije 1 godine rizik od srčanog udara je upola manji nego kod pušača.</item>
+        <item>U roku od 5–10 godina rizik od raka usne duplje, grla i grkljana se prepolovljava, a rizik od moždanog udara opada.</item>
+        <item>Poslije 10 godina rizik od smrti od raka pluća je otprilike upola manji nego kod pušača.</item>
+        <item>Poslije 15 godina rizik od koronarne bolesti srca je blizu rizika osobe koja nikada nije pušila.</item>
+        <item>Prestanak pušenja smanjuje rizik od dijabetesa tipa 2, osteoporoze, bolesti očiju i demencije.</item>
+        <item>Prestanak prije 40. godine otklanja oko 90% dodatnog rizika od smrti zbog pušenja. Nikada nije kasno, a što prije, to bolje.</item>
+    </string-array>
+    <string name="settings_repeat_minutes">Ponovi ako nije uneseno, min</string>
+    <string name="early_pill_title">Prerano?</string>
+    <string name="early_pill_text">Sljedeća tableta je predviđena u %1$s. Ne preporučuje se uzimanje tableta češće od rasporeda. Ipak unijeti?</string>
+    <string name="early_pill_confirm">Ipak unesi</string>
 </resources>

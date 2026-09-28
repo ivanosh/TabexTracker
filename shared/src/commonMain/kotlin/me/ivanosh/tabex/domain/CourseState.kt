@@ -17,11 +17,12 @@ data class ReminderSettings(
     val enabled: Boolean = true,
     /** Время первой таблетки дня, минуты от полуночи. */
     val wakeMinutes: Int = 8 * 60,
-    /** Не напоминать позже этого времени, минуты от полуночи. */
-    val bedMinutes: Int = 23 * 60,
     /** Через сколько минут повторить напоминание, если таблетка не отмечена. */
     val repeatMinutes: Int = 15,
 )
+
+@Serializable
+enum class SmokingCheck { Quit, StillSmoking }
 
 @Serializable
 data class CourseState(
@@ -32,4 +33,10 @@ data class CourseState(
     val doses: List<DoseLog> = emptyList(),
     val cigarettesEpochMs: List<Long> = emptyList(),
     val settings: ReminderSettings = ReminderSettings(),
+    /** Ответ на вопрос «удалось ли бросить курить», который задаётся после крайнего срока. */
+    val smokingCheck: SmokingCheck? = null,
+    /** Курс прерван (например, не удалось бросить курить) — напоминания о таблетках больше не нужны. */
+    val stoppedAtEpochMs: Long? = null,
+    /** Когда напомнить о повторном курсе. */
+    val retryReminderAtEpochMs: Long? = null,
 )

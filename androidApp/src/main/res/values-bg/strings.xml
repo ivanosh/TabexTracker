@@ -33,7 +33,7 @@
     <string name="onboarding_subtitle">Вашият помощник по време на курса: напомня за всяка таблетка и нагласява графика според реалното време на прием.</string>
     <string name="onboarding_summary_title">Курсът накратко</string>
     <string name="onboarding_summary_1">• 25 дни, 100 таблетки</string>
-    <string name="onboarding_summary_2">• Първите дни: таблетка на всеки 2 часа, после по-рядко</string>
+    <string name="onboarding_summary_2">• Дни 1–3: 6 таблетки дневно през 2 часа; след това по-малко таблетки с по-дълги паузи</string>
     <string name="onboarding_summary_3">• През първите дни може да пушите между таблетките, като намалявате цигарите; спрете най-късно до 5-ия ден</string>
     <string name="onboarding_question">Как започвате?</string>
     <string name="onboarding_start_today">Започвам днес</string>
@@ -48,16 +48,16 @@
 
     <!-- Phases -->
     <string name="phase_days">Дни %1$d–%2$d</string>
-    <string name="phase_first">6 таблетки, на всеки 2 часа</string>
-    <string name="phase_second">5 таблетки, на всеки 2,5 часа</string>
-    <string name="phase_third">4 таблетки, на всеки 3 часа</string>
-    <string name="phase_fourth">3 таблетки, на всеки 5 часа</string>
+    <string name="phase_first">6 таблетки дневно, през 2 часа</string>
+    <string name="phase_second">5 таблетки дневно, през 2,5 часа</string>
+    <string name="phase_third">4 таблетки дневно, през 3 часа</string>
+    <string name="phase_fourth">3 таблетки дневно, през 5 часа</string>
     <string name="phase_fifth">1–2 таблетки дневно</string>
     <string name="phase_last_day">Последен ден: 1 таблетка</string>
-    <string name="phase_tip_first">Дни 1–3: най-интензивната част, таблетка на всеки 2 часа. Постепенно намалявайте цигарите.</string>
-    <string name="phase_tip_second">Дни 4–12: таблетка на всеки 2,5 часа. Спрете напълно пушенето най-късно до 5-ия ден.</string>
-    <string name="phase_tip_third">Дни 13–16: интервалът се увеличава до 3 часа.</string>
-    <string name="phase_tip_fourth">Дни 17–20: таблетка на всеки 5 часа.</string>
+    <string name="phase_tip_first">Дни 1–3: най-интензивният етап, 6 таблетки дневно през 2 часа. Постепенно намалявайте цигарите.</string>
+    <string name="phase_tip_second">Дни 4–12: 5 таблетки дневно през 2,5 часа. Спрете напълно пушенето най-късно до 5-ия ден.</string>
+    <string name="phase_tip_third">Дни 13–16: 4 таблетки дневно през 3 часа.</string>
+    <string name="phase_tip_fourth">Дни 17–20: 3 таблетки дневно през 5 часа.</string>
     <string name="phase_tip_fifth">Дни 21–25: 1–2 таблетки дневно. Финалната права!</string>
 
     <!-- Smoking -->
@@ -111,8 +111,6 @@
     <string name="edit_dose_title">Промяна на часа на прием</string>
     <string name="delete_dose_title">Да се изтрие ли този прием?</string>
     <string name="delete_dose_text">Таблетката, отбелязана в %1$s, ще бъде премахната и графикът ще бъде преизчислен.</string>
-    <string name="exact_alarm_title">Напомнянията може да закъсняват</string>
-    <string name="exact_alarm_text">Разрешете точните аларми, за да пристигат известията навреме.</string>
     <string name="allow">Разреши</string>
 
     <!-- Course -->
@@ -129,15 +127,11 @@
     <!-- Settings -->
     <string name="settings_reminders">Напомняния</string>
     <string name="settings_first_pill">Първа таблетка за деня</string>
-    <string name="settings_quiet_after">Без напомняния след</string>
-    <string name="settings_repeat">Повтаряне, ако не е отбелязано</string>
     <string name="repeat_off">Изкл.</string>
-    <string name="repeat_minutes">%1$d мин</string>
     <string name="settings_reset">Нулирай курса и започни отначало</string>
     <string name="reset_title">Нулиране на курса?</string>
     <string name="reset_text">Цялата история на таблетките и цигарите ще бъде изтрита.</string>
     <string name="reset">Нулирай</string>
-    <string name="error_wake_before_bed">Сутрешният час трябва да е преди часа за лягане</string>
 
     <!-- Guide: from the official Tabex (cytisine 1.5 mg) package leaflet -->
     <string name="guide_how_title">Начин на приложение</string>
@@ -185,4 +179,115 @@
         <item>Бъбречни или чернодробни заболявания, феохромоцитом, диабет, шизофрения.</item>
         <item>Не приемайте едновременно с противотуберкулозни лекарства.</item>
     </string-array>
+
+    <!-- Onboarding steps & reminder setup -->
+    <string name="next">Напред</string>
+    <string name="back">Назад</string>
+    <string name="notif_setup_title">Настройка на напомнянията</string>
+    <string name="notif_setup_subtitle">Схемата работи само ако не пропускате таблетки. Дайте на приложението няколко разрешения, за да получавате напомнянията винаги.</string>
+    <string name="notif_perm_title">Известия</string>
+    <string name="notif_perm_text">Нужни са, за да ви напомняме за всяка таблетка.</string>
+    <string name="exact_perm_title">Точни аларми</string>
+    <string name="exact_perm_text">За да пристигат напомнянията точно навреме, а не с няколко минути закъснение.</string>
+    <string name="dnd_title">Не безпокойте</string>
+    <string name="dnd_text">По желание. Ако използвате „Не безпокойте“, добавете Табекс към разрешените приложения, за да получавате напомнянията: Режими → Не безпокойте → Приложения.</string>
+    <string name="status_allowed">Разрешено</string>
+    <string name="open_settings">Отвори настройките</string>
+    <string name="reminders_not_set_title">Напомнянията може да не пристигат</string>
+    <string name="reminders_not_set_text">Липсват някои разрешения. Без тях може да пропуснете таблетка.</string>
+    <string name="set_up">Настрой</string>
+    <string name="settings_notifications">Настройка на известията</string>
+    <string name="retry_notification_title">Готови ли сте да опитате пак с Табекс?</string>
+    <string name="retry_notification_text">Минаха няколко месеца. Ако все още искате да спрете цигарите, можете да започнете нов курс.</string>
+
+    <!-- Motivation -->
+    <string name="milestone_continue">Продължавам</string>
+    <string name="milestone_first_title">Пътят започна</string>
+    <string name="milestone_first_text">Първата таблетка е отбелязана. Всяка следваща ви приближава до живот без цигари.</string>
+    <string name="milestone_day_title">Ден %1$d е завършен!</string>
+    <string name="milestone_day_text">Всички таблетки за днес са взети. Страхотна дисциплина! Оставащи дни: %1$d.</string>
+    <string name="milestone_quit_day_title">Денят за спиране е покорен</string>
+    <string name="milestone_quit_day_text">5-ият ден е зад гърба ви, а това беше най-трудното. Оттук нататък всеки ден без цигари е победа.</string>
+    <string name="milestone_phase_title">Етапът е завършен</string>
+    <string name="milestone_phase_text">От утре схемата става по-лека: %1$s.</string>
+    <string name="milestone_half_title">Половината път</string>
+    <string name="milestone_half_text">50 таблетки са зад гърба ви. Продължавайте така, втората половина е по-лесна.</string>
+    <string name="milestone_complete_title">Курсът е завършен!</string>
+    <string name="milestone_complete_text">25 дни, готово. Успяхте! Стойте далеч от цигарите: най-трудната битка вече е спечелена.</string>
+    <string-array name="motivation">
+        <item>Продължавайте така! 💪</item>
+        <item>Браво, точно по график!</item>
+        <item>Още една крачка към живот без цигари.</item>
+        <item>Справяте се чудесно!</item>
+        <item>Всяка таблетка е важна. Браво!</item>
+        <item>Дръжте се, ще успеете!</item>
+        <item>Така се прави! 🙌</item>
+        <item>Белите ви дробове ви благодарят.</item>
+    </string-array>
+
+    <!-- Smoking check and pausing the course -->
+    <string name="smoking_check_title">Ден %1$d: спряхте ли цигарите?</string>
+    <string name="smoking_check_text">Според листовката пушенето трябва да бъде спряно до 5-ия ден. Честният отговор помага да решите дали да продължите курса.</string>
+    <string name="smoking_check_quit">Да, не пуша</string>
+    <string name="smoking_check_still">Не, още пуша</string>
+    <string name="smoking_check_later">Попитай ме по-късно</string>
+    <string name="stop_course_title">Помислете за прекъсване на курса</string>
+    <string name="stop_course_text">Ако не успявате да спрете цигарите, листовката препоръчва да прекратите лечението и да опитате отново след 2–3 месеца. Пушенето по време на приема на Табекс засилва нежеланите ефекти на никотина. Кога да ви напомним?</string>
+    <string name="stop_course_remind_in">Напомни ми след %1$d дни</string>
+    <string name="stop_course_continue">Продължи курса въпреки това</string>
+    <string name="stop_course_action">Прекъсни курса</string>
+    <string name="stopped_title">Курсът е прекъснат</string>
+    <string name="stopped_text">Ще ви напомним за нов курс на %1$s. Дотогава се опитайте да пушите по-малко и се върнете, когато сте готови.</string>
+    <string name="stopped_text_no_date">Започнете нов курс, когато сте готови.</string>
+    <string name="start_new_course">Започни нов курс</string>
+
+    <!-- Daily quit-smoking benefits (NHS, American Cancer Society), ordered along the course -->
+    <string name="benefit_title">Защо си струва</string>
+    <string name="benefit_more">Още един</string>
+    <string-array name="quit_benefits">
+        <item>Всяка цигара, която пропуснете, намалява въглеродния оксид в кръвта ви – газа, който лишава организма от кислород.</item>
+        <item>Намаляването вече спестява пари. Пресметнете колко харчите за цигари за месец и го умножете по дванадесет.</item>
+        <item>Всяка цигара отнема 5–7 минути. Половин кутия дневно прави повече от час от деня ви.</item>
+        <item>Семейството и приятелите ви спират да дишат пасивен дим, който е особено вреден за децата и домашните любимци.</item>
+        <item>Давате пример: децата на непушачи по-рядко започват да пушат.</item>
+        <item>Домът, колата и дрехите ви ще спрат да миришат на дим.</item>
+        <item>Дъхът и косата ви ще ухаят свежо, без нужда от дъвка или парфюм, за да прикриете миризмата.</item>
+        <item>Без повече планиране на деня около паузите за цигара и излизане навън в дъжд и студ.</item>
+        <item>20 минути след последната цигара пулсът и кръвното налягане започват да спадат.</item>
+        <item>След 8 часа въглеродният оксид в кръвта намалява наполовина, а нивото на кислорода се връща към нормата.</item>
+        <item>В рамките на 24 часа до няколко дни въглеродният оксид в кръвта спада до нормата, а никотинът – до нула.</item>
+        <item>След 48 часа нервните окончания започват да се възстановяват, а вкусът и обонянието – да се подобряват.</item>
+        <item>Храната е по-вкусна: вкусовите рецептори се възстановяват в рамките на дни след спирането.</item>
+        <item>След 72 часа дишането става по-леко, тъй като дихателните пътища се отпускат, а енергията ви се увеличава.</item>
+        <item>Белите ви дробове започват да се изчистват от слуз и катран. Временната кашлица е признак на прочистване, а не на влошаване.</item>
+        <item>Никотиновият абстинентен синдром е най-силен през първите дни и след това отслабва всеки ден. Най-трудното отминава.</item>
+        <item>Желанието за цигара трае само няколко минути. Пийнете вода или се разходете малко и то ще отмине.</item>
+        <item>Зъбите и ноктите ви спират да пожълтяват.</item>
+        <item>Кожата ви получава повече кислород и хранителни вещества, затова тенът ви става по-свеж.</item>
+        <item>Когато абстиненцията отмине, сънят се подобрява: никотинът вече не ви буди през нощта.</item>
+        <item>В рамките на 2–12 седмици кръвообращението се подобрява и ходенето и тичането стават по-лесни.</item>
+        <item>Стълбите стават по-лесни: задухът при ежедневни дейности намалява.</item>
+        <item>По-доброто кръвообращение означава по-топли ръце и крака.</item>
+        <item>Обонянието ви се връща и ще усещате аромати, които сте забравили.</item>
+        <item>Венците ви се кръвоснабдяват по-добре, което намалява риска от заболявания на венците и загуба на зъби.</item>
+        <item>Имунната ви система се възстановява: с времето ще боледувате по-рядко от настинки и гръдни инфекции.</item>
+        <item>Раните и синините заздравяват по-бързо, когато кръвта ви пренася повече кислород.</item>
+        <item>За 1–9 месеца кашлицата и хриптенето намаляват, тъй като малките власинки в белите дробове (ресничките) израстват отново.</item>
+        <item>В рамките на 3–9 месеца функцията на белите ви дробове може да се подобри с до 10%.</item>
+        <item>Още 6 седмици след спирането тревожността, депресията и стресът намаляват в сравнение с продължаването на пушенето.</item>
+        <item>Пушенето не облекчава стреса, а само симптомите на никотиновата абстиненция. Без никотин ежедневното ви настроение се подобрява.</item>
+        <item>Спирането на цигарите подобрява плодовитостта и увеличава шанса за зачеване както при жените, така и при мъжете.</item>
+        <item>При мъжете по-доброто кръвообращение намалява риска от еректилна дисфункция.</item>
+        <item>Физическите упражнения са по-приятни: към мускулите достига повече кислород.</item>
+        <item>След 1 година рискът от инфаркт е наполовина по-малък от този при пушач.</item>
+        <item>В рамките на 5–10 години рискът от рак на устата, гърлото и ларинкса намалява наполовина, а рискът от инсулт спада.</item>
+        <item>След 10 години рискът от смърт от рак на белия дроб е около два пъти по-нисък от този при пушач.</item>
+        <item>След 15 години рискът от исхемична болест на сърцето е близък до този при човек, който никога не е пушил.</item>
+        <item>Спирането на цигарите намалява риска от диабет тип 2, остеопороза, очни заболявания и деменция.</item>
+        <item>Спирането преди 40-годишна възраст премахва около 90% от допълнителния риск от смърт, свързан с пушенето. Никога не е късно, а колкото по-рано, толкова по-добре.</item>
+    </string-array>
+    <string name="settings_repeat_minutes">Повтаряне, ако не е отбелязано, мин</string>
+    <string name="early_pill_title">Твърде рано?</string>
+    <string name="early_pill_text">Следващата таблетка е в %1$s. Не се препоръчва да приемате таблетки по-често от графика. Да се отбележи ли все пак?</string>
+    <string name="early_pill_confirm">Отбележи все пак</string>
 </resources>

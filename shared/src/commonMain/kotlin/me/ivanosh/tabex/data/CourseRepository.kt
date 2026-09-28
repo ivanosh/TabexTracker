@@ -4,6 +4,7 @@ import me.ivanosh.tabex.domain.CourseCalculator
 import me.ivanosh.tabex.domain.CourseState
 import me.ivanosh.tabex.domain.DoseLog
 import me.ivanosh.tabex.domain.ReminderSettings
+import me.ivanosh.tabex.domain.SmokingCheck
 import me.ivanosh.tabex.domain.TabexSchedule
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -80,6 +81,13 @@ class CourseRepository(
     fun removeLastCigarette() = mutate { state ->
         val last = state.cigarettesEpochMs.maxOrNull() ?: return@mutate state
         state.copy(cigarettesEpochMs = state.cigarettesEpochMs - last)
+    }
+
+    fun answerSmokingCheck(check: SmokingCheck) = mutate { it.copy(smokingCheck = check) }
+
+    /** Прерывает курс; [retryAt] — когда напомнить о повторном курсе. */
+    fun stopCourse(now: Instant, retryAt: Instant?) = mutate {
+        it.copy(stoppedAtEpochMs = now.toEpochMilliseconds(), retryReminderAtEpochMs = retryAt?.toEpochMilliseconds())
     }
 
     fun updateSettings(transform: (ReminderSettings) -> ReminderSettings) =

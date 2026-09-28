@@ -4,8 +4,6 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import me.ivanosh.tabex.tabexCourse
-import kotlinx.datetime.Clock
-import kotlin.time.Duration.Companion.minutes
 
 class ReminderReceiver : BroadcastReceiver() {
 
@@ -13,14 +11,15 @@ class ReminderReceiver : BroadcastReceiver() {
         val course = context.tabexCourse
         when (intent.action) {
             ACTION_REMIND -> {
-                val dose = course.snapshot()?.nextDose
                 // Неточный будильник мог сработать раньше срока — тогда просто перепланируем.
-                if (dose != null && dose.at <= Clock.System.now() + 2.minutes) {
+                val dose = course.doseDueNow()
+                if (dose != null) {
                     Notifications.showDoseReminder(context, dose.courseDay, dose.index, dose.pillsInDay)
                 }
                 // Планирует повтор, пока таблетка не отмечена.
-                course.rescheduleReminders()
+                course.rescheduleReminders(justReminded = dose != null)
             }
+            ACTION_RETRY -> Notifications.showRetryReminder(context)
             ACTION_TAKE -> {
                 Notifications.cancelDoseReminder(context)
                 course.takePill()
@@ -31,5 +30,6 @@ class ReminderReceiver : BroadcastReceiver() {
     companion object {
         const val ACTION_REMIND = "me.ivanosh.tabex.REMIND"
         const val ACTION_TAKE = "me.ivanosh.tabex.TAKE"
+        const val ACTION_RETRY = "me.ivanosh.tabex.RETRY"
     }
 }

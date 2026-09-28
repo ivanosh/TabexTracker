@@ -56,8 +56,8 @@ class CourseCalculatorTest {
     }
 
     @Test
-    fun pillsThatDoNotFitBeforeBedtimeAreReported() {
-        // День 1, первая таблетка в 20:00: следующая в 22:00, затем 00:00 — после отбоя (23:00).
+    fun pillsThatDoNotFitBeforeMidnightAreReported() {
+        // День 1, первая таблетка в 20:00: следующая в 22:00, затем 00:00 — уже следующий день.
         val state = CourseState(startDate = start, doses = listOf(dose(1, at(1, 20)), dose(1, at(1, 22), 2)))
         val snapshot = CourseCalculator.snapshot(state, at(1, 22, 5), tz)
         assertEquals(4, snapshot.leftoverToday)
@@ -77,6 +77,23 @@ class CourseCalculatorTest {
         val state = CourseState(startDate = start)
         val snapshot = CourseCalculator.snapshot(state, at(26, 10), tz)
         assertEquals(CourseStatus.Finished, snapshot.status)
+        assertNull(snapshot.nextDose)
+    }
+
+    @Test
+    fun smokingCheckIsAskedAfterDeadlineOnce() {
+        val state = CourseState(startDate = start)
+        assertEquals(false, CourseCalculator.snapshot(state, at(5, 12), tz).needsSmokingCheck)
+        assertEquals(true, CourseCalculator.snapshot(state, at(6, 12), tz).needsSmokingCheck)
+        val answered = state.copy(smokingCheck = SmokingCheck.Quit)
+        assertEquals(false, CourseCalculator.snapshot(answered, at(6, 12), tz).needsSmokingCheck)
+    }
+
+    @Test
+    fun stoppedCourseHasNoNextDose() {
+        val state = CourseState(startDate = start, stoppedAtEpochMs = at(6, 12).toEpochMilliseconds())
+        val snapshot = CourseCalculator.snapshot(state, at(6, 13), tz)
+        assertEquals(CourseStatus.Stopped, snapshot.status)
         assertNull(snapshot.nextDose)
     }
 

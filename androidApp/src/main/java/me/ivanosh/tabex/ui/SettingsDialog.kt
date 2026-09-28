@@ -2,6 +2,8 @@ package me.ivanosh.tabex.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.AlertDialog
@@ -24,16 +26,16 @@ import androidx.compose.ui.unit.dp
 import me.ivanosh.tabex.R
 import me.ivanosh.tabex.domain.ReminderSettings
 
-private enum class TimeField { Wake, Bed }
-
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun SettingsDialog(
     settings: ReminderSettings,
     onUpdate: ((ReminderSettings) -> ReminderSettings) -> Unit,
+    onOpenNotificationSetup: () -> Unit,
     onReset: () -> Unit,
     onDismiss: () -> Unit,
 ) {
-    var editingTime by remember { mutableStateOf<TimeField?>(null) }
+    var editingWake by remember { mutableStateOf(false) }
     var confirmReset by remember { mutableStateOf(false) }
 
     AlertDialog(
@@ -45,25 +47,26 @@ fun SettingsDialog(
                     Text(stringResource(R.string.settings_reminders), Modifier.weight(1f))
                     Switch(checked = settings.enabled, onCheckedChange = { on -> onUpdate { it.copy(enabled = on) } })
                 }
-                TimeRow(stringResource(R.string.settings_first_pill), settings.wakeMinutes) { editingTime = TimeField.Wake }
-                TimeRow(stringResource(R.string.settings_quiet_after), settings.bedMinutes) { editingTime = TimeField.Bed }
-                Text(stringResource(R.string.settings_repeat), style = MaterialTheme.typography.bodyMedium)
-                Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(stringResource(R.string.settings_first_pill), Modifier.weight(1f))
+                    OutlinedButton(onClick = { editingWake = true }) {
+                        Text(minutesToTime(settings.wakeMinutes).format())
+                    }
+                }
+                Text(stringResource(R.string.settings_repeat_minutes), style = MaterialTheme.typography.bodyMedium)
+                FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                     listOf(0, 10, 15, 30).forEach { minutes ->
                         FilterChip(
                             selected = settings.repeatMinutes == minutes,
                             onClick = { onUpdate { it.copy(repeatMinutes = minutes) } },
                             label = {
-                                Text(
-                                    if (minutes == 0) {
-                                        stringResource(R.string.repeat_off)
-                                    } else {
-                                        stringResource(R.string.repeat_minutes, minutes)
-                                    },
-                                )
+                                Text(if (minutes == 0) stringResource(R.string.repeat_off) else minutes.toString())
                             },
                         )
                     }
+                }
+                TextButton(onClick = onOpenNotificationSetup) {
+                    Text(stringResource(R.string.settings_notifications))
                 }
                 HorizontalDivider()
                 TextButton(onClick = { confirmReset = true }) {
@@ -74,23 +77,15 @@ fun SettingsDialog(
         confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.close)) } },
     )
 
-    editingTime?.let { field ->
-        val orderError = stringResource(R.string.error_wake_before_bed)
-        val current = if (field == TimeField.Wake) settings.wakeMinutes else settings.bedMinutes
+    if (editingWake) {
         TimePickerDialog(
-            title = stringResource(if (field == TimeField.Wake) R.string.settings_first_pill else R.string.settings_quiet_after),
-            initial = minutesToTime(current),
+            title = stringResource(R.string.settings_first_pill),
+            initial = minutesToTime(settings.wakeMinutes),
             onConfirm = { time ->
-                val minutes = time.toMinutes()
-                onUpdate { if (field == TimeField.Wake) it.copy(wakeMinutes = minutes) else it.copy(bedMinutes = minutes) }
-                editingTime = null
+                onUpdate { it.copy(wakeMinutes = time.toMinutes()) }
+                editingWake = false
             },
-            onDismiss = { editingTime = null },
-            validate = { time ->
-                val minutes = time.toMinutes()
-                val ok = if (field == TimeField.Wake) minutes < settings.bedMinutes else minutes > settings.wakeMinutes
-                if (ok) null else orderError
-            },
+            onDismiss = { editingWake = false },
         )
     }
 
@@ -105,13 +100,5 @@ fun SettingsDialog(
             },
             onDismiss = { confirmReset = false },
         )
-    }
-}
-
-@Composable
-private fun TimeRow(label: String, minutes: Int, onClick: () -> Unit) {
-    Row(verticalAlignment = Alignment.CenterVertically) {
-        Text(label, Modifier.weight(1f))
-        OutlinedButton(onClick = onClick) { Text(minutesToTime(minutes).format()) }
     }
 }

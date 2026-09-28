@@ -61,7 +61,13 @@ fun PillDots(taken: Int, total: Int, modifier: Modifier = Modifier, size: Dp = 1
 }
 
 @Composable
-fun AdviceCard(title: String, text: String, level: AdviceLevel, modifier: Modifier = Modifier) {
+fun AdviceCard(
+    title: String,
+    text: String,
+    level: AdviceLevel,
+    modifier: Modifier = Modifier,
+    action: (@Composable () -> Unit)? = null,
+) {
     val colors = when (level) {
         AdviceLevel.Info -> CardDefaults.cardColors(
             containerColor = MaterialTheme.colorScheme.secondaryContainer,
@@ -77,6 +83,7 @@ fun AdviceCard(title: String, text: String, level: AdviceLevel, modifier: Modifi
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Text(title, style = MaterialTheme.typography.titleMedium)
             Text(text, style = MaterialTheme.typography.bodyMedium)
+            action?.invoke()
         }
     }
 }

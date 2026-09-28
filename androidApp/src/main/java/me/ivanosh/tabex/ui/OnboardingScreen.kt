@@ -40,7 +40,40 @@ fun OnboardingScreen(onStart: (currentDay: Int, takenToday: Int, lastTakenAt: In
     var taken by rememberSaveable { mutableIntStateOf(0) }
     var lastMinutes by rememberSaveable { mutableIntStateOf(Clock.System.now().localTime().toMinutes()) }
     var pickTime by remember { mutableStateOf(false) }
+    var step by rememberSaveable { mutableIntStateOf(0) }
     val plan = TabexSchedule.planFor(day)
+
+    val start = {
+        if (alreadyTaking) {
+            val last = if (taken > 0) Clock.System.now().localDate().at(minutesToTime(lastMinutes)) else null
+            onStart(day, taken, last)
+        } else {
+            onStart(1, 0, null)
+        }
+    }
+
+    if (step == 1) {
+        Scaffold { padding ->
+            Column(
+                Modifier
+                    .fillMaxSize()
+                    .padding(padding)
+                    .verticalScroll(rememberScrollState())
+                    .padding(20.dp),
+                verticalArrangement = Arrangement.spacedBy(16.dp),
+            ) {
+                Text(stringResource(R.string.notif_setup_title), style = MaterialTheme.typography.headlineMedium)
+                NotificationSetup()
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    OutlinedButton(onClick = { step = 0 }) { Text(stringResource(R.string.back)) }
+                    Button(onClick = start, modifier = Modifier.weight(1f)) {
+                        Text(stringResource(R.string.onboarding_start))
+                    }
+                }
+            }
+        }
+        return
+    }
 
     Scaffold { padding ->
         Column(
@@ -111,17 +144,9 @@ fun OnboardingScreen(onStart: (currentDay: Int, takenToday: Int, lastTakenAt: In
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
 
-            Button(
-                onClick = {
-                    if (alreadyTaking) {
-                        val last = if (taken > 0) Clock.System.now().localDate().at(minutesToTime(lastMinutes)) else null
-                        onStart(day, taken, last)
-                    } else {
-                        onStart(1, 0, null)
-                    }
-                },
-                modifier = Modifier.fillMaxWidth(),
-            ) { Text(stringResource(R.string.onboarding_start)) }
+            Button(onClick = { step = 1 }, modifier = Modifier.fillMaxWidth()) {
+                Text(stringResource(R.string.next))
+            }
         }
     }
 
