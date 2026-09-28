@@ -82,8 +82,10 @@ class CourseCalculatorTest {
 
     @Test
     fun smokingAdviceChangesOnDeadline() {
-        assertEquals(AdviceLevel.Info, TabexGuide.smokingAdvice(1).level)
-        assertEquals(AdviceLevel.Warning, TabexGuide.smokingAdvice(5).level)
-        assertEquals(AdviceLevel.Success, TabexGuide.smokingAdvice(6).level)
+        assertEquals(SmokingStage.ReduceAllowed, TabexGuide.smokingStage(1))
+        assertEquals(SmokingStage.QuitTomorrow, TabexGuide.smokingStage(4))
+        assertEquals(SmokingStage.QuitToday, TabexGuide.smokingStage(5))
+        assertEquals(SmokingStage.NoSmoking, TabexGuide.smokingStage(6))
+        assertEquals(4, TabexGuide.daysUntilQuitDeadline(1))
     }
 }

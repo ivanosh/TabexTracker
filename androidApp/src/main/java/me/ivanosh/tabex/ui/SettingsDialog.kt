@@ -19,7 +19,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
+import me.ivanosh.tabex.R
 import me.ivanosh.tabex.domain.ReminderSettings
 
 private enum class TimeField { Wake, Bed }
@@ -36,38 +38,47 @@ fun SettingsDialog(
 
     AlertDialog(
         onDismissRequest = onDismiss,
-        title = { Text("Настройки") },
+        title = { Text(stringResource(R.string.settings)) },
         text = {
             Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text("Напоминания", Modifier.weight(1f))
+                    Text(stringResource(R.string.settings_reminders), Modifier.weight(1f))
                     Switch(checked = settings.enabled, onCheckedChange = { on -> onUpdate { it.copy(enabled = on) } })
                 }
-                TimeRow("Первая таблетка дня", settings.wakeMinutes) { editingTime = TimeField.Wake }
-                TimeRow("Не напоминать после", settings.bedMinutes) { editingTime = TimeField.Bed }
-                Text("Повторять, если не отмечено", style = MaterialTheme.typography.bodyMedium)
+                TimeRow(stringResource(R.string.settings_first_pill), settings.wakeMinutes) { editingTime = TimeField.Wake }
+                TimeRow(stringResource(R.string.settings_quiet_after), settings.bedMinutes) { editingTime = TimeField.Bed }
+                Text(stringResource(R.string.settings_repeat), style = MaterialTheme.typography.bodyMedium)
                 Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                    listOf(0 to "Нет", 10 to "10 м", 15 to "15 м", 30 to "30 м").forEach { (minutes, label) ->
+                    listOf(0, 10, 15, 30).forEach { minutes ->
                         FilterChip(
                             selected = settings.repeatMinutes == minutes,
                             onClick = { onUpdate { it.copy(repeatMinutes = minutes) } },
-                            label = { Text(label) },
+                            label = {
+                                Text(
+                                    if (minutes == 0) {
+                                        stringResource(R.string.repeat_off)
+                                    } else {
+                                        stringResource(R.string.repeat_minutes, minutes)
+                                    },
+                                )
+                            },
                         )
                     }
                 }
                 HorizontalDivider()
                 TextButton(onClick = { confirmReset = true }) {
-                    Text("Сбросить курс и начать заново", color = MaterialTheme.colorScheme.error)
+                    Text(stringResource(R.string.settings_reset), color = MaterialTheme.colorScheme.error)
                 }
             }
         },
-        confirmButton = { TextButton(onClick = onDismiss) { Text("Закрыть") } },
+        confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.close)) } },
     )
 
     editingTime?.let { field ->
+        val orderError = stringResource(R.string.error_wake_before_bed)
         val current = if (field == TimeField.Wake) settings.wakeMinutes else settings.bedMinutes
         TimePickerDialog(
-            title = if (field == TimeField.Wake) "Первая таблетка дня" else "Не напоминать после",
+            title = stringResource(if (field == TimeField.Wake) R.string.settings_first_pill else R.string.settings_quiet_after),
             initial = minutesToTime(current),
             onConfirm = { time ->
                 val minutes = time.toMinutes()
@@ -78,16 +89,16 @@ fun SettingsDialog(
             validate = { time ->
                 val minutes = time.toMinutes()
                 val ok = if (field == TimeField.Wake) minutes < settings.bedMinutes else minutes > settings.wakeMinutes
-                if (ok) null else "Утро должно быть раньше отбоя"
+                if (ok) null else orderError
             },
         )
     }
 
     if (confirmReset) {
         ConfirmDialog(
-            title = "Сбросить курс?",
-            text = "Вся история приёма и сигарет будет удалена.",
-            confirm = "Сбросить",
+            title = stringResource(R.string.reset_title),
+            text = stringResource(R.string.reset_text),
+            confirm = stringResource(R.string.reset),
             onConfirm = {
                 onReset()
                 onDismiss()

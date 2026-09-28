@@ -20,9 +20,9 @@ object Notifications {
     fun createChannel(context: Context) {
         val channel = NotificationChannel(
             CHANNEL_ID,
-            "Приём таблеток",
+            context.getString(R.string.channel_doses_name),
             NotificationManager.IMPORTANCE_HIGH,
-        ).apply { description = "Напоминания о приёме Табекса" }
+        ).apply { description = context.getString(R.string.channel_doses_description) }
         context.getSystemService(NotificationManager::class.java).createNotificationChannel(channel)
     }
 
@@ -46,13 +46,13 @@ object Notifications {
         )
         val notification = NotificationCompat.Builder(context, CHANNEL_ID)
             .setSmallIcon(R.drawable.ic_pill)
-            .setContentTitle("Время принять Табекс")
-            .setContentText("День $courseDay · таблетка $index из $pillsInDay")
+            .setContentTitle(context.getString(R.string.notification_title))
+            .setContentText(context.getString(R.string.notification_text, courseDay, index, pillsInDay))
             .setCategory(NotificationCompat.CATEGORY_REMINDER)
             .setPriority(NotificationCompat.PRIORITY_HIGH)
             .setContentIntent(openApp)
             .setAutoCancel(true)
-            .addAction(0, "Принял", take)
+            .addAction(0, context.getString(R.string.notification_action_taken), take)
             .build()
         NotificationManagerCompat.from(context).notify(DOSE_NOTIFICATION_ID, notification)
     }

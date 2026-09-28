@@ -38,11 +38,13 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.LifecycleResumeEffect
+import me.ivanosh.tabex.R
 import me.ivanosh.tabex.data.TabexCourse
-import me.ivanosh.tabex.domain.Advice
 import me.ivanosh.tabex.domain.AdviceLevel
 import me.ivanosh.tabex.domain.CourseSnapshot
 import me.ivanosh.tabex.domain.CourseStatus
@@ -60,6 +62,7 @@ fun TodayScreen(snapshot: CourseSnapshot, course: TabexCourse) {
     var logAtDate by remember { mutableStateOf<LocalDate?>(null) }
     var editing by remember { mutableStateOf<DoseLog?>(null) }
     var deleting by remember { mutableStateOf<DoseLog?>(null) }
+    val futureError = stringResource(R.string.error_future_time)
 
     LazyColumn(
         contentPadding = PaddingValues(16.dp),
@@ -71,22 +74,17 @@ fun TodayScreen(snapshot: CourseSnapshot, course: TabexCourse) {
         when (snapshot.status) {
             CourseStatus.NotStarted -> item {
                 AdviceCard(
-                    Advice(
-                        "Курс ещё не начался",
-                        "Первый день — ${snapshot.days.first().date.formatShort()}.",
-                        AdviceLevel.Info,
-                    ),
+                    stringResource(R.string.not_started_title),
+                    stringResource(R.string.not_started_text, snapshot.days.first().date.formatShort()),
+                    AdviceLevel.Info,
                 )
             }
 
             CourseStatus.Finished -> item {
                 AdviceCard(
-                    Advice(
-                        "Курс завершён 🎉",
-                        "Принято ${pluralPills(snapshot.totalTaken)} из ${TabexSchedule.TOTAL_PILLS}. " +
-                            "Держитесь — самое важное теперь не возвращаться к сигаретам.",
-                        AdviceLevel.Success,
-                    ),
+                    stringResource(R.string.finished_title),
+                    stringResource(R.string.finished_text, snapshot.totalTaken, TabexSchedule.TOTAL_PILLS),
+                    AdviceLevel.Success,
                 )
             }
 
@@ -102,29 +100,33 @@ fun TodayScreen(snapshot: CourseSnapshot, course: TabexCourse) {
                 if (snapshot.leftoverToday > 0) {
                     item {
                         AdviceCard(
-                            Advice(
-                                "Сегодня не успеть ещё ${pluralPills(snapshot.leftoverToday)}",
-                                TabexGuide.leftoverAdvice,
-                                AdviceLevel.Warning,
-                            ),
+                            pluralStringResource(R.plurals.leftover_title, snapshot.leftoverToday, snapshot.leftoverToday),
+                            stringResource(R.string.leftover_text),
+                            AdviceLevel.Warning,
                         )
                     }
                 }
-                item { AdviceCard(TabexGuide.smokingAdvice(day)) }
-                if (day > TabexSchedule.QUIT_SMOKING_DEADLINE_DAY && snapshot.cigarettesToday > 0) {
-                    item { AdviceCard(TabexGuide.stillSmokingAdvice) }
+                item { SmokingAdviceCard(day) }
+                if (TabexGuide.isSmokingPastDeadline(day, snapshot.cigarettesToday)) {
+                    item {
+                        AdviceCard(
+                            stringResource(R.string.still_smoking_title),
+                            stringResource(R.string.still_smoking_text),
+                            AdviceLevel.Warning,
+                        )
+                    }
                 }
                 item { CigarettesCard(snapshot, onAdd = course::addCigarette, onRemove = course::removeLastCigarette) }
                 item {
                     Text(
-                        TabexGuide.phaseTip(day),
+                        stringResource(TabexSchedule.phaseFor(day).tipRes),
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )
                 }
-                item { Text("Принято сегодня", style = MaterialTheme.typography.titleMedium) }
+                item { Text(stringResource(R.string.taken_today), style = MaterialTheme.typography.titleMedium) }
                 if (snapshot.takenToday.isEmpty()) {
-                    item { Text("Пока ничего не отмечено", color = MaterialTheme.colorScheme.onSurfaceVariant) }
+                    item { Text(stringResource(R.string.nothing_logged), color = MaterialTheme.colorScheme.onSurfaceVariant) }
                 }
                 items(snapshot.takenToday.withIndex().toList(), key = { it.value.id }) { (index, dose) ->
                     DoseRow(
@@ -139,7 +141,7 @@ fun TodayScreen(snapshot: CourseSnapshot, course: TabexCourse) {
 
         item {
             Text(
-                TabexGuide.disclaimer,
+                stringResource(R.string.disclaimer),
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -148,14 +150,14 @@ fun TodayScreen(snapshot: CourseSnapshot, course: TabexCourse) {
 
     logAtDate?.let { date ->
         TimePickerDialog(
-            title = "Когда вы приняли таблетку?",
+            title = stringResource(R.string.when_taken_title),
             initial = snapshot.now.localTime(),
             onConfirm = {
                 course.takePill(date.at(it))
                 logAtDate = null
             },
             onDismiss = { logAtDate = null },
-            validate = { if (date.at(it) > snapshot.now) "Время ещё не наступило" else null },
+            validate = { if (date.at(it) > snapshot.now) futureError else null },
         )
     }
 
@@ -163,23 +165,25 @@ fun TodayScreen(snapshot: CourseSnapshot, course: TabexCourse) {
         val taken = Instant.fromEpochMilliseconds(dose.takenAtEpochMs)
         val date = taken.localDate()
         TimePickerDialog(
-            title = "Изменить время приёма",
+            title = stringResource(R.string.edit_dose_title),
             initial = taken.localTime(),
             onConfirm = {
                 course.editDose(dose.id, date.at(it))
                 editing = null
             },
             onDismiss = { editing = null },
-            validate = { if (date.at(it) > snapshot.now) "Время ещё не наступило" else null },
+            validate = { if (date.at(it) > snapshot.now) futureError else null },
         )
     }
 
     deleting?.let { dose ->
         ConfirmDialog(
-            title = "Удалить приём?",
-            text = "Запись о таблетке в ${Instant.fromEpochMilliseconds(dose.takenAtEpochMs).formatTime()} " +
-                "будет удалена, график пересчитается.",
-            confirm = "Удалить",
+            title = stringResource(R.string.delete_dose_title),
+            text = stringResource(
+                R.string.delete_dose_text,
+                Instant.fromEpochMilliseconds(dose.takenAtEpochMs).formatTime(),
+            ),
+            confirm = stringResource(R.string.delete),
             onConfirm = { course.deleteDose(dose.id) },
             onDismiss = { deleting = null },
         )
@@ -192,12 +196,16 @@ private fun DayHeaderCard(snapshot: CourseSnapshot) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
             val plan = snapshot.todayPlan
             Text(
-                if (plan != null) "День ${plan.day} из ${TabexSchedule.COURSE_DAYS}" else snapshot.today.formatShort(),
+                if (plan != null) {
+                    stringResource(R.string.day_of, plan.day, TabexSchedule.COURSE_DAYS)
+                } else {
+                    snapshot.today.formatShort()
+                },
                 style = MaterialTheme.typography.headlineSmall,
             )
             if (plan != null) {
                 Text(
-                    if (plan.day == TabexSchedule.COURSE_DAYS) "Последний день: 1 таблетка" else plan.phase.description,
+                    dayPlanDescription(plan),
                     style = MaterialTheme.typography.bodyMedium,
                 )
                 PillDots(taken = snapshot.takenToday.size, total = plan.pills)
@@ -207,7 +215,7 @@ private fun DayHeaderCard(snapshot: CourseSnapshot) {
                 modifier = Modifier.fillMaxWidth(),
             )
             Text(
-                "Курс: ${snapshot.totalTaken} из ${TabexSchedule.TOTAL_PILLS} таблеток",
+                stringResource(R.string.course_progress, snapshot.totalTaken, TabexSchedule.TOTAL_PILLS),
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -230,40 +238,48 @@ private fun NextDoseCard(snapshot: CourseSnapshot, onTakeNow: () -> Unit, onTake
             if (forToday) {
                 dose!!
                 Text(
-                    if (overdue) "Пора принять таблетку" else "Следующая таблетка",
+                    stringResource(if (overdue) R.string.time_to_take else R.string.next_pill),
                     style = MaterialTheme.typography.titleMedium,
                 )
-                Text(dose.at.formatTime(), style = MaterialTheme.typography.displayMedium, fontWeight = FontWeight.Bold)
                 Text(
-                    buildString {
-                        append("Таблетка ${dose.index} из ${dose.pillsInDay} · ")
-                        append(if (overdue) "опоздание ${(snapshot.now - dose.at).humanize()}" else "через ${(dose.at - snapshot.now).humanize()}")
-                    },
+                    if (overdue && dose.index == 1) snapshot.now.formatTime() else dose.at.formatTime(),
+                    style = MaterialTheme.typography.displayMedium,
+                    fontWeight = FontWeight.Bold,
+                )
+                // Первая таблетка дня привязана к условному времени подъёма — опоздание от него не считаем.
+                val timing = when {
+                    overdue && dose.index == 1 -> null
+                    overdue -> stringResource(R.string.late_by, (snapshot.now - dose.at).humanize())
+                    else -> stringResource(R.string.due_in, (dose.at - snapshot.now).humanize())
+                }
+                Text(
+                    listOfNotNull(stringResource(R.string.pill_n_of, dose.index, dose.pillsInDay), timing)
+                        .joinToString(" · "),
                     style = MaterialTheme.typography.bodyMedium,
                 )
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     Button(onClick = onTakeNow) {
                         Icon(Icons.Default.Check, contentDescription = null)
-                        Text("Принял сейчас", Modifier.padding(start = 8.dp))
+                        Text(stringResource(R.string.take_now), Modifier.padding(start = 8.dp))
                     }
-                    OutlinedButton(onClick = onTakeAt) { Text("Указать время") }
+                    OutlinedButton(onClick = onTakeAt) { Text(stringResource(R.string.take_at_time)) }
                 }
             } else {
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Icon(Icons.Default.Check, contentDescription = null)
                     Text(
-                        if (snapshot.leftoverToday > 0) "На сегодня хватит" else "На сегодня всё",
+                        stringResource(if (snapshot.leftoverToday > 0) R.string.enough_for_today else R.string.done_for_today),
                         Modifier.padding(start = 8.dp),
                         style = MaterialTheme.typography.titleMedium,
                     )
                 }
                 if (dose != null) {
                     Text(
-                        "Завтра, день ${dose.courseDay}: первая таблетка в ${dose.at.formatTime()}",
+                        stringResource(R.string.tomorrow_first_pill, dose.courseDay, dose.at.formatTime()),
                         style = MaterialTheme.typography.bodyMedium,
                     )
                 }
-                TextButton(onClick = onTakeAt) { Text("Отметить приём вручную") }
+                TextButton(onClick = onTakeAt) { Text(stringResource(R.string.log_manually)) }
             }
         }
     }
@@ -274,11 +290,14 @@ private fun CigarettesCard(snapshot: CourseSnapshot, onAdd: () -> Unit, onRemove
     Card(Modifier.fillMaxWidth()) {
         Row(Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                Text("Сигарет сегодня: ${snapshot.cigarettesToday}", style = MaterialTheme.typography.titleMedium)
+                Text(stringResource(R.string.cigarettes_today, snapshot.cigarettesToday), style = MaterialTheme.typography.titleMedium)
                 val last = snapshot.lastCigarette
                 Text(
-                    if (last == null) "Отмечайте каждую — так видно, как сокращается курение"
-                    else "Без сигарет уже ${(snapshot.now - last).humanize()}",
+                    if (last == null) {
+                        stringResource(R.string.cigarettes_hint)
+                    } else {
+                        stringResource(R.string.smoke_free_for, (snapshot.now - last).humanize())
+                    },
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
@@ -287,7 +306,7 @@ private fun CigarettesCard(snapshot: CourseSnapshot, onAdd: () -> Unit, onRemove
                 Text("−", style = MaterialTheme.typography.titleLarge)
             }
             FilledTonalIconButton(onClick = onAdd) {
-                Icon(Icons.Default.Add, contentDescription = "Выкурил сигарету")
+                Icon(Icons.Default.Add, contentDescription = stringResource(R.string.cigarette_add))
             }
         }
     }
@@ -298,12 +317,12 @@ private fun DoseRow(dose: DoseLog, index: Int, onEdit: () -> Unit, onDelete: () 
     ListItem(
         headlineContent = { Text(Instant.fromEpochMilliseconds(dose.takenAtEpochMs).formatTime()) },
         supportingContent = {
-            Text(if (dose.backfilled) "Таблетка $index · внесена при старте" else "Таблетка $index")
+            Text(stringResource(if (dose.backfilled) R.string.dose_row_backfilled else R.string.dose_row, index))
         },
         trailingContent = {
             Row {
-                IconButton(onClick = onEdit) { Icon(Icons.Default.Edit, contentDescription = "Изменить время") }
-                IconButton(onClick = onDelete) { Icon(Icons.Default.Delete, contentDescription = "Удалить") }
+                IconButton(onClick = onEdit) { Icon(Icons.Default.Edit, contentDescription = stringResource(R.string.edit_time)) }
+                IconButton(onClick = onDelete) { Icon(Icons.Default.Delete, contentDescription = stringResource(R.string.delete)) }
             }
         },
     )
@@ -326,13 +345,13 @@ private fun ExactAlarmBanner() {
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.errorContainer),
     ) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            Text("Напоминания могут опаздывать", style = MaterialTheme.typography.titleMedium)
-            Text("Разрешите точные будильники, чтобы уведомления приходили минута в минуту.")
+            Text(stringResource(R.string.exact_alarm_title), style = MaterialTheme.typography.titleMedium)
+            Text(stringResource(R.string.exact_alarm_text))
             TextButton(onClick = {
                 context.startActivity(
                     Intent(Settings.ACTION_REQUEST_SCHEDULE_EXACT_ALARM, Uri.parse("package:${context.packageName}")),
                 )
-            }) { Text("Разрешить") }
+            }) { Text(stringResource(R.string.allow)) }
         }
     }
 }

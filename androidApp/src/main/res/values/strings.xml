@@ -1,3 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Табекс</string>
+    <string name="app_name">Tabex</string>
+
+    <!-- Notifications -->
+    <string name="channel_doses_name">Pill reminders</string>
+    <string name="channel_doses_description">Reminders to take Tabex</string>
+    <string name="notification_title">Time to take Tabex</string>
+    <string name="notification_text">Day %1$d · pill %2$d of %3$d</string>
+    <string name="notification_action_taken">Taken</string>
+
+    <!-- Navigation -->
+    <string name="tab_today">Today</string>
+    <string name="tab_course">Course</string>
+    <string name="tab_guide">Guide</string>
+    <string name="settings">Settings</string>
+
+    <!-- Common -->
+    <string name="done">Done</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="more">More</string>
+    <string name="error_future_time">This time hasn\'t come yet</string>
+    <string name="duration_days_hours">%1$d d %2$d h</string>
+    <string name="duration_hours_minutes">%1$d h %2$d min</string>
+    <string name="duration_minutes">%1$d min</string>
+    <plurals name="pills">
+        <item quantity="one">%d pill</item>
+        <item quantity="other">%d pills</item>
+    </plurals>
+
+    <!-- Onboarding -->
+    <string name="onboarding_subtitle">Your course companion: reminds you about every pill and adjusts the schedule to when you actually take them.</string>
+    <string name="onboarding_summary_title">The course in brief</string>
+    <string name="onboarding_summary_1">• 25 days, 100 pills</string>
+    <string name="onboarding_summary_2">• First days: a pill every 2 hours, then less often</string>
+    <string name="onboarding_summary_3">• During the first days you may smoke between pills while cutting down; quit by day 5 at the latest</string>
+    <string name="onboarding_question">How are you starting?</string>
+    <string name="onboarding_start_today">Starting today</string>
+    <string name="onboarding_already_taking">Already taking</string>
+    <string name="onboarding_current_day">Which day of the course is today?</string>
+    <string name="onboarding_day_hint">Day %1$d: %2$s. Earlier days will be marked as completed.</string>
+    <string name="onboarding_taken_today">How many pills have you taken today?</string>
+    <string name="onboarding_last_pill">Last pill at</string>
+    <string name="onboarding_first_pill_hint">Mark your first pill in the app as soon as you take it. The next ones are calculated from that time.</string>
+    <string name="onboarding_start">Start the course</string>
+    <string name="last_pill_time_title">Time of the last pill</string>
+
+    <!-- Phases -->
+    <string name="phase_days">Days %1$d–%2$d</string>
+    <string name="phase_first">6 pills, every 2 hours</string>
+    <string name="phase_second">5 pills, every 2.5 hours</string>
+    <string name="phase_third">4 pills, every 3 hours</string>
+    <string name="phase_fourth">3 pills, every 5 hours</string>
+    <string name="phase_fifth">1–2 pills a day</string>
+    <string name="phase_last_day">Last day: 1 pill</string>
+    <string name="phase_tip_first">Days 1–3: the most intensive part, a pill every 2 hours. Gradually cut down on cigarettes.</string>
+    <string name="phase_tip_second">Days 4–12: a pill every 2.5 hours. Stop smoking completely by day 5 at the latest.</string>
+    <string name="phase_tip_third">Days 13–16: the interval grows to 3 hours.</string>
+    <string name="phase_tip_fourth">Days 17–20: a pill every 5 hours.</string>
+    <string name="phase_tip_fifth">Days 21–25: 1–2 pills a day. The home stretch!</string>
+
+    <!-- Smoking -->
+    <string name="smoking_reduce_title">You may still smoke</string>
+    <string name="smoking_reduce_text">You may smoke between pills, but cut down every day: the pill helps you stretch the breaks between cigarettes. Quit by day %1$d at the latest. Days left: %2$d.</string>
+    <string name="smoking_tomorrow_title">Tomorrow is quit day</string>
+    <string name="smoking_tomorrow_text">The instructions recommend quitting by day 5 at the latest. Keep cigarettes to a minimum today and get ready.</string>
+    <string name="smoking_today_title">Today is the deadline</string>
+    <string name="smoking_today_text">Day 5: stop smoking completely. Get rid of cigarettes, lighters and ashtrays.</string>
+    <string name="smoking_none_title">Don\'t smoke</string>
+    <string name="smoking_none_text">Smoking while taking Tabex intensifies the side effects of nicotine (nausea, rapid heartbeat, headache).</string>
+    <string name="still_smoking_title">Still smoking?</string>
+    <string name="still_smoking_text">If you are still smoking after day 5, the instructions advise stopping the course and starting again in 2–3 months. Smoking while on the medication is dangerous because nicotine side effects become stronger.</string>
+    <plurals name="leftover_title">
+        <item quantity="one">%d more pill won\'t fit into today</item>
+        <item quantity="other">%d more pills won\'t fit into today</item>
+    </plurals>
+    <string name="leftover_text">The remaining pills don\'t fit into the schedule before bedtime. Don\'t shorten the intervals or take two pills at once: never exceed the recommended dose. Continue with the schedule tomorrow.</string>
+    <string name="important">Important</string>
+    <string name="disclaimer">The app helps you follow the dosing schedule and does not replace medical advice. Read the package leaflet before starting the course.</string>
+
+    <!-- Today -->
+    <string name="not_started_title">The course hasn\'t started yet</string>
+    <string name="not_started_text">Day one is %1$s.</string>
+    <string name="finished_title">Course completed 🎉</string>
+    <string name="finished_text">Taken: %1$d of %2$d pills. Now the most important thing is not to go back to cigarettes.</string>
+    <string name="day_of">Day %1$d of %2$d</string>
+    <string name="course_progress">Course: %1$d of %2$d pills</string>
+    <string name="next_pill">Next pill</string>
+    <string name="time_to_take">Time to take your pill</string>
+    <string name="pill_n_of">Pill %1$d of %2$d</string>
+    <string name="late_by">late by %1$s</string>
+    <string name="due_in">in %1$s</string>
+    <string name="take_now">Taken now</string>
+    <string name="take_at_time">Set time</string>
+    <string name="done_for_today">That\'s all for today</string>
+    <string name="enough_for_today">Enough for today</string>
+    <string name="tomorrow_first_pill">Tomorrow, day %1$d: first pill at %2$s</string>
+    <string name="log_manually">Log a pill manually</string>
+    <string name="cigarettes_today">Cigarettes today: %1$d</string>
+    <string name="cigarettes_hint">Log every one to see your smoking go down</string>
+    <string name="smoke_free_for">Smoke-free for %1$s</string>
+    <string name="cigarette_add">Smoked a cigarette</string>
+    <string name="taken_today">Taken today</string>
+    <string name="nothing_logged">Nothing logged yet</string>
+    <string name="dose_row">Pill %1$d</string>
+    <string name="dose_row_backfilled">Pill %1$d · added at start</string>
+    <string name="edit_time">Edit time</string>
+    <string name="delete">Delete</string>
+    <string name="when_taken_title">When did you take the pill?</string>
+    <string name="edit_dose_title">Edit intake time</string>
+    <string name="delete_dose_title">Delete this intake?</string>
+    <string name="delete_dose_text">The pill logged at %1$s will be removed and the schedule recalculated.</string>
+    <string name="exact_alarm_title">Reminders may be late</string>
+    <string name="exact_alarm_text">Allow exact alarms so notifications arrive right on time.</string>
+    <string name="allow">Allow</string>
+
+    <!-- Course -->
+    <string name="course_by_day">By day · 🚭 quit-smoking deadline</string>
+    <string name="course_pills_of">%1$d of %2$d pills</string>
+    <string name="course_days_left">Days left after today: %1$d</string>
+    <string name="course_dates">Start: %1$s · finish: %2$s</string>
+    <plurals name="course_missed">
+        <item quantity="one">Missed: %d pill</item>
+        <item quantity="other">Missed: %d pills</item>
+    </plurals>
+    <string name="course_schedule">Dosing schedule</string>
+
+    <!-- Settings -->
+    <string name="settings_reminders">Reminders</string>
+    <string name="settings_first_pill">First pill of the day</string>
+    <string name="settings_quiet_after">No reminders after</string>
+    <string name="settings_repeat">Repeat if not logged</string>
+    <string name="repeat_off">Off</string>
+    <string name="repeat_minutes">%1$d min</string>
+    <string name="settings_reset">Reset the course and start over</string>
+    <string name="reset_title">Reset the course?</string>
+    <string name="reset_text">All pill and cigarette history will be deleted.</string>
+    <string name="reset">Reset</string>
+    <string name="error_wake_before_bed">Morning must be earlier than bedtime</string>
+
+    <!-- Guide: from the official Tabex (cytisine 1.5 mg) package leaflet -->
+    <string name="guide_how_title">How to take</string>
+    <string-array name="guide_how">
+        <item>Swallow whole with plenty of water.</item>
+        <item>The course lasts 25 days: 100 tablets of 1.5 mg cytisine.</item>
+        <item>Days 1–3: 1 tablet every 2 hours (6 a day).</item>
+        <item>Days 4–12: every 2.5 hours (5 a day).</item>
+        <item>Days 13–16: every 3 hours (4 a day).</item>
+        <item>Days 17–20: every 5 hours (3 a day).</item>
+        <item>Days 21–25: 1–2 tablets a day.</item>
+        <item>Do not exceed the recommended dose.</item>
+    </string-array>
+    <string name="guide_smoking_title">Smoking</string>
+    <string-array name="guide_smoking">
+        <item>During the first days you may smoke between pills while gradually cutting down: the pill helps lengthen the breaks between cigarettes.</item>
+        <item>Quit smoking no later than day 5 of treatment.</item>
+        <item>Smoking during treatment intensifies the side effects of nicotine.</item>
+        <item>If you fail to quit (you are still smoking after day 5), stop the course and try again in 2–3 months.</item>
+    </string-array>
+    <string name="guide_side_effects_title">Possible side effects</string>
+    <string-array name="guide_side_effects">
+        <item>Dry mouth, nausea, changes in taste and appetite, constipation or diarrhoea.</item>
+        <item>Headache, dizziness, irritability, sleep disturbances.</item>
+        <item>Rapid heartbeat, a slight rise in blood pressure.</item>
+        <item>These effects are usually mild and pass on their own. If they are severe, see a doctor.</item>
+    </string-array>
+    <string name="guide_overdose_title">Overdose: see a doctor immediately</string>
+    <string-array name="guide_overdose">
+        <item>Nausea, vomiting, dilated pupils, general weakness.</item>
+        <item>Rapid heartbeat, seizures, breathing problems.</item>
+    </string-array>
+    <string name="guide_contraindications_title">Contraindications</string>
+    <string-array name="guide_contraindications">
+        <item>Acute myocardial infarction, unstable angina, recent stroke.</item>
+        <item>Severe atherosclerosis, arrhythmias, severe hypertension.</item>
+        <item>Pregnancy and breastfeeding.</item>
+        <item>Age under 18 or over 65.</item>
+        <item>Hypersensitivity to any of the ingredients.</item>
+    </string-array>
+    <string name="guide_caution_title">Use with caution</string>
+    <string-array name="guide_caution">
+        <item>Coronary heart disease, heart failure, hypertension.</item>
+        <item>Gastric or duodenal ulcer, GERD.</item>
+        <item>Kidney or liver disease, pheochromocytoma, diabetes, schizophrenia.</item>
+        <item>Do not take together with anti-tuberculosis medicines.</item>
+    </string-array>
 </resources>

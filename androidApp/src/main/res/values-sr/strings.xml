@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Табекс</string>
+
+    <!-- Notifications -->
+    <string name="channel_doses_name">Подсетници за таблете</string>
+    <string name="channel_doses_description">Подсетници за узимање Табекса</string>
+    <string name="notification_title">Време је за Табекс</string>
+    <string name="notification_text">Дан %1$d · таблета %2$d од %3$d</string>
+    <string name="notification_action_taken">Узета</string>
+
+    <!-- Navigation -->
+    <string name="tab_today">Данас</string>
+    <string name="tab_course">Терапија</string>
+    <string name="tab_guide">Упутство</string>
+    <string name="settings">Подешавања</string>
+
+    <!-- Common -->
+    <string name="done">Готово</string>
+    <string name="cancel">Откажи</string>
+    <string name="close">Затвори</string>
+    <string name="more">Више</string>
+    <string name="error_future_time">То време још није дошло</string>
+    <string name="duration_days_hours">%1$d д %2$d ч</string>
+    <string name="duration_hours_minutes">%1$d ч %2$d мин</string>
+    <string name="duration_minutes">%1$d мин</string>
+    <plurals name="pills">
+        <item quantity="one">%d таблета</item>
+        <item quantity="few">%d таблете</item>
+        <item quantity="other">%d таблета</item>
+    </plurals>
+
+    <!-- Onboarding -->
+    <string name="onboarding_subtitle">Ваш пратилац кроз терапију: подсећа вас на сваку таблету и прилагођава распоред стварном времену узимања.</string>
+    <string name="onboarding_summary_title">Терапија укратко</string>
+    <string name="onboarding_summary_1">• 25 дана, 100 таблета</string>
+    <string name="onboarding_summary_2">• Првих дана таблета на свака 2 сата, затим ређе</string>
+    <string name="onboarding_summary_3">• Првих дана можете пушити између таблета уз смањење броја цигарета; престаните најкасније петог дана</string>
+    <string name="onboarding_question">Како почињете?</string>
+    <string name="onboarding_start_today">Почињем данас</string>
+    <string name="onboarding_already_taking">Већ узимам</string>
+    <string name="onboarding_current_day">Који је данас дан терапије?</string>
+    <string name="onboarding_day_hint">Дан %1$d: %2$s. Претходни дани биће означени као завршени.</string>
+    <string name="onboarding_taken_today">Колико сте таблета данас узели?</string>
+    <string name="onboarding_last_pill">Последња таблета у</string>
+    <string name="onboarding_first_pill_hint">Означите прву таблету у апликацији чим је узмете. Следеће се рачунају од тог времена.</string>
+    <string name="onboarding_start">Започни терапију</string>
+    <string name="last_pill_time_title">Време последње таблете</string>
+
+    <!-- Phases -->
+    <string name="phase_days">Дани %1$d–%2$d</string>
+    <string name="phase_first">6 таблета, на свака 2 сата</string>
+    <string name="phase_second">5 таблета, на свака 2,5 сата</string>
+    <string name="phase_third">4 таблете, на свака 3 сата</string>
+    <string name="phase_fourth">3 таблете, на сваких 5 сати</string>
+    <string name="phase_fifth">1–2 таблете дневно</string>
+    <string name="phase_last_day">Последњи дан: 1 таблета</string>
+    <string name="phase_tip_first">Дани 1–3: најинтензивнији део, таблета на свака 2 сата. Постепено смањујте број цигарета.</string>
+    <string name="phase_tip_second">Дани 4–12: таблета на свака 2,5 сата. Потпуно престаните да пушите најкасније петог дана.</string>
+    <string name="phase_tip_third">Дани 13–16: размак се продужава на 3 сата.</string>
+    <string name="phase_tip_fourth">Дани 17–20: таблета на сваких 5 сати.</string>
+    <string name="phase_tip_fifth">Дани 21–25: 1–2 таблете дневно. Завршница!</string>
+
+    <!-- Smoking -->
+    <string name="smoking_reduce_title">Још можете да пушите</string>
+    <string name="smoking_reduce_text">Можете пушити између таблета, али сваког дана све мање: таблета вам помаже да продужите паузе између цигарета. Престаните најкасније %1$d. дана. Преостало дана: %2$d.</string>
+    <string name="smoking_tomorrow_title">Сутра престајете да пушите</string>
+    <string name="smoking_tomorrow_text">Упутство препоручује престанак пушења најкасније петог дана. Данас пушите што мање и припремите се.</string>
+    <string name="smoking_today_title">Данас је крајњи рок</string>
+    <string name="smoking_today_text">Пети дан: потпуно престаните да пушите. Решите се цигарета, упаљача и пепељара.</string>
+    <string name="smoking_none_title">Не пушите</string>
+    <string name="smoking_none_text">Пушење током узимања Табекса појачава нежељена дејства никотина (мучнина, убрзан рад срца, главобоља).</string>
+    <string name="still_smoking_title">Још пушите?</string>
+    <string name="still_smoking_text">Ако и после петог дана још пушите, упутство саветује да прекинете терапију и започнете је поново за 2–3 месеца. Пушење током узимања лека је опасно јер се нежељена дејства никотина појачавају.</string>
+    <plurals name="leftover_title">
+        <item quantity="one">Још %d таблета не стаје у данашњи распоред</item>
+        <item quantity="few">Још %d таблете не стају у данашњи распоред</item>
+        <item quantity="other">Још %d таблета не стаје у данашњи распоред</item>
+    </plurals>
+    <string name="leftover_text">Преостале таблете не стају у распоред пре спавања. Не скраћујте размаке и не узимајте две таблете одједном: никада не прекорачујте препоручену дозу. Наставите по распореду сутра.</string>
+    <string name="important">Важно</string>
+    <string name="disclaimer">Апликација помаже да се придржавате распореда дозирања и не замењује савет лекара. Пре почетка терапије прочитајте упутство за лек.</string>
+
+    <!-- Today -->
+    <string name="not_started_title">Терапија још није почела</string>
+    <string name="not_started_text">Први дан је %1$s.</string>
+    <string name="finished_title">Терапија завршена 🎉</string>
+    <string name="finished_text">Узето: %1$d од %2$d таблета. Сада је најважније да се не вратите цигаретама.</string>
+    <string name="day_of">Дан %1$d од %2$d</string>
+    <string name="course_progress">Терапија: %1$d од %2$d таблета</string>
+    <string name="next_pill">Следећа таблета</string>
+    <string name="time_to_take">Време је за таблету</string>
+    <string name="pill_n_of">Таблета %1$d од %2$d</string>
+    <string name="late_by">касни %1$s</string>
+    <string name="due_in">за %1$s</string>
+    <string name="take_now">Узета сада</string>
+    <string name="take_at_time">Унеси време</string>
+    <string name="done_for_today">То је све за данас</string>
+    <string name="enough_for_today">Доста за данас</string>
+    <string name="tomorrow_first_pill">Сутра, дан %1$d: прва таблета у %2$s</string>
+    <string name="log_manually">Унеси таблету ручно</string>
+    <string name="cigarettes_today">Цигарета данас: %1$d</string>
+    <string name="cigarettes_hint">Бележите сваку да бисте видели како пушите све мање</string>
+    <string name="smoke_free_for">Без цигарета већ %1$s</string>
+    <string name="cigarette_add">Попушио/ла сам цигарету</string>
+    <string name="taken_today">Узето данас</string>
+    <string name="nothing_logged">Још ништа није забележено</string>
+    <string name="dose_row">Таблета %1$d</string>
+    <string name="dose_row_backfilled">Таблета %1$d · додата на почетку</string>
+    <string name="edit_time">Измени време</string>
+    <string name="delete">Обриши</string>
+    <string name="when_taken_title">Када сте узели таблету?</string>
+    <string name="edit_dose_title">Измени време узимања</string>
+    <string name="delete_dose_title">Обрисати ово узимање?</string>
+    <string name="delete_dose_text">Таблета забележена у %1$s биће уклоњена, а распоред поново израчунат.</string>
+    <string name="exact_alarm_title">Подсетници могу каснити</string>
+    <string name="exact_alarm_text">Дозволите тачне аларме да би обавештења стизала на време.</string>
+    <string name="allow">Дозволи</string>
+
+    <!-- Course -->
+    <string name="course_by_day">По данима · 🚭 рок за престанак пушења</string>
+    <string name="course_pills_of">%1$d од %2$d таблета</string>
+    <string name="course_days_left">Преостало дана после данашњег: %1$d</string>
+    <string name="course_dates">Почетак: %1$s · крај: %2$s</string>
+    <plurals name="course_missed">
+        <item quantity="one">Пропуштено: %d таблета</item>
+        <item quantity="few">Пропуштено: %d таблете</item>
+        <item quantity="other">Пропуштено: %d таблета</item>
+    </plurals>
+    <string name="course_schedule">Распоред дозирања</string>
+
+    <!-- Settings -->
+    <string name="settings_reminders">Подсетници</string>
+    <string name="settings_first_pill">Прва таблета у дану</string>
+    <string name="settings_quiet_after">Без подсетника после</string>
+    <string name="settings_repeat">Понови ако није забележено</string>
+    <string name="repeat_off">Искључено</string>
+    <string name="repeat_minutes">%1$d мин</string>
+    <string name="settings_reset">Поништи терапију и почни испочетка</string>
+    <string name="reset_title">Поништити терапију?</string>
+    <string name="reset_text">Цела историја таблета и цигарета биће обрисана.</string>
+    <string name="reset">Поништи</string>
+    <string name="error_wake_before_bed">Јутро мора бити пре времена за спавање</string>
+
+    <!-- Guide: from the official Tabex (cytisine 1.5 mg) package leaflet -->
+    <string name="guide_how_title">Како се узима</string>
+    <string-array name="guide_how">
+        <item>Прогутати целу таблету уз довољну количину воде.</item>
+        <item>Терапија траје 25 дана: 100 таблета од 1,5 mg цитизина.</item>
+        <item>Дани 1–3: 1 таблета на свака 2 сата (6 дневно).</item>
+        <item>Дани 4–12: на свака 2,5 сата (5 дневно).</item>
+        <item>Дани 13–16: на свака 3 сата (4 дневно).</item>
+        <item>Дани 17–20: на сваких 5 сати (3 дневно).</item>
+        <item>Дани 21–25: 1–2 таблете дневно.</item>
+        <item>Не прекорачујте препоручену дозу.</item>
+    </string-array>
+    <string name="guide_smoking_title">Пушење</string>
+    <string-array name="guide_smoking">
+        <item>Првих дана можете пушити између таблета уз постепено смањење броја цигарета: таблета помаже да се продуже паузе између цигарета.</item>
+        <item>Престаните да пушите најкасније петог дана лечења.</item>
+        <item>Пушење током лечења појачава нежељена дејства никотина.</item>
+        <item>Ако не успете да престанете (и после петог дана још пушите), прекините терапију и покушајте поново за 2–3 месеца.</item>
+    </string-array>
+    <string name="guide_side_effects_title">Могућа нежељена дејства</string>
+    <string-array name="guide_side_effects">
+        <item>Сува уста, мучнина, промене укуса и апетита, опстипација или дијареја.</item>
+        <item>Главобоља, вртоглавица, раздражљивост, поремећаји сна.</item>
+        <item>Убрзан рад срца, благо повишење крвног притиска.</item>
+        <item>Ова дејства су обично блага и пролазе сама од себе. Ако су изражена, обратите се лекару.</item>
+    </string-array>
+    <string name="guide_overdose_title">Предозирање: одмах се обратите лекару</string>
+    <string-array name="guide_overdose">
+        <item>Мучнина, повраћање, проширене зенице, општа слабост.</item>
+        <item>Убрзан рад срца, конвулзије, отежано дисање.</item>
+    </string-array>
+    <string name="guide_contraindications_title">Контраиндикације</string>
+    <string-array name="guide_contraindications">
+        <item>Акутни инфаркт миокарда, нестабилна ангина пекторис, недавни мождани удар.</item>
+        <item>Тешка атеросклероза, аритмије, тешка хипертензија.</item>
+        <item>Трудноћа и дојење.</item>
+        <item>Узраст испод 18 или преко 65 година.</item>
+        <item>Преосетљивост на било који састојак лека.</item>
+    </string-array>
+    <string name="guide_caution_title">Примењивати са опрезом</string>
+    <string-array name="guide_caution">
+        <item>Коронарна болест срца, срчана инсуфицијенција, хипертензија.</item>
+        <item>Чир на желуцу или дванаестопалачном цреву, ГЕРБ.</item>
+        <item>Болести бубрега или јетре, феохромоцитом, дијабетес, шизофренија.</item>
+        <item>Не узимати истовремено са лековима против туберкулозе.</item>
+    </string-array>
+</resources>

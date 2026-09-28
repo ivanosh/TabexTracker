@@ -8,16 +8,15 @@ enum class Phase(
     val days: IntRange,
     val pillsPerDay: Int,
     val intervalMinutes: Int,
-    val description: String,
 ) {
-    First(1..3, pillsPerDay = 6, intervalMinutes = 120, description = "6 таблеток, каждые 2 часа"),
-    Second(4..12, pillsPerDay = 5, intervalMinutes = 150, description = "5 таблеток, каждые 2,5 часа"),
-    Third(13..16, pillsPerDay = 4, intervalMinutes = 180, description = "4 таблетки, каждые 3 часа"),
-    Fourth(17..20, pillsPerDay = 3, intervalMinutes = 300, description = "3 таблетки, каждые 5 часов"),
+    First(1..3, pillsPerDay = 6, intervalMinutes = 120),
+    Second(4..12, pillsPerDay = 5, intervalMinutes = 150),
+    Third(13..16, pillsPerDay = 4, intervalMinutes = 180),
+    Fourth(17..20, pillsPerDay = 3, intervalMinutes = 300),
 
     // Инструкция: «по 1–2 таблетки в день». На блистере: дни 21–24 по 2, день 25 — одна.
     // Интервал инструкция не задаёт, используем 6 часов.
-    Fifth(21..25, pillsPerDay = 2, intervalMinutes = 360, description = "1–2 таблетки в день"),
+    Fifth(21..25, pillsPerDay = 2, intervalMinutes = 360),
 }
 
 data class DayPlan(
