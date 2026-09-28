@@ -22,12 +22,14 @@ android {
 
     signingConfigs {
         // Upload-ключ разработчика хранится вне репозитория: локально — путь из окружения,
-        // в CI — раскодированный секрет. Пароли — из окружения / секретов CI.
+        // в CI — раскодированный секрет. Пароли — RELEASE_* (CI); локально допускаются
+        // общие переменные разработчика BILLKEEPER_* — ключ у приложений один.
         create("release") {
+            fun env(name: String, fallback: String) = System.getenv(name) ?: System.getenv(fallback)
             storeFile = rootProject.file(System.getenv("TABEX_KEYSTORE_PATH") ?: "release-key.keystore")
-            storePassword = System.getenv("BILLKEEPER_STORE_PASSWORD")
-            keyAlias = System.getenv("BILLKEEPER_ALIAS")
-            keyPassword = System.getenv("BILLKEEPER_KEY_PASSWORD")
+            storePassword = env("RELEASE_STORE_PASSWORD", "BILLKEEPER_STORE_PASSWORD")
+            keyAlias = env("RELEASE_KEY_ALIAS", "BILLKEEPER_ALIAS")
+            keyPassword = env("RELEASE_KEY_PASSWORD", "BILLKEEPER_KEY_PASSWORD")
         }
     }
 

@@ -43,9 +43,9 @@ jobs:
 
       - name: Publish release bundle to Play Store (closed testing)
         env:
-          BILLKEEPER_STORE_PASSWORD: ${{ secrets.BILLKEEPER_STORE_PASSWORD }}
-          BILLKEEPER_ALIAS: ${{ secrets.BILLKEEPER_ALIAS }}
-          BILLKEEPER_KEY_PASSWORD: ${{ secrets.BILLKEEPER_KEY_PASSWORD }}
+          RELEASE_STORE_PASSWORD: ${{ secrets.RELEASE_STORE_PASSWORD }}
+          RELEASE_KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
+          RELEASE_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
         run: ./gradlew :androidApp:publishBundle
 
       - name: Upload AAB artifact
