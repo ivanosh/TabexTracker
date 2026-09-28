@@ -3,7 +3,7 @@ package me.ivanosh.tabex.data
 import platform.Foundation.NSUserDefaults
 
 class UserDefaultsStore(
-    private val defaults: NSUserDefaults = NSUserDefaults.standardUserDefaults,
+    private val defaults: NSUserDefaults = NSUserDefaults.standardUserDefaults
 ) : KeyValueStore {
     override fun getString(key: String): String? = defaults.stringForKey(key)
 

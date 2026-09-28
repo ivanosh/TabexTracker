@@ -1,7 +1,11 @@
+import com.github.triplet.gradle.androidpublisher.ReleaseStatus
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.play.publisher)
+    alias(libs.plugins.ktlint)
 }
 
 android {
@@ -16,12 +20,27 @@ android {
         versionName = "1.0"
     }
 
+    signingConfigs {
+        // Upload-ключ разработчика хранится вне репозитория: локально — путь из окружения,
+        // в CI — раскодированный секрет. Пароли — из окружения / секретов CI.
+        create("release") {
+            storeFile = rootProject.file(System.getenv("TABEX_KEYSTORE_PATH") ?: "release-key.keystore")
+            storePassword = System.getenv("BILLKEEPER_STORE_PASSWORD")
+            keyAlias = System.getenv("BILLKEEPER_ALIAS")
+            keyPassword = System.getenv("BILLKEEPER_KEY_PASSWORD")
+        }
+    }
+
     buildTypes {
         debug {
             applicationIdSuffix = ".debug"
+            versionNameSuffix = "-debug"
         }
         release {
-            isMinifyEnabled = false
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+            signingConfig = signingConfigs.getByName("release")
         }
     }
     compileOptions {
@@ -41,6 +60,13 @@ kotlin {
     compilerOptions {
         jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
     }
+}
+
+play {
+    serviceAccountCredentials.set(file("play-service-account.json"))
+    track.set("alpha")
+    releaseStatus.set(ReleaseStatus.COMPLETED)
+    defaultToAppBundles.set(true)
 }
 
 dependencies {

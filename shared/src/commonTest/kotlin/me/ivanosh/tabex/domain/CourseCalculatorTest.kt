@@ -1,21 +1,20 @@
 package me.ivanosh.tabex.domain
 
+import kotlin.test.Test
+import kotlin.test.assertEquals
+import kotlin.test.assertNull
+import kotlin.test.assertTrue
 import kotlinx.datetime.Instant
 import kotlinx.datetime.LocalDate
 import kotlinx.datetime.LocalDateTime
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.toInstant
-import kotlin.test.Test
-import kotlin.test.assertEquals
-import kotlin.test.assertNull
-import kotlin.test.assertTrue
 
 class CourseCalculatorTest {
     private val tz = TimeZone.UTC
     private val start = LocalDate(2026, 9, 1)
 
-    private fun at(day: Int, hour: Int, minute: Int = 0): Instant =
-        LocalDateTime(2026, 9, day, hour, minute).toInstant(tz)
+    private fun at(day: Int, hour: Int, minute: Int = 0): Instant = LocalDateTime(2026, 9, day, hour, minute).toInstant(tz)
 
     private fun dose(courseDay: Int, time: Instant, id: Long = time.toEpochMilliseconds()) =
         DoseLog(id, courseDay, time.toEpochMilliseconds())

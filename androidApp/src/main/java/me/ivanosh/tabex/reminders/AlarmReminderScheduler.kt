@@ -5,8 +5,8 @@ import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
 import android.os.Build
-import me.ivanosh.tabex.data.ReminderScheduler
 import kotlinx.datetime.Instant
+import me.ivanosh.tabex.data.ReminderScheduler
 
 class AlarmReminderScheduler(private val context: Context) : ReminderScheduler {
 
@@ -32,13 +32,12 @@ class AlarmReminderScheduler(private val context: Context) : ReminderScheduler {
         }
     }
 
-    private fun pendingIntent(action: String, requestCode: Int): PendingIntent =
-        PendingIntent.getBroadcast(
-            context,
-            requestCode,
-            Intent(context, ReminderReceiver::class.java).setAction(action),
-            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
-        )
+    private fun pendingIntent(action: String, requestCode: Int): PendingIntent = PendingIntent.getBroadcast(
+        context,
+        requestCode,
+        Intent(context, ReminderReceiver::class.java).setAction(action),
+        PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
+    )
 
     companion object {
         private const val REQUEST_CODE = 100

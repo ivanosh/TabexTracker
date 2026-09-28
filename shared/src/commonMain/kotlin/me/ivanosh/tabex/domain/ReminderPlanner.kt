@@ -1,11 +1,11 @@
 package me.ivanosh.tabex.domain
 
+import kotlin.time.Duration.Companion.minutes
 import kotlinx.datetime.DatePeriod
 import kotlinx.datetime.Instant
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.plus
 import kotlinx.datetime.toLocalDateTime
-import kotlin.time.Duration.Companion.minutes
 
 /** Решает, когда должно сработать следующее напоминание, с учётом повторов и тихих часов. */
 object ReminderPlanner {
@@ -13,12 +13,7 @@ object ReminderPlanner {
     /**
      * @param justReminded напоминание об этой таблетке только что показано — следующее нужно не раньше повтора.
      */
-    fun nextTrigger(
-        snapshot: CourseSnapshot,
-        settings: ReminderSettings,
-        timeZone: TimeZone,
-        justReminded: Boolean = false,
-    ): Instant? {
+    fun nextTrigger(snapshot: CourseSnapshot, settings: ReminderSettings, timeZone: TimeZone, justReminded: Boolean = false): Instant? {
         if (!settings.enabled) return null
         val dose = snapshot.nextDose ?: return null
         val now = snapshot.now
@@ -43,6 +38,14 @@ object ReminderPlanner {
     private fun nextWake(now: Instant, settings: ReminderSettings, timeZone: TimeZone): Instant {
         val today = now.toLocalDateTime(timeZone).date
         val wakeToday = CourseCalculator.atMinutes(today, settings.wakeMinutes, timeZone)
-        return if (wakeToday > now) wakeToday else CourseCalculator.atMinutes(today.plus(DatePeriod(days = 1)), settings.wakeMinutes, timeZone)
+        return if (wakeToday > now) {
+            wakeToday
+        } else {
+            CourseCalculator.atMinutes(
+                today.plus(DatePeriod(days = 1)),
+                settings.wakeMinutes,
+                timeZone
+            )
+        }
     }
 }

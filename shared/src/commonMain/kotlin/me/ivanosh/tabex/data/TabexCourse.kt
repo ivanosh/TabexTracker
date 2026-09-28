@@ -1,5 +1,12 @@
 package me.ivanosh.tabex.data
 
+import kotlin.time.Duration.Companion.minutes
+import kotlinx.datetime.Clock
+import kotlinx.datetime.DatePeriod
+import kotlinx.datetime.Instant
+import kotlinx.datetime.TimeZone
+import kotlinx.datetime.plus
+import kotlinx.datetime.toLocalDateTime
 import me.ivanosh.tabex.domain.CourseCalculator
 import me.ivanosh.tabex.domain.CourseSnapshot
 import me.ivanosh.tabex.domain.Milestone
@@ -8,13 +15,6 @@ import me.ivanosh.tabex.domain.NextDose
 import me.ivanosh.tabex.domain.ReminderPlanner
 import me.ivanosh.tabex.domain.ReminderSettings
 import me.ivanosh.tabex.domain.SmokingCheck
-import kotlinx.datetime.Clock
-import kotlinx.datetime.DatePeriod
-import kotlinx.datetime.Instant
-import kotlinx.datetime.TimeZone
-import kotlinx.datetime.plus
-import kotlinx.datetime.toLocalDateTime
-import kotlin.time.Duration.Companion.minutes
 
 /** Планировщик локальных уведомлений, реализуется на каждой платформе. */
 interface ReminderScheduler {
@@ -33,7 +33,7 @@ class TabexCourse(
     val repository: CourseRepository,
     private val scheduler: ReminderScheduler,
     private val clock: Clock = Clock.System,
-    private val timeZone: () -> TimeZone = { TimeZone.currentSystemDefault() },
+    private val timeZone: () -> TimeZone = { TimeZone.currentSystemDefault() }
 ) {
     fun snapshot(): CourseSnapshot? = repository.state.value?.let {
         CourseCalculator.snapshot(it, clock.now(), timeZone())
@@ -47,7 +47,7 @@ class TabexCourse(
                 null
             } else {
                 ReminderPlanner.nextTrigger(snapshot, state.settings, timeZone(), justReminded)
-            },
+            }
         )
         scheduler.scheduleRetry(snapshot?.retryReminderAt?.takeIf { it > clock.now() })
     }
@@ -93,8 +93,7 @@ class TabexCourse(
 
     fun removeLastCigarette() = repository.removeLastCigarette()
 
-    fun updateSettings(transform: (ReminderSettings) -> ReminderSettings) =
-        change { repository.updateSettings(transform) }
+    fun updateSettings(transform: (ReminderSettings) -> ReminderSettings) = change { repository.updateSettings(transform) }
 
     fun reset() = change { repository.reset() }
 

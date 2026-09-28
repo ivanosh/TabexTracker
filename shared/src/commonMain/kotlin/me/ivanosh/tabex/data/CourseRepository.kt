@@ -1,11 +1,6 @@
 package me.ivanosh.tabex.data
 
-import me.ivanosh.tabex.domain.CourseCalculator
-import me.ivanosh.tabex.domain.CourseState
-import me.ivanosh.tabex.domain.DoseLog
-import me.ivanosh.tabex.domain.ReminderSettings
-import me.ivanosh.tabex.domain.SmokingCheck
-import me.ivanosh.tabex.domain.TabexSchedule
+import kotlin.time.Duration.Companion.minutes
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -17,11 +12,16 @@ import kotlinx.datetime.TimeZone
 import kotlinx.datetime.minus
 import kotlinx.datetime.toLocalDateTime
 import kotlinx.serialization.json.Json
-import kotlin.time.Duration.Companion.minutes
+import me.ivanosh.tabex.domain.CourseCalculator
+import me.ivanosh.tabex.domain.CourseState
+import me.ivanosh.tabex.domain.DoseLog
+import me.ivanosh.tabex.domain.ReminderSettings
+import me.ivanosh.tabex.domain.SmokingCheck
+import me.ivanosh.tabex.domain.TabexSchedule
 
 class CourseRepository(
     private val store: KeyValueStore,
-    private val timeZone: () -> TimeZone = { TimeZone.currentSystemDefault() },
+    private val timeZone: () -> TimeZone = { TimeZone.currentSystemDefault() }
 ) {
     private val json = Json { ignoreUnknownKeys = true }
 
@@ -48,7 +48,7 @@ class CourseRepository(
                 id = newId(),
                 courseDay = currentDay,
                 takenAtEpochMs = (last - (plan.intervalMinutes * (count - 1 - i)).minutes).toEpochMilliseconds(),
-                backfilled = true,
+                backfilled = true
             )
         }
         val old = _state.value
@@ -57,8 +57,8 @@ class CourseRepository(
                 startDate = today.minus(DatePeriod(days = currentDay - 1)),
                 trackedFromDay = currentDay,
                 doses = backfill,
-                settings = old?.settings ?: ReminderSettings(),
-            ),
+                settings = old?.settings ?: ReminderSettings()
+            )
         )
     }
 
@@ -70,7 +70,7 @@ class CourseRepository(
         state.copy(
             doses = state.doses.map {
                 if (it.id == id) it.copy(courseDay = dayOf(state, at), takenAtEpochMs = at.toEpochMilliseconds()) else it
-            },
+            }
         )
     }
 
@@ -90,16 +90,14 @@ class CourseRepository(
         it.copy(stoppedAtEpochMs = now.toEpochMilliseconds(), retryReminderAtEpochMs = retryAt?.toEpochMilliseconds())
     }
 
-    fun updateSettings(transform: (ReminderSettings) -> ReminderSettings) =
-        mutate { it.copy(settings = transform(it.settings)) }
+    fun updateSettings(transform: (ReminderSettings) -> ReminderSettings) = mutate { it.copy(settings = transform(it.settings)) }
 
     fun reset() {
         _state.value = null
         store.putString(KEY, null)
     }
 
-    private fun dayOf(state: CourseState, at: Instant): Int =
-        CourseCalculator.courseDayOf(state, at.toLocalDateTime(timeZone()).date)
+    private fun dayOf(state: CourseState, at: Instant): Int = CourseCalculator.courseDayOf(state, at.toLocalDateTime(timeZone()).date)
 
     private fun mutate(block: (CourseState) -> CourseState) {
         _state.update { current -> current?.let(block) }

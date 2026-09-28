@@ -33,7 +33,7 @@ fun SettingsDialog(
     onUpdate: ((ReminderSettings) -> ReminderSettings) -> Unit,
     onOpenNotificationSetup: () -> Unit,
     onReset: () -> Unit,
-    onDismiss: () -> Unit,
+    onDismiss: () -> Unit
 ) {
     var editingWake by remember { mutableStateOf(false) }
     var confirmReset by remember { mutableStateOf(false) }
@@ -61,7 +61,7 @@ fun SettingsDialog(
                             onClick = { onUpdate { it.copy(repeatMinutes = minutes) } },
                             label = {
                                 Text(if (minutes == 0) stringResource(R.string.repeat_off) else minutes.toString())
-                            },
+                            }
                         )
                     }
                 }
@@ -74,7 +74,7 @@ fun SettingsDialog(
                 }
             }
         },
-        confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.close)) } },
+        confirmButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.close)) } }
     )
 
     if (editingWake) {
@@ -85,7 +85,7 @@ fun SettingsDialog(
                 onUpdate { it.copy(wakeMinutes = time.toMinutes()) }
                 editingWake = false
             },
-            onDismiss = { editingWake = false },
+            onDismiss = { editingWake = false }
         )
     }
 
@@ -98,7 +98,7 @@ fun SettingsDialog(
                 onReset()
                 onDismiss()
             },
-            onDismiss = { confirmReset = false },
+            onDismiss = { confirmReset = false }
         )
     }
 }

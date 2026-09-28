@@ -7,7 +7,7 @@ package me.ivanosh.tabex.domain
 enum class Phase(
     val days: IntRange,
     val pillsPerDay: Int,
-    val intervalMinutes: Int,
+    val intervalMinutes: Int
 ) {
     First(1..3, pillsPerDay = 6, intervalMinutes = 120),
     Second(4..12, pillsPerDay = 5, intervalMinutes = 150),
@@ -16,14 +16,14 @@ enum class Phase(
 
     // Инструкция: «по 1–2 таблетки в день». На блистере: дни 21–24 по 2, день 25 — одна.
     // Интервал инструкция не задаёт, используем 6 часов.
-    Fifth(21..25, pillsPerDay = 2, intervalMinutes = 360),
+    Fifth(21..25, pillsPerDay = 2, intervalMinutes = 360)
 }
 
 data class DayPlan(
     val day: Int,
     val pills: Int,
     val intervalMinutes: Int,
-    val phase: Phase,
+    val phase: Phase
 )
 
 object TabexSchedule {

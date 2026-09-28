@@ -4,8 +4,10 @@ package me.ivanosh.tabex.domain
 sealed interface Milestone {
     data object FirstPill : Milestone
     data class DayComplete(val day: Int) : Milestone
+
     /** Закрыт 5-й день — крайний срок отказа от курения позади. */
     data object QuitDayPassed : Milestone
+
     /** Завершён этап схемы, дальше таблеток меньше. */
     data class PhaseComplete(val next: Phase) : Milestone
     data object HalfCourse : Milestone

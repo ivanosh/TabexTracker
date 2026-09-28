@@ -13,7 +13,7 @@ class TabexApplication : Application() {
     val course: TabexCourse by lazy {
         TabexCourse(
             repository = CourseRepository(PreferencesStore(this)),
-            scheduler = AlarmReminderScheduler(this),
+            scheduler = AlarmReminderScheduler(this)
         )
     }
 

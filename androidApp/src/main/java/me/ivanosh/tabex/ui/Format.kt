@@ -1,11 +1,11 @@
 package me.ivanosh.tabex.ui
 
-import me.ivanosh.tabex.R
 import android.text.format.DateFormat
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.stringResource
 import java.time.format.DateTimeFormatter
 import java.util.Locale
+import kotlin.time.Duration
 import kotlinx.datetime.Instant
 import kotlinx.datetime.LocalDate
 import kotlinx.datetime.LocalDateTime
@@ -13,7 +13,7 @@ import kotlinx.datetime.LocalTime
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.toInstant
 import kotlinx.datetime.toLocalDateTime
-import kotlin.time.Duration
+import me.ivanosh.tabex.R
 
 val deviceTimeZone: TimeZone get() = TimeZone.currentSystemDefault()
 

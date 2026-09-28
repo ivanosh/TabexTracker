@@ -11,7 +11,7 @@ enum class SmokingStage(val level: AdviceLevel) {
     ReduceAllowed(AdviceLevel.Info),
     QuitTomorrow(AdviceLevel.Warning),
     QuitToday(AdviceLevel.Warning),
-    NoSmoking(AdviceLevel.Success),
+    NoSmoking(AdviceLevel.Success)
 }
 
 object TabexGuide {

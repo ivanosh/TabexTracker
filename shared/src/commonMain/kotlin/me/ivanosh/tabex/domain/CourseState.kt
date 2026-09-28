@@ -9,7 +9,7 @@ data class DoseLog(
     val courseDay: Int,
     val takenAtEpochMs: Long,
     /** Приём внесён задним числом при старте (например, принят до установки приложения). */
-    val backfilled: Boolean = false,
+    val backfilled: Boolean = false
 )
 
 @Serializable
@@ -18,7 +18,7 @@ data class ReminderSettings(
     /** Время первой таблетки дня, минуты от полуночи. */
     val wakeMinutes: Int = 8 * 60,
     /** Через сколько минут повторить напоминание, если таблетка не отмечена. */
-    val repeatMinutes: Int = 15,
+    val repeatMinutes: Int = 15
 )
 
 @Serializable
@@ -38,5 +38,5 @@ data class CourseState(
     /** Курс прерван (например, не удалось бросить курить) — напоминания о таблетках больше не нужны. */
     val stoppedAtEpochMs: Long? = null,
     /** Когда напомнить о повторном курсе. */
-    val retryReminderAtEpochMs: Long? = null,
+    val retryReminderAtEpochMs: Long? = null
 )

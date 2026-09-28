@@ -19,7 +19,7 @@ object Notifications {
         val channel = NotificationChannel(
             CHANNEL_ID,
             context.getString(R.string.channel_doses_name),
-            NotificationManager.IMPORTANCE_HIGH,
+            NotificationManager.IMPORTANCE_HIGH
         ).apply { description = context.getString(R.string.channel_doses_description) }
         context.getSystemService(NotificationManager::class.java).createNotificationChannel(channel)
     }
@@ -31,7 +31,7 @@ object Notifications {
         context,
         0,
         Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP),
-        PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
+        PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
     )
 
     fun showRetryReminder(context: Context) {
@@ -55,7 +55,7 @@ object Notifications {
             context,
             1,
             Intent(context, ReminderReceiver::class.java).setAction(ReminderReceiver.ACTION_TAKE),
-            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
+            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT
         )
         val notification = NotificationCompat.Builder(context, CHANNEL_ID)
             .setSmallIcon(R.drawable.ic_pill)

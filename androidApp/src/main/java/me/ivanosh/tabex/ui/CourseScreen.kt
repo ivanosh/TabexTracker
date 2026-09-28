@@ -40,7 +40,7 @@ fun CourseScreen(snapshot: CourseSnapshot) {
         columns = GridCells.Fixed(5),
         contentPadding = PaddingValues(16.dp),
         horizontalArrangement = Arrangement.spacedBy(8.dp),
-        verticalArrangement = Arrangement.spacedBy(8.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp)
     ) {
         fullWidth { OverviewCard(snapshot) }
         fullWidth { PhasesCard(snapshot) }
@@ -48,7 +48,7 @@ fun CourseScreen(snapshot: CourseSnapshot) {
             Text(
                 stringResource(R.string.course_by_day),
                 style = MaterialTheme.typography.titleMedium,
-                modifier = Modifier.padding(top = 8.dp),
+                modifier = Modifier.padding(top = 8.dp)
             )
         }
         items(snapshot.days, key = { it.plan.day }) { DayCell(it) }
@@ -67,14 +67,14 @@ private fun OverviewCard(snapshot: CourseSnapshot) {
                 CircularProgressIndicator(
                     progress = { snapshot.progress },
                     modifier = Modifier.size(96.dp),
-                    strokeWidth = 8.dp,
+                    strokeWidth = 8.dp
                 )
                 Text("${(snapshot.progress * 100).toInt()}%", style = MaterialTheme.typography.titleLarge)
             }
             Column(Modifier.padding(start = 16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text(
                     stringResource(R.string.course_pills_of, snapshot.totalTaken, TabexSchedule.TOTAL_PILLS),
-                    style = MaterialTheme.typography.titleMedium,
+                    style = MaterialTheme.typography.titleMedium
                 )
                 val daysLeft = (TabexSchedule.COURSE_DAYS - snapshot.courseDay).coerceAtLeast(0)
                 Text(stringResource(R.string.course_days_left, daysLeft))
@@ -82,17 +82,17 @@ private fun OverviewCard(snapshot: CourseSnapshot) {
                     stringResource(
                         R.string.course_dates,
                         snapshot.days.first().date.formatShort(),
-                        snapshot.days.last().date.formatShort(),
+                        snapshot.days.last().date.formatShort()
                     ),
                     style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
                 val missed = snapshot.days.filter { it.isPast && !it.isComplete }.sumOf { it.plan.pills - it.taken }
                 if (missed > 0) {
                     Text(
                         pluralStringResource(R.plurals.course_missed, missed, missed),
                         style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.error,
+                        color = MaterialTheme.colorScheme.error
                     )
                 }
             }
@@ -113,13 +113,13 @@ private fun PhasesCard(snapshot: CourseSnapshot) {
                         stringResource(R.string.phase_days, phase.days.first, phase.days.last),
                         Modifier.weight(0.35f),
                         fontWeight = if (isCurrent) FontWeight.Bold else FontWeight.Normal,
-                        color = if (isCurrent) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface,
+                        color = if (isCurrent) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface
                     )
                     Text(
                         stringResource(phase.descriptionRes),
                         Modifier.weight(0.65f),
                         fontWeight = if (isCurrent) FontWeight.Bold else FontWeight.Normal,
-                        color = if (isCurrent) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface,
+                        color = if (isCurrent) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface
                     )
                 }
             }
@@ -138,17 +138,17 @@ private fun DayCell(day: DayProgress) {
     Card(
         modifier = Modifier.aspectRatio(0.75f),
         colors = CardDefaults.cardColors(containerColor = container),
-        border = if (day.isToday) BorderStroke(2.dp, scheme.primary) else null,
+        border = if (day.isToday) BorderStroke(2.dp, scheme.primary) else null
     ) {
         Column(
             Modifier.fillMaxSize().padding(4.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.SpaceEvenly,
+            verticalArrangement = Arrangement.SpaceEvenly
         ) {
             Text(
                 day.plan.day.toString() + if (day.plan.day == TabexSchedule.QUIT_SMOKING_DEADLINE_DAY) " 🚭" else "",
                 style = MaterialTheme.typography.titleMedium,
-                fontWeight = FontWeight.Bold,
+                fontWeight = FontWeight.Bold
             )
             Text(day.date.formatShort(), style = MaterialTheme.typography.labelSmall)
             Text("${minOf(day.taken, day.plan.pills)}/${day.plan.pills}", style = MaterialTheme.typography.labelMedium)
