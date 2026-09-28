@@ -31,7 +31,7 @@
     <string name="onboarding_subtitle">Помощник по курсу: напомнит о каждой таблетке и подстроит график под фактическое время приёма.</string>
     <string name="onboarding_summary_title">Курс в двух словах</string>
     <string name="onboarding_summary_1">• 25 дней, 100 таблеток</string>
-    <string name="onboarding_summary_2">• Первые дни — таблетка каждые 2 часа, затем реже</string>
+    <string name="onboarding_summary_2">• Дни 1–3: 6 таблеток в день с интервалом 2 часа; дальше таблеток меньше, а перерывы длиннее</string>
     <string name="onboarding_summary_3">• Первые дни можно курить между приёмами таблеток, постепенно сокращая сигареты; бросить — не позднее 5-го дня</string>
     <string name="onboarding_question">С чего начинаем?</string>
     <string name="onboarding_start_today">Начинаю сегодня</string>
@@ -45,16 +45,16 @@
     <string name="last_pill_time_title">Время последней таблетки</string>
 
     <string name="phase_days">Дни %1$d–%2$d</string>
-    <string name="phase_first">6 таблеток, каждые 2 часа</string>
-    <string name="phase_second">5 таблеток, каждые 2,5 часа</string>
-    <string name="phase_third">4 таблетки, каждые 3 часа</string>
-    <string name="phase_fourth">3 таблетки, каждые 5 часов</string>
+    <string name="phase_first">6 таблеток в день, интервал 2 часа</string>
+    <string name="phase_second">5 таблеток в день, интервал 2,5 часа</string>
+    <string name="phase_third">4 таблетки в день, интервал 3 часа</string>
+    <string name="phase_fourth">3 таблетки в день, интервал 5 часов</string>
     <string name="phase_fifth">1–2 таблетки в день</string>
     <string name="phase_last_day">Последний день: 1 таблетка</string>
-    <string name="phase_tip_first">Дни 1–3: самая плотная схема — таблетка каждые 2 часа. Постепенно сокращайте сигареты.</string>
-    <string name="phase_tip_second">Дни 4–12: таблетка каждые 2,5 часа. Не позднее 5-го дня курение прекращается полностью.</string>
-    <string name="phase_tip_third">Дни 13–16: интервал увеличивается до 3 часов.</string>
-    <string name="phase_tip_fourth">Дни 17–20: таблетка каждые 5 часов.</string>
+    <string name="phase_tip_first">Дни 1–3: самый плотный этап — 6 таблеток в день с интервалом 2 часа. Постепенно сокращайте сигареты.</string>
+    <string name="phase_tip_second">Дни 4–12: 5 таблеток в день с интервалом 2,5 часа. Не позднее 5-го дня курение прекращается полностью.</string>
+    <string name="phase_tip_third">Дни 13–16: 4 таблетки в день с интервалом 3 часа.</string>
+    <string name="phase_tip_fourth">Дни 17–20: 3 таблетки в день с интервалом 5 часов.</string>
     <string name="phase_tip_fifth">Дни 21–25: 1–2 таблетки в день. Финишная прямая!</string>
 
     <string name="smoking_reduce_title">Курить пока можно</string>
@@ -108,8 +108,6 @@
     <string name="edit_dose_title">Изменить время приёма</string>
     <string name="delete_dose_title">Удалить приём?</string>
     <string name="delete_dose_text">Запись о таблетке в %1$s будет удалена, график пересчитается.</string>
-    <string name="exact_alarm_title">Напоминания могут опаздывать</string>
-    <string name="exact_alarm_text">Разрешите точные будильники, чтобы уведомления приходили минута в минуту.</string>
     <string name="allow">Разрешить</string>
 
     <string name="course_by_day">По дням · 🚭 — крайний срок отказа от курения</string>
@@ -126,15 +124,11 @@
 
     <string name="settings_reminders">Напоминания</string>
     <string name="settings_first_pill">Первая таблетка дня</string>
-    <string name="settings_quiet_after">Не напоминать после</string>
-    <string name="settings_repeat">Повторять, если не отмечено</string>
     <string name="repeat_off">Нет</string>
-    <string name="repeat_minutes">%1$d мин</string>
     <string name="settings_reset">Сбросить курс и начать заново</string>
     <string name="reset_title">Сбросить курс?</string>
     <string name="reset_text">Вся история приёма и сигарет будет удалена.</string>
     <string name="reset">Сбросить</string>
-    <string name="error_wake_before_bed">Утро должно быть раньше отбоя</string>
 
     <string name="guide_how_title">Как принимать</string>
     <string-array name="guide_how">
@@ -181,4 +175,112 @@
         <item>Заболевания почек и печени, феохромоцитома, сахарный диабет, шизофрения.</item>
         <item>Не принимать вместе с противотуберкулёзными препаратами.</item>
     </string-array>
+
+    <string name="next">Далее</string>
+    <string name="back">Назад</string>
+    <string name="notif_setup_title">Настройка напоминаний</string>
+    <string name="notif_setup_subtitle">Схема работает, только если не пропускать таблетки. Дайте приложению несколько разрешений, чтобы напоминания всегда доходили.</string>
+    <string name="notif_perm_title">Уведомления</string>
+    <string name="notif_perm_text">Нужны, чтобы напоминать о каждой таблетке.</string>
+    <string name="exact_perm_title">Точные будильники</string>
+    <string name="exact_perm_text">Чтобы напоминания приходили минута в минуту, а не с опозданием.</string>
+    <string name="dnd_title">Не беспокоить</string>
+    <string name="dnd_text">По желанию. Если пользуетесь режимом «Не беспокоить», добавьте Табекс в разрешённые приложения, чтобы напоминания всё равно приходили: Режимы → Не беспокоить → Приложения.</string>
+    <string name="status_allowed">Разрешено</string>
+    <string name="open_settings">Открыть настройки</string>
+    <string name="reminders_not_set_title">Напоминания могут не прийти</string>
+    <string name="reminders_not_set_text">Не хватает разрешений. Без них легко пропустить таблетку.</string>
+    <string name="set_up">Настроить</string>
+    <string name="settings_notifications">Настройка уведомлений</string>
+    <string name="retry_notification_title">Готовы попробовать Табекс снова?</string>
+    <string name="retry_notification_text">Прошло несколько месяцев. Если вы всё ещё хотите бросить курить, можно начать новый курс.</string>
+
+    <string name="milestone_continue">Продолжаю</string>
+    <string name="milestone_first_title">Путь начался</string>
+    <string name="milestone_first_text">Первая таблетка отмечена. Каждая следующая приближает вас к жизни без сигарет.</string>
+    <string name="milestone_day_title">День %1$d пройден!</string>
+    <string name="milestone_day_text">Все таблетки на сегодня приняты. Отличная дисциплина! Осталось дней: %1$d.</string>
+    <string name="milestone_quit_day_title">День отказа позади</string>
+    <string name="milestone_quit_day_text">5-й день пройден, а это самое трудное. Теперь каждый день без сигарет — победа.</string>
+    <string name="milestone_phase_title">Этап завершён</string>
+    <string name="milestone_phase_text">С завтрашнего дня схема легче: %1$s.</string>
+    <string name="milestone_half_title">Половина пути</string>
+    <string name="milestone_half_text">50 таблеток позади. Так держать — вторая половина проще.</string>
+    <string name="milestone_complete_title">Курс пройден!</string>
+    <string name="milestone_complete_text">25 дней позади. У вас получилось! Держитесь подальше от сигарет — самую трудную битву вы уже выиграли.</string>
+    <string-array name="motivation">
+        <item>Так держать! 💪</item>
+        <item>Отлично, всё по графику!</item>
+        <item>Ещё на шаг ближе к жизни без сигарет.</item>
+        <item>У вас отлично получается!</item>
+        <item>Каждая таблетка на счету. Молодец!</item>
+        <item>Держитесь, вы справитесь!</item>
+        <item>Продолжайте в том же духе! 🙌</item>
+        <item>Ваши лёгкие говорят спасибо.</item>
+    </string-array>
+
+    <string name="smoking_check_title">День %1$d: удалось бросить курить?</string>
+    <string name="smoking_check_text">По инструкции курение нужно прекратить не позднее 5-го дня. Честный ответ поможет решить, продолжать ли курс.</string>
+    <string name="smoking_check_quit">Да, не курю</string>
+    <string name="smoking_check_still">Нет, всё ещё курю</string>
+    <string name="smoking_check_later">Спросить позже</string>
+    <string name="stop_course_title">Стоит прервать курс</string>
+    <string name="stop_course_text">Если бросить курить не получается, инструкция рекомендует прекратить лечение и повторить его через 2–3 месяца. Курение на фоне Табекса усиливает побочные эффекты никотина. Когда вам напомнить?</string>
+    <string name="stop_course_remind_in">Напомнить через %1$d дней</string>
+    <string name="stop_course_continue">Всё равно продолжить курс</string>
+    <string name="stop_course_action">Прервать курс</string>
+    <string name="stopped_title">Курс прерван</string>
+    <string name="stopped_text">Напомним о новом курсе %1$s. А пока постарайтесь курить меньше и возвращайтесь, когда будете готовы.</string>
+    <string name="stopped_text_no_date">Начните новый курс, когда будете готовы.</string>
+    <string name="start_new_course">Начать новый курс</string>
+
+    <!-- Daily quit-smoking benefits (NHS, American Cancer Society), ordered along the course -->
+    <string name="benefit_title">Зачем это всё</string>
+    <string name="benefit_more">Ещё один факт</string>
+    <string-array name="quit_benefits">
+        <item>Каждая пропущенная сигарета снижает уровень угарного газа в крови — того самого, что отнимает у организма кислород.</item>
+        <item>Сокращение сигарет уже экономит деньги. Посчитайте, сколько уходит на сигареты за месяц, и умножьте на двенадцать.</item>
+        <item>Одна сигарета — это 5–7 минут. Полпачки в день — больше часа вашего времени.</item>
+        <item>Близкие перестают дышать пассивным дымом, особенно вредным для детей и домашних животных.</item>
+        <item>Вы подаёте пример: дети некурящих родителей реже начинают курить.</item>
+        <item>Дом, машина и одежда перестанут пахнуть дымом.</item>
+        <item>Дыхание и волосы будут пахнуть свежестью — без жвачки и парфюма.</item>
+        <item>Больше не нужно подстраивать день под перекуры и выходить на улицу в дождь и холод.</item>
+        <item>Через 20 минут после последней сигареты пульс и давление начинают снижаться.</item>
+        <item>Через 8 часов уровень угарного газа в крови падает вдвое, а кислород возвращается к норме.</item>
+        <item>За сутки–несколько дней угарный газ в крови приходит в норму, а никотин полностью выводится.</item>
+        <item>Через 48 часов начинают восстанавливаться нервные окончания, улучшаются вкус и обоняние.</item>
+        <item>Еда становится вкуснее: вкусовые рецепторы восстанавливаются уже в первые дни.</item>
+        <item>Через 72 часа дышать становится легче — бронхи расслабляются, а сил становится больше.</item>
+        <item>Лёгкие начинают очищаться от слизи и смол. Временный кашель — признак очищения, а не ухудшения.</item>
+        <item>Никотиновая ломка сильнее всего в первые дни и дальше слабеет с каждым днём. Самое трудное проходит.</item>
+        <item>Приступ тяги длится всего несколько минут. Выпейте воды или пройдитесь — и он отступит.</item>
+        <item>Зубы и ногти перестают желтеть.</item>
+        <item>Коже достаётся больше кислорода и питательных веществ — цвет лица становится свежее.</item>
+        <item>Когда отступит ломка, улучшится сон: никотин больше не будит по ночам.</item>
+        <item>За 2–12 недель улучшается кровообращение — ходить и бегать становится легче.</item>
+        <item>Подниматься по лестнице легче: одышка при обычных нагрузках уменьшается.</item>
+        <item>Лучше кровообращение — теплее руки и ноги.</item>
+        <item>Возвращается обоняние — вы заметите запахи, о которых успели забыть.</item>
+        <item>Дёсны лучше снабжаются кровью — снижается риск пародонтоза и потери зубов.</item>
+        <item>Иммунитет восстанавливается: со временем вы реже болеете простудами и бронхитом.</item>
+        <item>Раны и синяки заживают быстрее, когда кровь несёт больше кислорода.</item>
+        <item>За 1–9 месяцев уменьшаются кашель и хрипы: в лёгких восстанавливаются реснички эпителия.</item>
+        <item>За 3–9 месяцев функция лёгких может улучшиться до 10%.</item>
+        <item>Уже через 6 недель без сигарет тревожность, подавленность и стресс ниже, чем если бы вы продолжали курить.</item>
+        <item>Курение не снимает стресс — оно снимает только никотиновую ломку. Без никотина настроение в целом становится лучше.</item>
+        <item>Отказ от курения повышает фертильность и шансы зачать ребёнка — и у женщин, и у мужчин.</item>
+        <item>У мужчин улучшение кровотока снижает риск эректильной дисфункции.</item>
+        <item>Спорт приносит больше удовольствия: мышцы получают больше кислорода.</item>
+        <item>Через год риск инфаркта вдвое ниже, чем у курильщика.</item>
+        <item>Через 5–10 лет риск рака рта, горла и гортани снижается вдвое, уменьшается и риск инсульта.</item>
+        <item>Через 10 лет риск умереть от рака лёгких примерно вдвое ниже, чем у курильщика.</item>
+        <item>Через 15 лет риск ишемической болезни сердца почти как у никогда не куривших.</item>
+        <item>Отказ от курения снижает риск диабета 2 типа, остеопороза, болезней глаз и деменции.</item>
+        <item>Бросив курить до 40 лет, человек избегает около 90% дополнительного риска смерти от курения. Никогда не поздно, но чем раньше — тем лучше.</item>
+    </string-array>
+    <string name="settings_repeat_minutes">Повторять, если не отмечено, мин</string>
+    <string name="early_pill_title">Не рано?</string>
+    <string name="early_pill_text">Следующая таблетка по графику в %1$s. Принимать чаще схемы не рекомендуется. Всё равно отметить?</string>
+    <string name="early_pill_confirm">Отметить</string>
 </resources>

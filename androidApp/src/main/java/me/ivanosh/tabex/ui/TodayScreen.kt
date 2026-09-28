@@ -1,10 +1,5 @@
 package me.ivanosh.tabex.ui
 
-import android.app.AlarmManager
-import android.content.Intent
-import android.net.Uri
-import android.os.Build
-import android.provider.Settings
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -32,43 +27,54 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.pluralStringResource
+import androidx.compose.ui.res.stringArrayResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import androidx.lifecycle.compose.LifecycleResumeEffect
 import me.ivanosh.tabex.R
 import me.ivanosh.tabex.data.TabexCourse
 import me.ivanosh.tabex.domain.AdviceLevel
 import me.ivanosh.tabex.domain.CourseSnapshot
 import me.ivanosh.tabex.domain.CourseStatus
+import me.ivanosh.tabex.domain.DailyBenefits
 import me.ivanosh.tabex.domain.DoseLog
 import me.ivanosh.tabex.domain.NextDose
+import me.ivanosh.tabex.domain.SmokingCheck
 import me.ivanosh.tabex.domain.TabexGuide
 import me.ivanosh.tabex.domain.TabexSchedule
-import me.ivanosh.tabex.reminders.AlarmReminderScheduler
 import kotlinx.datetime.Instant
 import kotlinx.datetime.LocalDate
+import kotlin.time.Duration.Companion.minutes
 
 @Composable
-fun TodayScreen(snapshot: CourseSnapshot, course: TabexCourse) {
+fun TodayScreen(
+    snapshot: CourseSnapshot,
+    course: TabexCourse,
+    onTakePill: (Instant?) -> Unit,
+    onOpenNotificationSetup: () -> Unit,
+) {
     // Время приёма, которое пользователь указывает вручную; null — диалог закрыт.
     var logAtDate by remember { mutableStateOf<LocalDate?>(null) }
     var editing by remember { mutableStateOf<DoseLog?>(null) }
     var deleting by remember { mutableStateOf<DoseLog?>(null) }
     val futureError = stringResource(R.string.error_future_time)
+    var smokingCheckPostponed by rememberSaveable { mutableStateOf(false) }
+    var showStopDialog by remember { mutableStateOf(false) }
+    var confirmEarlyAt by remember { mutableStateOf<Instant?>(null) }
 
     LazyColumn(
         contentPadding = PaddingValues(16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        item { ExactAlarmBanner() }
+        item { RemindersBanner(onOpenNotificationSetup) }
         item { DayHeaderCard(snapshot) }
 
         when (snapshot.status) {
@@ -88,12 +94,33 @@ fun TodayScreen(snapshot: CourseSnapshot, course: TabexCourse) {
                 )
             }
 
+            CourseStatus.Stopped -> item {
+                val retryAt = snapshot.retryReminderAt
+                AdviceCard(
+                    title = stringResource(R.string.stopped_title),
+                    text = if (retryAt != null) {
+                        stringResource(R.string.stopped_text, retryAt.localDate().formatShort())
+                    } else {
+                        stringResource(R.string.stopped_text_no_date)
+                    },
+                    level = AdviceLevel.Info,
+                    action = {
+                        Button(onClick = course::reset) { Text(stringResource(R.string.start_new_course)) }
+                    },
+                )
+            }
+
             CourseStatus.InProgress -> {
                 val day = snapshot.rawCourseDay
                 item {
                     NextDoseCard(
                         snapshot = snapshot,
-                        onTakeNow = { course.takePill() },
+                        onTakeNow = {
+                            // Раньше срока больше чем на полчаса — переспрашиваем: чаще схемы принимать нельзя.
+                            val dose = snapshot.nextDose
+                            val early = dose != null && dose.index > 1 && dose.at - snapshot.now > 30.minutes
+                            if (early) confirmEarlyAt = dose!!.at else onTakePill(null)
+                        },
                         onTakeAt = { logAtDate = snapshot.today },
                     )
                 }
@@ -113,9 +140,15 @@ fun TodayScreen(snapshot: CourseSnapshot, course: TabexCourse) {
                             stringResource(R.string.still_smoking_title),
                             stringResource(R.string.still_smoking_text),
                             AdviceLevel.Warning,
+                            action = {
+                                TextButton(onClick = { showStopDialog = true }) {
+                                    Text(stringResource(R.string.stop_course_action))
+                                }
+                            },
                         )
                     }
                 }
+                item { BenefitCard(day) }
                 item { CigarettesCard(snapshot, onAdd = course::addCigarette, onRemove = course::removeLastCigarette) }
                 item {
                     Text(
@@ -148,12 +181,44 @@ fun TodayScreen(snapshot: CourseSnapshot, course: TabexCourse) {
         }
     }
 
+    confirmEarlyAt?.let { dueAt ->
+        ConfirmDialog(
+            title = stringResource(R.string.early_pill_title),
+            text = stringResource(R.string.early_pill_text, dueAt.formatTime()),
+            confirm = stringResource(R.string.early_pill_confirm),
+            onConfirm = { onTakePill(null) },
+            onDismiss = { confirmEarlyAt = null },
+        )
+    }
+
+    if (snapshot.needsSmokingCheck && !smokingCheckPostponed && !showStopDialog) {
+        SmokingCheckDialog(
+            day = snapshot.rawCourseDay,
+            onQuit = { course.answerSmokingCheck(SmokingCheck.Quit) },
+            onStillSmoking = { showStopDialog = true },
+            onLater = { smokingCheckPostponed = true },
+        )
+    }
+
+    if (showStopDialog) {
+        StopCourseDialog(
+            onStop = { days ->
+                course.stopCourse(days)
+                showStopDialog = false
+            },
+            onContinue = {
+                course.answerSmokingCheck(SmokingCheck.StillSmoking)
+                showStopDialog = false
+            },
+        )
+    }
+
     logAtDate?.let { date ->
         TimePickerDialog(
             title = stringResource(R.string.when_taken_title),
             initial = snapshot.now.localTime(),
             onConfirm = {
-                course.takePill(date.at(it))
+                onTakePill(date.at(it))
                 logAtDate = null
             },
             onDismiss = { logAtDate = null },
@@ -279,7 +344,11 @@ private fun NextDoseCard(snapshot: CourseSnapshot, onTakeNow: () -> Unit, onTake
                         style = MaterialTheme.typography.bodyMedium,
                     )
                 }
-                TextButton(onClick = onTakeAt) { Text(stringResource(R.string.log_manually)) }
+                // Ручная отметка нужна, только если сегодняшние таблетки не уместились в график;
+                // при выполненной норме лишняя таблетка превысила бы дозу.
+                if (snapshot.leftoverToday > 0) {
+                    TextButton(onClick = onTakeAt) { Text(stringResource(R.string.log_manually)) }
+                }
             }
         }
     }
@@ -328,30 +397,32 @@ private fun DoseRow(dose: DoseLog, index: Int, onEdit: () -> Unit, onDelete: () 
     )
 }
 
-/** Без разрешения на точные будильники Android может задерживать напоминания. */
+/** Напоминания не дойдут без уведомлений или будут опаздывать без точных будильников. */
 @Composable
-private fun ExactAlarmBanner() {
-    if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) return
-    val context = LocalContext.current
-    val alarmManager = remember { context.getSystemService(AlarmManager::class.java) }
-    var allowed by remember { mutableStateOf(AlarmReminderScheduler.canScheduleExact(alarmManager)) }
-    LifecycleResumeEffect(Unit) {
-        allowed = AlarmReminderScheduler.canScheduleExact(alarmManager)
-        onPauseOrDispose { }
-    }
-    if (allowed) return
-    Card(
-        Modifier.fillMaxWidth(),
-        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.errorContainer),
-    ) {
-        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            Text(stringResource(R.string.exact_alarm_title), style = MaterialTheme.typography.titleMedium)
-            Text(stringResource(R.string.exact_alarm_text))
-            TextButton(onClick = {
-                context.startActivity(
-                    Intent(Settings.ACTION_REQUEST_SCHEDULE_EXACT_ALARM, Uri.parse("package:${context.packageName}")),
-                )
-            }) { Text(stringResource(R.string.allow)) }
-        }
-    }
+private fun RemindersBanner(onSetup: () -> Unit) {
+    if (rememberReminderPermissions().allGranted) return
+    AdviceCard(
+        title = stringResource(R.string.reminders_not_set_title),
+        text = stringResource(R.string.reminders_not_set_text),
+        level = AdviceLevel.Warning,
+        action = { TextButton(onClick = onSetup) { Text(stringResource(R.string.set_up)) } },
+    )
+}
+
+/** Реальная польза отказа от курения: свой набор фактов на каждый день курса, листается кнопкой. */
+@Composable
+private fun BenefitCard(day: Int) {
+    val all = stringArrayResource(R.array.quit_benefits)
+    val todays = remember(day, all.size) { DailyBenefits.indicesFor(day, all.size).map { all[it] } }
+    var shown by rememberSaveable(day) { mutableIntStateOf(0) }
+    AdviceCard(
+        title = stringResource(R.string.benefit_title),
+        text = todays[shown % todays.size],
+        level = AdviceLevel.Success,
+        action = if (todays.size > 1) {
+            { TextButton(onClick = { shown++ }) { Text(stringResource(R.string.benefit_more)) } }
+        } else {
+            null
+        },
+    )
 }

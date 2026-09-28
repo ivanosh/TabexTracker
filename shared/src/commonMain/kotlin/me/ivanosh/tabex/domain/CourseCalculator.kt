@@ -12,7 +12,7 @@ import kotlinx.datetime.toInstant
 import kotlinx.datetime.toLocalDateTime
 import kotlin.time.Duration.Companion.minutes
 
-enum class CourseStatus { NotStarted, InProgress, Finished }
+enum class CourseStatus { NotStarted, InProgress, Finished, Stopped }
 
 data class NextDose(
     val courseDay: Int,
@@ -47,10 +47,15 @@ data class CourseSnapshot(
     val nextDose: NextDose?,
     val totalTaken: Int,
     val days: List<DayProgress>,
-    /** Сколько таблеток сегодня не помещается в график до времени отбоя. */
+    /** Сколько таблеток сегодня не помещается в график до конца дня. */
     val leftoverToday: Int,
     val cigarettesToday: Int,
     val lastCigarette: Instant?,
+    /** Сколько таблеток отмечено в приложении (без внесённых задним числом при старте). */
+    val loggedDoses: Int,
+    /** Пора спросить, удалось ли бросить курить. */
+    val needsSmokingCheck: Boolean,
+    val retryReminderAt: Instant?,
 ) {
     val courseDay: Int get() = rawCourseDay.coerceIn(1, TabexSchedule.COURSE_DAYS)
     val progress: Float get() = totalTaken.toFloat() / TabexSchedule.TOTAL_PILLS
@@ -67,6 +72,7 @@ object CourseCalculator {
         val today = now.toLocalDateTime(timeZone).date
         val rawDay = courseDayOf(state, today)
         val status = when {
+            state.stoppedAtEpochMs != null -> CourseStatus.Stopped
             rawDay < 1 -> CourseStatus.NotStarted
             rawDay > TabexSchedule.COURSE_DAYS -> CourseStatus.Finished
             else -> CourseStatus.InProgress
@@ -92,7 +98,8 @@ object CourseCalculator {
             )
         }
 
-        val (nextDose, leftover) = nextDose(state, rawDay, takenToday, now, timeZone)
+        val (nextDose, leftover) =
+            if (status == CourseStatus.Stopped) null to 0 else nextDose(state, rawDay, takenToday, now, timeZone)
 
         return CourseSnapshot(
             now = now,
@@ -107,13 +114,19 @@ object CourseCalculator {
             leftoverToday = leftover,
             cigarettesToday = cigarettesByDay[rawDay] ?: 0,
             lastCigarette = state.cigarettesEpochMs.maxOrNull()?.let(Instant::fromEpochMilliseconds),
+            loggedDoses = state.doses.count { !it.backfilled },
+            needsSmokingCheck = status == CourseStatus.InProgress &&
+                rawDay > TabexSchedule.QUIT_SMOKING_DEADLINE_DAY &&
+                state.smokingCheck == null,
+            retryReminderAt = state.retryReminderAtEpochMs?.let(Instant::fromEpochMilliseconds),
         )
     }
 
     /**
      * Следующая таблетка считается от фактического времени последнего приёма:
      * если пользователь выпил таблетку позже, весь дальнейший график сдвигается.
-     * Если оставшиеся таблетки не помещаются до отбоя, следующей считается первая таблетка завтрашнего дня.
+     * Если следующая таблетка выпадает уже на завтра, оставшиеся сегодняшние пропускаются —
+     * следующей считается первая таблетка завтрашнего дня.
      */
     private fun nextDose(
         state: CourseState,
@@ -133,8 +146,8 @@ object CourseCalculator {
 
         val last = Instant.fromEpochMilliseconds(takenToday.last().takenAtEpochMs)
         val at = last + plan.intervalMinutes.minutes
-        val bedtime = atMinutes(dateOf(state, rawDay), state.settings.bedMinutes, timeZone)
-        if (at > bedtime) {
+        val endOfDay = atMinutes(dateOf(state, rawDay + 1), 0, timeZone)
+        if (at >= endOfDay) {
             return firstDoseOf(state, rawDay + 1, now, timeZone) to (plan.pills - taken)
         }
         return NextDose(rawDay, taken + 1, plan.pills, at, isOverdue = at < now) to 0

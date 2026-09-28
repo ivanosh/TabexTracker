@@ -33,7 +33,7 @@
     <string name="onboarding_subtitle">Your course companion: reminds you about every pill and adjusts the schedule to when you actually take them.</string>
     <string name="onboarding_summary_title">The course in brief</string>
     <string name="onboarding_summary_1">• 25 days, 100 pills</string>
-    <string name="onboarding_summary_2">• First days: a pill every 2 hours, then less often</string>
+    <string name="onboarding_summary_2">• Days 1–3: 6 pills a day, 2 hours apart; later fewer pills with longer breaks</string>
     <string name="onboarding_summary_3">• During the first days you may smoke between pills while cutting down; quit by day 5 at the latest</string>
     <string name="onboarding_question">How are you starting?</string>
     <string name="onboarding_start_today">Starting today</string>
@@ -48,16 +48,16 @@
 
     <!-- Phases -->
     <string name="phase_days">Days %1$d–%2$d</string>
-    <string name="phase_first">6 pills, every 2 hours</string>
-    <string name="phase_second">5 pills, every 2.5 hours</string>
-    <string name="phase_third">4 pills, every 3 hours</string>
-    <string name="phase_fourth">3 pills, every 5 hours</string>
+    <string name="phase_first">6 pills a day, 2 hours apart</string>
+    <string name="phase_second">5 pills a day, 2.5 hours apart</string>
+    <string name="phase_third">4 pills a day, 3 hours apart</string>
+    <string name="phase_fourth">3 pills a day, 5 hours apart</string>
     <string name="phase_fifth">1–2 pills a day</string>
     <string name="phase_last_day">Last day: 1 pill</string>
-    <string name="phase_tip_first">Days 1–3: the most intensive part, a pill every 2 hours. Gradually cut down on cigarettes.</string>
-    <string name="phase_tip_second">Days 4–12: a pill every 2.5 hours. Stop smoking completely by day 5 at the latest.</string>
-    <string name="phase_tip_third">Days 13–16: the interval grows to 3 hours.</string>
-    <string name="phase_tip_fourth">Days 17–20: a pill every 5 hours.</string>
+    <string name="phase_tip_first">Days 1–3: the most intensive stage, 6 pills a day, 2 hours apart. Gradually cut down on cigarettes.</string>
+    <string name="phase_tip_second">Days 4–12: 5 pills a day, 2.5 hours apart. Quit smoking completely by day 5 at the latest.</string>
+    <string name="phase_tip_third">Days 13–16: 4 pills a day, 3 hours apart.</string>
+    <string name="phase_tip_fourth">Days 17–20: 3 pills a day, 5 hours apart.</string>
     <string name="phase_tip_fifth">Days 21–25: 1–2 pills a day. The home stretch!</string>
 
     <!-- Smoking -->
@@ -111,8 +111,6 @@
     <string name="edit_dose_title">Edit intake time</string>
     <string name="delete_dose_title">Delete this intake?</string>
     <string name="delete_dose_text">The pill logged at %1$s will be removed and the schedule recalculated.</string>
-    <string name="exact_alarm_title">Reminders may be late</string>
-    <string name="exact_alarm_text">Allow exact alarms so notifications arrive right on time.</string>
     <string name="allow">Allow</string>
 
     <!-- Course -->
@@ -129,15 +127,11 @@
     <!-- Settings -->
     <string name="settings_reminders">Reminders</string>
     <string name="settings_first_pill">First pill of the day</string>
-    <string name="settings_quiet_after">No reminders after</string>
-    <string name="settings_repeat">Repeat if not logged</string>
     <string name="repeat_off">Off</string>
-    <string name="repeat_minutes">%1$d min</string>
     <string name="settings_reset">Reset the course and start over</string>
     <string name="reset_title">Reset the course?</string>
     <string name="reset_text">All pill and cigarette history will be deleted.</string>
     <string name="reset">Reset</string>
-    <string name="error_wake_before_bed">Morning must be earlier than bedtime</string>
 
     <!-- Guide: from the official Tabex (cytisine 1.5 mg) package leaflet -->
     <string name="guide_how_title">How to take</string>
@@ -185,4 +179,115 @@
         <item>Kidney or liver disease, pheochromocytoma, diabetes, schizophrenia.</item>
         <item>Do not take together with anti-tuberculosis medicines.</item>
     </string-array>
+
+    <!-- Onboarding steps & reminder setup -->
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+    <string name="notif_setup_title">Reminder setup</string>
+    <string name="notif_setup_subtitle">The schedule only works if you don\'t miss pills. Give the app a few permissions so reminders always reach you.</string>
+    <string name="notif_perm_title">Notifications</string>
+    <string name="notif_perm_text">Required to remind you about every pill.</string>
+    <string name="exact_perm_title">Exact alarms</string>
+    <string name="exact_perm_text">So reminders arrive right on time, not several minutes late.</string>
+    <string name="dnd_title">Do Not Disturb</string>
+    <string name="dnd_text">Optional. If you use Do Not Disturb, add Tabex to its allowed apps so reminders still come through: Modes → Do Not Disturb → Apps.</string>
+    <string name="status_allowed">Allowed</string>
+    <string name="open_settings">Open settings</string>
+    <string name="reminders_not_set_title">Reminders may not arrive</string>
+    <string name="reminders_not_set_text">Some permissions are missing. Without them you may miss a pill.</string>
+    <string name="set_up">Set up</string>
+    <string name="settings_notifications">Notification setup</string>
+    <string name="retry_notification_title">Ready to try Tabex again?</string>
+    <string name="retry_notification_text">A few months have passed. If you still want to quit smoking, you can start a new course.</string>
+
+    <!-- Motivation -->
+    <string name="milestone_continue">Keep going</string>
+    <string name="milestone_first_title">The journey has begun</string>
+    <string name="milestone_first_text">First pill logged. Every next one brings you closer to a life without cigarettes.</string>
+    <string name="milestone_day_title">Day %1$d done!</string>
+    <string name="milestone_day_text">All of today\'s pills are taken. Great discipline! Days left: %1$d.</string>
+    <string name="milestone_quit_day_title">Quit day conquered</string>
+    <string name="milestone_quit_day_text">Day 5 is behind you, and that was the hardest part. From now on, every day without cigarettes is a victory.</string>
+    <string name="milestone_phase_title">Stage complete</string>
+    <string name="milestone_phase_text">From tomorrow the schedule gets easier: %1$s.</string>
+    <string name="milestone_half_title">Halfway there</string>
+    <string name="milestone_half_text">50 pills are behind you. Keep it up, the second half is easier.</string>
+    <string name="milestone_complete_title">Course complete!</string>
+    <string name="milestone_complete_text">25 days, done. You did it! Stay away from cigarettes: you\'ve already won the hardest battle.</string>
+    <string-array name="motivation">
+        <item>Keep it up! 💪</item>
+        <item>Great job, right on schedule!</item>
+        <item>One step closer to smoke-free life.</item>
+        <item>You\'re doing great!</item>
+        <item>Every pill counts. Well done!</item>
+        <item>Stay strong, you\'ve got this!</item>
+        <item>That\'s the spirit! 🙌</item>
+        <item>Your lungs say thank you.</item>
+    </string-array>
+
+    <!-- Smoking check and pausing the course -->
+    <string name="smoking_check_title">Day %1$d: have you quit smoking?</string>
+    <string name="smoking_check_text">According to the instructions, smoking should stop by day 5. An honest answer helps decide whether to continue the course.</string>
+    <string name="smoking_check_quit">Yes, I don\'t smoke</string>
+    <string name="smoking_check_still">No, I still smoke</string>
+    <string name="smoking_check_later">Ask me later</string>
+    <string name="stop_course_title">Consider pausing the course</string>
+    <string name="stop_course_text">If you can\'t quit smoking, the instructions recommend stopping the treatment and trying again in 2–3 months. Smoking while taking Tabex intensifies the side effects of nicotine. When should we remind you?</string>
+    <string name="stop_course_remind_in">Remind me in %1$d days</string>
+    <string name="stop_course_continue">Continue the course anyway</string>
+    <string name="stop_course_action">Pause the course</string>
+    <string name="stopped_title">Course paused</string>
+    <string name="stopped_text">We\'ll remind you about a new course on %1$s. Until then, try to smoke less and come back when you\'re ready.</string>
+    <string name="stopped_text_no_date">Start a new course whenever you\'re ready.</string>
+    <string name="start_new_course">Start a new course</string>
+
+    <!-- Daily quit-smoking benefits (NHS, American Cancer Society), ordered along the course -->
+    <string name="benefit_title">Why it\'s worth it</string>
+    <string name="benefit_more">Another one</string>
+    <string-array name="quit_benefits">
+        <item>Every cigarette you skip lowers the carbon monoxide in your blood, the gas that robs your body of oxygen.</item>
+        <item>Cutting down already saves money. Count what you spend on cigarettes in a month and multiply it by twelve.</item>
+        <item>Each cigarette takes 5–7 minutes. Half a pack a day adds up to more than an hour of your day.</item>
+        <item>Your family and friends stop breathing second-hand smoke, which is especially harmful to children and pets.</item>
+        <item>You set an example: children of non-smokers are less likely to start smoking.</item>
+        <item>Your home, car and clothes will stop smelling of smoke.</item>
+        <item>Your breath and hair will smell fresh, with no gum or perfume needed to mask them.</item>
+        <item>No more planning your day around smoke breaks or going outside in the rain and cold.</item>
+        <item>20 minutes after your last cigarette, your heart rate and blood pressure start to fall.</item>
+        <item>After 8 hours, the carbon monoxide in your blood halves and oxygen levels return towards normal.</item>
+        <item>Within 24 hours to a few days, carbon monoxide in your blood drops to normal and nicotine drops to zero.</item>
+        <item>After 48 hours, your nerve endings start to recover, and taste and smell begin to improve.</item>
+        <item>Food tastes better: taste buds recover within days of quitting.</item>
+        <item>After 72 hours, breathing gets easier as the airways relax, and your energy increases.</item>
+        <item>Your lungs start clearing out mucus and tar. A temporary cough is a sign of cleaning, not of getting worse.</item>
+        <item>Nicotine withdrawal peaks in the first days and then weakens every day. The hardest part passes.</item>
+        <item>A craving lasts only a few minutes. Drink some water or take a short walk, and it will pass.</item>
+        <item>Your teeth and fingernails stop yellowing.</item>
+        <item>Your skin gets more oxygen and nutrients, so your complexion becomes brighter.</item>
+        <item>Once withdrawal passes, sleep improves: nicotine no longer wakes you up at night.</item>
+        <item>Within 2–12 weeks, your circulation improves, making walking and running easier.</item>
+        <item>Stairs get easier: shortness of breath during everyday activities decreases.</item>
+        <item>Better circulation means warmer hands and feet.</item>
+        <item>Your sense of smell comes back, and you\'ll notice scents you had forgotten.</item>
+        <item>Your gums get better blood flow, lowering the risk of gum disease and tooth loss.</item>
+        <item>Your immune system recovers: over time, you\'ll catch fewer colds and chest infections.</item>
+        <item>Wounds and bruises heal faster when your blood carries more oxygen.</item>
+        <item>Over 1–9 months, coughing and wheezing decrease as the tiny hairs in your lungs (cilia) grow back.</item>
+        <item>Within 3–9 months, your lung function can improve by up to 10%.</item>
+        <item>As little as 6 weeks after quitting, anxiety, depression and stress decrease compared with continuing to smoke.</item>
+        <item>Smoking doesn\'t relieve stress; it only relieves nicotine withdrawal. Without nicotine, your everyday mood improves.</item>
+        <item>Quitting improves fertility and raises the chances of conceiving for both women and men.</item>
+        <item>For men, better blood flow lowers the risk of erectile dysfunction.</item>
+        <item>Exercise feels better: more oxygen reaches your muscles.</item>
+        <item>After 1 year, your risk of a heart attack is half that of a smoker.</item>
+        <item>Within 5–10 years, your risk of mouth, throat and larynx cancer is cut in half, and your stroke risk goes down.</item>
+        <item>After 10 years, your risk of dying from lung cancer is about half that of a smoker.</item>
+        <item>After 15 years, your risk of coronary heart disease is close to that of someone who has never smoked.</item>
+        <item>Quitting lowers the risk of type 2 diabetes, osteoporosis, eye disease and dementia.</item>
+        <item>Quitting before 40 avoids about 90% of the extra risk of dying from smoking. It\'s never too late, and the earlier the better.</item>
+    </string-array>
+    <string name="settings_repeat_minutes">Repeat if not logged, min</string>
+    <string name="early_pill_title">Too early?</string>
+    <string name="early_pill_text">The next pill is due at %1$s. Taking pills more often than the schedule is not recommended. Log it anyway?</string>
+    <string name="early_pill_confirm">Log anyway</string>
 </resources>

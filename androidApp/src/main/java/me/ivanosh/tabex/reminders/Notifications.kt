@@ -1,21 +1,19 @@
 package me.ivanosh.tabex.reminders
 
-import android.Manifest
 import android.app.NotificationChannel
 import android.app.NotificationManager
 import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
-import android.content.pm.PackageManager
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
-import androidx.core.content.ContextCompat
 import me.ivanosh.tabex.MainActivity
 import me.ivanosh.tabex.R
 
 object Notifications {
     private const val CHANNEL_ID = "doses"
     const val DOSE_NOTIFICATION_ID = 1
+    private const val RETRY_NOTIFICATION_ID = 2
 
     fun createChannel(context: Context) {
         val channel = NotificationChannel(
@@ -26,18 +24,33 @@ object Notifications {
         context.getSystemService(NotificationManager::class.java).createNotificationChannel(channel)
     }
 
+    // До Android 13 разрешения POST_NOTIFICATIONS нет — ориентируемся на системный переключатель.
+    private fun canNotify(context: Context): Boolean = NotificationManagerCompat.from(context).areNotificationsEnabled()
+
+    private fun openApp(context: Context): PendingIntent = PendingIntent.getActivity(
+        context,
+        0,
+        Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP),
+        PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
+    )
+
+    fun showRetryReminder(context: Context) {
+        if (!canNotify(context)) return
+        val notification = NotificationCompat.Builder(context, CHANNEL_ID)
+            .setSmallIcon(R.drawable.ic_pill)
+            .setContentTitle(context.getString(R.string.retry_notification_title))
+            .setContentText(context.getString(R.string.retry_notification_text))
+            .setStyle(NotificationCompat.BigTextStyle().bigText(context.getString(R.string.retry_notification_text)))
+            .setCategory(NotificationCompat.CATEGORY_REMINDER)
+            .setContentIntent(openApp(context))
+            .setAutoCancel(true)
+            .build()
+        NotificationManagerCompat.from(context).notify(RETRY_NOTIFICATION_ID, notification)
+    }
+
     fun showDoseReminder(context: Context, courseDay: Int, index: Int, pillsInDay: Int) {
-        if (ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) !=
-            PackageManager.PERMISSION_GRANTED
-        ) {
-            return
-        }
-        val openApp = PendingIntent.getActivity(
-            context,
-            0,
-            Intent(context, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP),
-            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
-        )
+        if (!canNotify(context)) return
+        val openApp = openApp(context)
         val take = PendingIntent.getBroadcast(
             context,
             1,
