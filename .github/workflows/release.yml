@@ -41,12 +41,12 @@ jobs:
       - name: Ktlint and unit tests
         run: ./gradlew ktlintCheck :shared:testDebugUnitTest
 
-      - name: Publish release bundle to Play Store (closed testing)
+      - name: Publish release bundle and store listing to Play Store (closed testing)
         env:
           RELEASE_STORE_PASSWORD: ${{ secrets.RELEASE_STORE_PASSWORD }}
           RELEASE_KEY_ALIAS: ${{ secrets.RELEASE_KEY_ALIAS }}
           RELEASE_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
-        run: ./gradlew :androidApp:publishBundle
+        run: ./gradlew :androidApp:publishBundle :androidApp:publishListing
 
       - name: Upload AAB artifact
         if: always()
