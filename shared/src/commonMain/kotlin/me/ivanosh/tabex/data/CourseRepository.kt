@@ -10,7 +10,6 @@ import kotlinx.datetime.DatePeriod
 import kotlinx.datetime.Instant
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.minus
-import kotlinx.datetime.toLocalDateTime
 import kotlinx.serialization.json.Json
 import me.ivanosh.tabex.domain.CourseCalculator
 import me.ivanosh.tabex.domain.CourseState
@@ -37,8 +36,9 @@ class CourseRepository(
      */
     fun startCourse(currentDay: Int, takenToday: Int, lastTakenAt: Instant?, now: Instant) {
         require(currentDay in 1..TabexSchedule.COURSE_DAYS)
-        val tz = timeZone()
-        val today = now.toLocalDateTime(tz).date
+        val old = _state.value
+        val settings = old?.settings ?: ReminderSettings()
+        val today = CourseCalculator.courseDateOf(now, settings, timeZone())
         val plan = TabexSchedule.planFor(currentDay)
         val count = takenToday.coerceIn(0, plan.pills)
         val last = lastTakenAt ?: now
@@ -51,13 +51,12 @@ class CourseRepository(
                 backfilled = true
             )
         }
-        val old = _state.value
         commit(
             CourseState(
                 startDate = today.minus(DatePeriod(days = currentDay - 1)),
                 trackedFromDay = currentDay,
                 doses = backfill,
-                settings = old?.settings ?: ReminderSettings()
+                settings = settings
             )
         )
     }
@@ -97,7 +96,7 @@ class CourseRepository(
         store.putString(KEY, null)
     }
 
-    private fun dayOf(state: CourseState, at: Instant): Int = CourseCalculator.courseDayOf(state, at.toLocalDateTime(timeZone()).date)
+    private fun dayOf(state: CourseState, at: Instant): Int = CourseCalculator.courseDayAt(state, at, timeZone())
 
     private fun mutate(block: (CourseState) -> CourseState) {
         _state.update { current -> current?.let(block) }

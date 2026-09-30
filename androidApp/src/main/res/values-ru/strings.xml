@@ -124,6 +124,15 @@
 
     <string name="settings_reminders">Напоминания</string>
     <string name="settings_first_pill">Первая таблетка дня</string>
+    <string name="settings_bedtime">Отбой</string>
+    <string name="settings_bedtime_hint">После этого времени и до утра — ни таблеток, ни напоминаний.</string>
+    <plurals name="missed_yesterday_title">
+        <item quantity="one">Вчера пропущена %d таблетка</item>
+        <item quantity="few">Вчера пропущено %d таблетки</item>
+        <item quantity="many">Вчера пропущено %d таблеток</item>
+        <item quantity="other">Вчера пропущено %d таблетки</item>
+    </plurals>
+    <string name="missed_yesterday_text">Ничего страшного. Не принимайте лишние таблетки, чтобы догнать: просто продолжайте по сегодняшней схеме.</string>
     <string name="repeat_off">Нет</string>
     <string name="settings_reset">Сбросить курс и начать заново</string>
     <string name="reset_title">Сбросить курс?</string>

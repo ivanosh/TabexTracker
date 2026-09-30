@@ -130,6 +130,14 @@
     <!-- Settings -->
     <string name="settings_reminders">Podsetnici</string>
     <string name="settings_first_pill">Prva tableta u danu</string>
+    <string name="settings_bedtime">Odlazak na spavanje</string>
+    <string name="settings_bedtime_hint">Posle ovog vremena pa do jutra nema tableta ni podsetnika.</string>
+    <plurals name="missed_yesterday_title">
+        <item quantity="one">Juče je propuštena %d tableta</item>
+        <item quantity="few">Juče su propuštene %d tablete</item>
+        <item quantity="other">Juče je propušteno %d tableta</item>
+    </plurals>
+    <string name="missed_yesterday_text">Nije strašno. Ne uzimajte dodatne tablete da nadoknadite: samo nastavite po današnjem rasporedu.</string>
     <string name="repeat_off">Isključeno</string>
     <string name="settings_reset">Poništi terapiju i počni ispočetka</string>
     <string name="reset_title">Poništiti terapiju?</string>
