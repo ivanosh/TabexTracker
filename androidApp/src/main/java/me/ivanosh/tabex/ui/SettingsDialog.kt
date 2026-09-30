@@ -36,6 +36,7 @@ fun SettingsDialog(
     onDismiss: () -> Unit
 ) {
     var editingWake by remember { mutableStateOf(false) }
+    var editingBed by remember { mutableStateOf(false) }
     var confirmReset by remember { mutableStateOf(false) }
 
     AlertDialog(
@@ -51,6 +52,19 @@ fun SettingsDialog(
                     Text(stringResource(R.string.settings_first_pill), Modifier.weight(1f))
                     OutlinedButton(onClick = { editingWake = true }) {
                         Text(minutesToTime(settings.wakeMinutes).format())
+                    }
+                }
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Column(Modifier.weight(1f)) {
+                        Text(stringResource(R.string.settings_bedtime))
+                        Text(
+                            stringResource(R.string.settings_bedtime_hint),
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                    OutlinedButton(onClick = { editingBed = true }) {
+                        Text(minutesToTime(settings.bedMinutes).format())
                     }
                 }
                 Text(stringResource(R.string.settings_repeat_minutes), style = MaterialTheme.typography.bodyMedium)
@@ -86,6 +100,18 @@ fun SettingsDialog(
                 editingWake = false
             },
             onDismiss = { editingWake = false }
+        )
+    }
+
+    if (editingBed) {
+        TimePickerDialog(
+            title = stringResource(R.string.settings_bedtime),
+            initial = minutesToTime(settings.bedMinutes),
+            onConfirm = { time ->
+                onUpdate { it.copy(bedMinutes = time.toMinutes()) }
+                editingBed = false
+            },
+            onDismiss = { editingBed = false }
         )
     }
 

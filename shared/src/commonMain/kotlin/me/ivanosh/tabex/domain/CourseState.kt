@@ -18,7 +18,9 @@ data class ReminderSettings(
     /** Время первой таблетки дня, минуты от полуночи. */
     val wakeMinutes: Int = 8 * 60,
     /** Через сколько минут повторить напоминание, если таблетка не отмечена. */
-    val repeatMinutes: Int = 15
+    val repeatMinutes: Int = 15,
+    /** Отбой, минуты от полуночи: после него таблетки дня не планируются и напоминаний нет до подъёма. */
+    val bedMinutes: Int = 23 * 60
 )
 
 @Serializable

@@ -20,7 +20,7 @@ object ReminderPlanner {
         // Неточный будильник мог сработать чуть раньше срока — после показа не звоним второй раз в то же время.
         if (dose.at > now && !(justReminded && dose.at <= now + 2.minutes)) return dose.at
 
-        // Таблетка просрочена: повторяем, но не ночью (с полуночи до первой таблетки). Иначе ждём утра —
+        // Таблетка просрочена: повторяем, но не ночью (от отбоя до первой таблетки). Иначе ждём утра —
         // так напоминания не пропадут, даже если повторы выключены.
         if (settings.repeatMinutes > 0) {
             val repeat = now + settings.repeatMinutes.minutes
@@ -29,10 +29,13 @@ object ReminderPlanner {
         return nextWake(now, settings, timeZone)
     }
 
+    /** Ночь: от отбоя до подъёма (отбой может быть и после полуночи). */
     fun isQuiet(at: Instant, settings: ReminderSettings, timeZone: TimeZone): Boolean {
         val time = at.toLocalDateTime(timeZone).time
         val minutes = time.hour * 60 + time.minute
-        return minutes < settings.wakeMinutes
+        val bed = settings.bedMinutes
+        val wake = settings.wakeMinutes
+        return if (bed > wake) minutes >= bed || minutes < wake else minutes >= bed && minutes < wake
     }
 
     private fun nextWake(now: Instant, settings: ReminderSettings, timeZone: TimeZone): Instant {

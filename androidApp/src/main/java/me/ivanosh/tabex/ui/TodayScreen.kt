@@ -116,8 +116,18 @@ fun TodayScreen(snapshot: CourseSnapshot, course: TabexCourse, onTakePill: (Inst
                             val early = dose != null && dose.index > 1 && dose.at - snapshot.now > 30.minutes
                             if (early) confirmEarlyAt = dose!!.at else onTakePill(null)
                         },
-                        onTakeAt = { logAtDate = snapshot.today }
+                        // Календарная дата, а не дата суток курса: после полуночи это уже «сегодня».
+                        onTakeAt = { logAtDate = snapshot.now.localDate() }
                     )
+                }
+                if (snapshot.missedYesterday > 0 && snapshot.takenToday.isEmpty()) {
+                    item {
+                        AdviceCard(
+                            pluralStringResource(R.plurals.missed_yesterday_title, snapshot.missedYesterday, snapshot.missedYesterday),
+                            stringResource(R.string.missed_yesterday_text),
+                            AdviceLevel.Info
+                        )
+                    }
                 }
                 if (snapshot.leftoverToday > 0) {
                     item {
