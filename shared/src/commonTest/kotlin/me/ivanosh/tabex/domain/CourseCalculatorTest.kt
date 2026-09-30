@@ -55,12 +55,62 @@ class CourseCalculatorTest {
     }
 
     @Test
-    fun pillsThatDoNotFitBeforeMidnightAreReported() {
+    fun pillsThatDoNotFitBeforeBedtimeAreReported() {
         // День 1, первая таблетка в 20:00: следующая в 22:00, затем 00:00 — уже следующий день.
         val state = CourseState(startDate = start, doses = listOf(dose(1, at(1, 20)), dose(1, at(1, 22), 2)))
         val snapshot = CourseCalculator.snapshot(state, at(1, 22, 5), tz)
         assertEquals(4, snapshot.leftoverToday)
         assertEquals(2, snapshot.nextDose?.courseDay)
+    }
+
+    @Test
+    fun pillDueAfterBedtimeIsLeftover() {
+        // Последняя таблетка пришлась бы на 23:00 — это уже отбой: не планируем её на ночь.
+        val doses = listOf(13, 15, 17, 19, 21).map { dose(1, at(1, it), id = it.toLong()) }
+        val snapshot = CourseCalculator.snapshot(CourseState(startDate = start, doses = doses), at(1, 21, 5), tz)
+        assertEquals(1, snapshot.leftoverToday)
+        assertEquals(at(2, 8), snapshot.nextDose?.at)
+    }
+
+    @Test
+    fun bedtimeAfterMidnightKeepsLateDose() {
+        val doses = listOf(13, 15, 17, 19, 21).map { dose(1, at(1, it), id = it.toLong()) }
+        val settings = ReminderSettings(bedMinutes = 30)
+        val snapshot = CourseCalculator.snapshot(CourseState(startDate = start, doses = doses, settings = settings), at(1, 21, 5), tz)
+        assertEquals(0, snapshot.leftoverToday)
+        assertEquals(at(1, 23), snapshot.nextDose?.at)
+    }
+
+    @Test
+    fun courseDayChangesInTheMiddleOfTheNight() {
+        // Отбой 23:00, подъём 8:00 — сутки курса меняются в 3:30.
+        val state = CourseState(startDate = start)
+        assertEquals(1, CourseCalculator.courseDayAt(state, at(2, 1), tz))
+        assertEquals(1, CourseCalculator.courseDayAt(state, at(2, 3, 29), tz))
+        assertEquals(2, CourseCalculator.courseDayAt(state, at(2, 3, 30), tz))
+        assertEquals(2, CourseCalculator.courseDayAt(state, at(2, 7), tz))
+    }
+
+    @Test
+    fun pillTakenAfterMidnightClosesYesterday() {
+        val doses = (0 until 5).map { dose(1, at(1, 11 + it * 2), id = it.toLong()) } + dose(1, at(2, 1), id = 9)
+        val snapshot = CourseCalculator.snapshot(CourseState(startDate = start, doses = doses), at(2, 1, 5), tz)
+        assertEquals(1, snapshot.rawCourseDay)
+        assertEquals(2, snapshot.nextDose?.courseDay)
+        assertEquals(at(2, 8), snapshot.nextDose?.at)
+    }
+
+    @Test
+    fun missedPillsOfYesterdayAreReported() {
+        val doses = (0 until 5).map { dose(1, at(1, 8 + it * 2), id = it.toLong()) }
+        val snapshot = CourseCalculator.snapshot(CourseState(startDate = start, doses = doses), at(2, 9), tz)
+        assertEquals(1, snapshot.missedYesterday)
+    }
+
+    @Test
+    fun noMissedPillsBeforeTracking() {
+        val snapshot = CourseCalculator.snapshot(CourseState(startDate = start, trackedFromDay = 2), at(2, 9), tz)
+        assertEquals(0, snapshot.missedYesterday)
     }
 
     @Test

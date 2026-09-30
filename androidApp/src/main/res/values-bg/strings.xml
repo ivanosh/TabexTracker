@@ -127,6 +127,13 @@
     <!-- Settings -->
     <string name="settings_reminders">Напомняния</string>
     <string name="settings_first_pill">Първа таблетка за деня</string>
+    <string name="settings_bedtime">Лягане</string>
+    <string name="settings_bedtime_hint">След този час и до сутринта няма таблетки и напомняния.</string>
+    <plurals name="missed_yesterday_title">
+        <item quantity="one">Вчера е пропусната %d таблетка</item>
+        <item quantity="other">Вчера са пропуснати %d таблетки</item>
+    </plurals>
+    <string name="missed_yesterday_text">Нищо страшно. Не вземайте допълнителни таблетки, за да наваксате: просто продължете по днешния график.</string>
     <string name="repeat_off">Изкл.</string>
     <string name="settings_reset">Нулирай курса и започни отначало</string>
     <string name="reset_title">Нулиране на курса?</string>

@@ -127,6 +127,13 @@
     <!-- Settings -->
     <string name="settings_reminders">Reminders</string>
     <string name="settings_first_pill">First pill of the day</string>
+    <string name="settings_bedtime">Bedtime</string>
+    <string name="settings_bedtime_hint">No pills or reminders after this time until morning.</string>
+    <plurals name="missed_yesterday_title">
+        <item quantity="one">Yesterday %d pill was missed</item>
+        <item quantity="other">Yesterday %d pills were missed</item>
+    </plurals>
+    <string name="missed_yesterday_text">That\'s okay. Don\'t take extra pills to catch up: just follow today\'s schedule.</string>
     <string name="repeat_off">Off</string>
     <string name="settings_reset">Reset the course and start over</string>
     <string name="reset_title">Reset the course?</string>

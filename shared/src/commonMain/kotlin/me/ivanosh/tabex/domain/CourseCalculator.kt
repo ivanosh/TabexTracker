@@ -8,6 +8,7 @@ import kotlinx.datetime.LocalDateTime
 import kotlinx.datetime.LocalTime
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.daysUntil
+import kotlinx.datetime.minus
 import kotlinx.datetime.plus
 import kotlinx.datetime.toInstant
 import kotlinx.datetime.toLocalDateTime
@@ -47,8 +48,10 @@ data class CourseSnapshot(
     val nextDose: NextDose?,
     val totalTaken: Int,
     val days: List<DayProgress>,
-    /** Сколько таблеток сегодня не помещается в график до конца дня. */
+    /** Сколько таблеток сегодня не помещается в график до отбоя. */
     val leftoverToday: Int,
+    /** Сколько таблеток не выпито вчера. */
+    val missedYesterday: Int,
     val cigarettesToday: Int,
     val lastCigarette: Instant?,
     /** Сколько таблеток отмечено в приложении (без внесённых задним числом при старте). */
@@ -65,10 +68,37 @@ object CourseCalculator {
 
     fun courseDayOf(state: CourseState, date: LocalDate): Int = state.startDate.daysUntil(date) + 1
 
+    /** День курса, к которому относится момент [at] (см. [courseDateOf]). */
+    fun courseDayAt(state: CourseState, at: Instant, timeZone: TimeZone): Int =
+        courseDayOf(state, courseDateOf(at, state.settings, timeZone))
+
+    /**
+     * Дата «суток курса» для момента [at]. Сутки начинаются не в полночь, а посреди ночи между отбоем
+     * и подъёмом: таблетка, выпитая в час ночи, закрывает вчерашний день и не сдвигает график нового.
+     */
+    fun courseDateOf(at: Instant, settings: ReminderSettings, timeZone: TimeZone): LocalDate {
+        val local = at.toLocalDateTime(timeZone)
+        val minutes = local.hour * 60 + local.minute
+        return if (minutes < dayBoundaryMinutes(settings)) local.date.minus(DatePeriod(days = 1)) else local.date
+    }
+
+    /** Середина ночи между отбоем и подъёмом; если она выпадает на вечер — полночь. */
+    fun dayBoundaryMinutes(settings: ReminderSettings): Int {
+        val night = (settings.wakeMinutes - settings.bedMinutes + MINUTES_PER_DAY) % MINUTES_PER_DAY
+        val middle = (settings.bedMinutes + night / 2) % MINUTES_PER_DAY
+        return if (middle <= settings.wakeMinutes) middle else 0
+    }
+
+    /** Отбой суток курса [date]: тем же числом или, если отбой после полуночи, следующим. */
+    fun bedtimeOf(date: LocalDate, settings: ReminderSettings, timeZone: TimeZone): Instant {
+        val bedDate = if (settings.bedMinutes > settings.wakeMinutes) date else date.plus(DatePeriod(days = 1))
+        return atMinutes(bedDate, settings.bedMinutes, timeZone)
+    }
+
     fun dateOf(state: CourseState, courseDay: Int): LocalDate = state.startDate.plus(DatePeriod(days = courseDay - 1))
 
     fun snapshot(state: CourseState, now: Instant, timeZone: TimeZone): CourseSnapshot {
-        val today = now.toLocalDateTime(timeZone).date
+        val today = courseDateOf(now, state.settings, timeZone)
         val rawDay = courseDayOf(state, today)
         val status = when {
             state.stoppedAtEpochMs != null -> CourseStatus.Stopped
@@ -81,7 +111,7 @@ object CourseCalculator {
         val takenToday = dosesByDay[rawDay].orEmpty().sortedBy { it.takenAtEpochMs }
 
         val cigarettesByDay = state.cigarettesEpochMs.groupingBy {
-            courseDayOf(state, Instant.fromEpochMilliseconds(it).toLocalDateTime(timeZone).date)
+            courseDayAt(state, Instant.fromEpochMilliseconds(it), timeZone)
         }.eachCount()
 
         val days = TabexSchedule.days.map { plan ->
@@ -99,6 +129,7 @@ object CourseCalculator {
 
         val (nextDose, leftover) =
             if (status == CourseStatus.Stopped) null to 0 else nextDose(state, rawDay, takenToday, now, timeZone)
+        val yesterday = days.getOrNull(rawDay - 2)?.takeIf { status == CourseStatus.InProgress && !it.beforeTracking }
 
         return CourseSnapshot(
             now = now,
@@ -111,6 +142,7 @@ object CourseCalculator {
             totalTaken = days.sumOf { minOf(it.taken, it.plan.pills) },
             days = days,
             leftoverToday = leftover,
+            missedYesterday = yesterday?.let { (it.plan.pills - it.taken).coerceAtLeast(0) } ?: 0,
             cigarettesToday = cigarettesByDay[rawDay] ?: 0,
             lastCigarette = state.cigarettesEpochMs.maxOrNull()?.let(Instant::fromEpochMilliseconds),
             loggedDoses = state.doses.count { !it.backfilled },
@@ -124,7 +156,7 @@ object CourseCalculator {
     /**
      * Следующая таблетка считается от фактического времени последнего приёма:
      * если пользователь выпил таблетку позже, весь дальнейший график сдвигается.
-     * Если следующая таблетка выпадает уже на завтра, оставшиеся сегодняшние пропускаются —
+     * Если следующая таблетка выпадает на время после отбоя, оставшиеся сегодняшние пропускаются —
      * следующей считается первая таблетка завтрашнего дня.
      */
     private fun nextDose(
@@ -145,8 +177,7 @@ object CourseCalculator {
 
         val last = Instant.fromEpochMilliseconds(takenToday.last().takenAtEpochMs)
         val at = last + plan.intervalMinutes.minutes
-        val endOfDay = atMinutes(dateOf(state, rawDay + 1), 0, timeZone)
-        if (at >= endOfDay) {
+        if (at >= bedtimeOf(dateOf(state, rawDay), state.settings, timeZone)) {
             return firstDoseOf(state, rawDay + 1, now, timeZone) to (plan.pills - taken)
         }
         return NextDose(rawDay, taken + 1, plan.pills, at, isOverdue = at < now) to 0
@@ -161,4 +192,6 @@ object CourseCalculator {
 
     fun atMinutes(date: LocalDate, minutes: Int, timeZone: TimeZone): Instant =
         LocalDateTime(date, LocalTime(minutes / 60, minutes % 60)).toInstant(timeZone)
+
+    private const val MINUTES_PER_DAY = 24 * 60
 }
