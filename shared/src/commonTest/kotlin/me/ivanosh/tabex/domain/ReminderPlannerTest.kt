@@ -56,6 +56,30 @@ class ReminderPlannerTest {
     }
 
     @Test
+    fun noRepeatsAfterBedtime() {
+        // Таблетка просрочена в 22:50, повтор выпал бы на 23:05 — уже отбой. Ждём утра.
+        val state = stateWithLastDoseAt(at(1, 20, 50))
+        assertEquals(at(2, 8), trigger(state, at(1, 22, 50)))
+    }
+
+    @Test
+    fun pillAfterMidnightDoesNotCauseNightReminder() {
+        // Шестую таблетку дня 1 выпили в час ночи: следующая — утром дня 2, а не в 3 ночи.
+        val doses = (0 until 5).map { DoseLog(it.toLong(), 1, at(1, 11 + it * 2).toEpochMilliseconds()) } +
+            DoseLog(9, 1, at(2, 1).toEpochMilliseconds())
+        assertEquals(at(2, 8), trigger(CourseState(startDate = start, doses = doses), at(2, 1, 1)))
+    }
+
+    @Test
+    fun quietHoursSpanFromBedtimeToWake() {
+        val settings = ReminderSettings()
+        assertEquals(false, ReminderPlanner.isQuiet(at(1, 22, 59), settings, tz))
+        assertEquals(true, ReminderPlanner.isQuiet(at(1, 23), settings, tz))
+        assertEquals(true, ReminderPlanner.isQuiet(at(2, 7, 59), settings, tz))
+        assertEquals(false, ReminderPlanner.isQuiet(at(2, 8), settings, tz))
+    }
+
+    @Test
     fun repeatsOffStillRemindsNextMorning() {
         val state = stateWithLastDoseAt(at(1, 10), ReminderSettings(repeatMinutes = 0))
         assertEquals(at(2, 8), trigger(state, at(1, 12, 5)))

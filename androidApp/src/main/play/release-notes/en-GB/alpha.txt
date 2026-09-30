@@ -1,1 +1,1 @@
-First release: reminders, course progress, quit-smoking tips and daily benefits.
+New bedtime setting: no pills or reminders at night. A pill taken after midnight now counts towards the previous day.
