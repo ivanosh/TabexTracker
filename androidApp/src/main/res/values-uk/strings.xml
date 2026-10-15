@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Табекс Трекер</string>
+
+    <string name="channel_doses_name">Прийом таблеток</string>
+    <string name="channel_doses_description">Нагадування про прийом Табексу</string>
+    <string name="notification_title">Час прийняти Табекс</string>
+    <string name="notification_text">День %1$d · таблетка %2$d з %3$d</string>
+    <string name="notification_action_taken">Прийнято</string>
+
+    <string name="tab_today">Сьогодні</string>
+    <string name="tab_course">Курс</string>
+    <string name="tab_guide">Інструкція</string>
+    <string name="settings">Налаштування</string>
+
+    <string name="done">Готово</string>
+    <string name="cancel">Скасувати</string>
+    <string name="close">Закрити</string>
+    <string name="more">Більше</string>
+    <string name="error_future_time">Цей час ще не настав</string>
+    <string name="duration_days_hours">%1$d дн %2$d год</string>
+    <string name="duration_hours_minutes">%1$d год %2$d хв</string>
+    <string name="duration_minutes">%1$d хв</string>
+    <plurals name="pills">
+        <item quantity="one">%d таблетка</item>
+        <item quantity="few">%d таблетки</item>
+        <item quantity="many">%d таблеток</item>
+        <item quantity="other">%d таблетки</item>
+    </plurals>
+
+    <string name="onboarding_subtitle">Помічник на курсі: нагадає про кожну таблетку й підлаштує графік під фактичний час прийому.</string>
+    <string name="onboarding_summary_title">Курс коротко</string>
+    <string name="onboarding_summary_1">• 25 днів, 100 таблеток</string>
+    <string name="onboarding_summary_2">• Дні 1–3: 6 таблеток на день з інтервалом 2 години; далі таблеток менше, а перерви довші</string>
+    <string name="onboarding_summary_3">• У перші дні можна курити між прийомами таблеток, поступово скорочуючи кількість сигарет; кинути — не пізніше 5-го дня</string>
+    <string name="onboarding_question">З чого почнемо?</string>
+    <string name="onboarding_start_today">Починаю сьогодні</string>
+    <string name="onboarding_already_taking">Уже приймаю</string>
+    <string name="onboarding_current_day">Який сьогодні день курсу?</string>
+    <string name="onboarding_day_hint">День %1$d: %2$s. Попередні дні буде позначено як пройдені.</string>
+    <string name="onboarding_taken_today">Скільки таблеток ви вже прийняли сьогодні?</string>
+    <string name="onboarding_last_pill">Остання таблетка о</string>
+    <string name="onboarding_first_pill_hint">Позначте першу таблетку в застосунку, щойно її приймете, — від цього часу розраховуються наступні.</string>
+    <string name="onboarding_start">Почати курс</string>
+    <string name="last_pill_time_title">Час останньої таблетки</string>
+
+    <string name="phase_days">Дні %1$d–%2$d</string>
+    <string name="phase_first">6 таблеток на день, інтервал 2 години</string>
+    <string name="phase_second">5 таблеток на день, інтервал 2,5 години</string>
+    <string name="phase_third">4 таблетки на день, інтервал 3 години</string>
+    <string name="phase_fourth">3 таблетки на день, інтервал 5 годин</string>
+    <string name="phase_fifth">1–2 таблетки на день</string>
+    <string name="phase_last_day">Останній день: 1 таблетка</string>
+    <string name="phase_tip_first">Дні 1–3: найінтенсивніший етап — 6 таблеток на день з інтервалом 2 години. Поступово скорочуйте кількість сигарет.</string>
+    <string name="phase_tip_second">Дні 4–12: 5 таблеток на день з інтервалом 2,5 години. Повністю киньте курити не пізніше 5-го дня.</string>
+    <string name="phase_tip_third">Дні 13–16: 4 таблетки на день з інтервалом 3 години.</string>
+    <string name="phase_tip_fourth">Дні 17–20: 3 таблетки на день з інтервалом 5 годин.</string>
+    <string name="phase_tip_fifth">Дні 21–25: 1–2 таблетки на день. Фінішна пряма!</string>
+
+    <string name="smoking_reduce_title">Курити поки можна</string>
+    <string name="smoking_reduce_text">Між прийомами таблеток курити можна, але щодня скорочуйте кількість сигарет: таблетка допомагає подовжувати паузи між ними. Кинути потрібно не пізніше %1$d-го дня. Залишилося днів: %2$d.</string>
+    <string name="smoking_tomorrow_title">Завтра — день відмови</string>
+    <string name="smoking_tomorrow_text">Інструкція рекомендує відмовитися від куріння не пізніше 5-го дня. Сьогодні зведіть сигарети до мінімуму й підготуйтеся.</string>
+    <string name="smoking_today_title">Сьогодні — останній термін</string>
+    <string name="smoking_today_text">5-й день: куріння потрібно повністю припинити. Приберіть сигарети, запальнички й попільнички.</string>
+    <string name="smoking_none_title">Не куріть</string>
+    <string name="smoking_none_text">Куріння під час прийому Табексу посилює побічні ефекти нікотину (нудота, прискорене серцебиття, головний біль).</string>
+    <string name="still_smoking_title">Досі курите?</string>
+    <string name="still_smoking_text">Якщо після 5-го дня ви досі курите, інструкція радить припинити курс і повторити його через 2–3 місяці. Курити під час прийому препарату небезпечно — посилюються побічні ефекти нікотину.</string>
+    <plurals name="leftover_title">
+        <item quantity="one">Сьогодні не встигнути ще %d таблетку</item>
+        <item quantity="few">Сьогодні не встигнути ще %d таблетки</item>
+        <item quantity="many">Сьогодні не встигнути ще %d таблеток</item>
+        <item quantity="other">Сьогодні не встигнути ще %d таблетки</item>
+    </plurals>
+    <string name="leftover_text">Решта таблеток не вміщується в графік до відбою. Не скорочуйте інтервали й не приймайте дві таблетки одразу — не можна перевищувати рекомендовану дозу. Завтра продовжуйте за схемою.</string>
+    <string name="important">Важливо</string>
+    <string name="disclaimer">Застосунок допомагає дотримуватися схеми прийому й не замінює консультації лікаря. Перед початком курсу прочитайте інструкцію до препарату.</string>
+
+    <string name="not_started_title">Курс ще не почався</string>
+    <string name="not_started_text">Перший день — %1$s.</string>
+    <string name="finished_title">Курс завершено 🎉</string>
+    <string name="finished_text">Прийнято %1$d з %2$d таблеток. Тепер найважливіше — не повертатися до сигарет.</string>
+    <string name="day_of">День %1$d з %2$d</string>
+    <string name="course_progress">Курс: %1$d з %2$d таблеток</string>
+    <string name="next_pill">Наступна таблетка</string>
+    <string name="time_to_take">Час прийняти таблетку</string>
+    <string name="pill_n_of">Таблетка %1$d з %2$d</string>
+    <string name="late_by">запізнення %1$s</string>
+    <string name="due_in">через %1$s</string>
+    <string name="take_now">Прийнято зараз</string>
+    <string name="take_at_time">Вказати час</string>
+    <string name="done_for_today">На сьогодні все</string>
+    <string name="enough_for_today">На сьогодні досить</string>
+    <string name="tomorrow_first_pill">Завтра, день %1$d: перша таблетка о %2$s</string>
+    <string name="log_manually">Позначити прийом вручну</string>
+    <string name="cigarettes_today">Сигарет сьогодні: %1$d</string>
+    <string name="cigarettes_hint">Позначайте кожну — так видно, як скорочується куріння</string>
+    <string name="smoke_free_for">Без сигарет уже %1$s</string>
+    <string name="cigarette_add">Викурено сигарету</string>
+    <string name="taken_today">Прийнято сьогодні</string>
+    <string name="nothing_logged">Поки нічого не позначено</string>
+    <string name="dose_row">Таблетка %1$d</string>
+    <string name="dose_row_backfilled">Таблетка %1$d · додано на старті</string>
+    <string name="edit_time">Змінити час</string>
+    <string name="delete">Видалити</string>
+    <string name="when_taken_title">Коли ви прийняли таблетку?</string>
+    <string name="edit_dose_title">Змінити час прийому</string>
+    <string name="delete_dose_title">Видалити прийом?</string>
+    <string name="delete_dose_text">Запис про таблетку о %1$s буде видалено, графік перерахується.</string>
+    <string name="allow">Дозволити</string>
+
+    <string name="course_by_day">По днях · 🚭 — крайній термін відмови від куріння</string>
+    <string name="course_pills_of">%1$d з %2$d таблеток</string>
+    <string name="course_days_left">Залишилося днів після сьогоднішнього: %1$d</string>
+    <string name="course_dates">Старт: %1$s · фініш: %2$s</string>
+    <plurals name="course_missed">
+        <item quantity="one">Пропущено %d таблетку</item>
+        <item quantity="few">Пропущено %d таблетки</item>
+        <item quantity="many">Пропущено %d таблеток</item>
+        <item quantity="other">Пропущено %d таблетки</item>
+    </plurals>
+    <string name="course_schedule">Схема прийому</string>
+
+    <string name="settings_reminders">Нагадування</string>
+    <string name="settings_first_pill">Перша таблетка дня</string>
+    <string name="settings_bedtime">Відбій</string>
+    <string name="settings_bedtime_hint">Після цього часу й до ранку — ні таблеток, ні нагадувань.</string>
+    <plurals name="missed_yesterday_title">
+        <item quantity="one">Учора пропущено %d таблетку</item>
+        <item quantity="few">Учора пропущено %d таблетки</item>
+        <item quantity="many">Учора пропущено %d таблеток</item>
+        <item quantity="other">Учора пропущено %d таблетки</item>
+    </plurals>
+    <string name="missed_yesterday_text">Нічого страшного. Не приймайте зайвих таблеток, щоб надолужити: просто дотримуйтеся сьогоднішнього графіка.</string>
+    <string name="repeat_off">Вимкнено</string>
+    <string name="settings_reset">Скинути курс і почати заново</string>
+    <string name="reset_title">Скинути курс?</string>
+    <string name="reset_text">Усю історію таблеток і сигарет буде видалено.</string>
+    <string name="reset">Скинути</string>
+
+    <string name="guide_how_title">Як приймати</string>
+    <string-array name="guide_how">
+        <item>Ковтати цілою, запиваючи достатньою кількістю води.</item>
+        <item>Курс триває 25 днів: 100 таблеток по 1,5 мг цитизину.</item>
+        <item>Дні 1–3: по 1 таблетці кожні 2 години (6 на день).</item>
+        <item>Дні 4–12: кожні 2,5 години (5 на день).</item>
+        <item>Дні 13–16: кожні 3 години (4 на день).</item>
+        <item>Дні 17–20: кожні 5 годин (3 на день).</item>
+        <item>Дні 21–25: 1–2 таблетки на день.</item>
+        <item>Не перевищуйте рекомендовану дозу.</item>
+    </string-array>
+    <string name="guide_smoking_title">Куріння</string>
+    <string-array name="guide_smoking">
+        <item>У перші дні можна курити між прийомами таблеток, поступово скорочуючи кількість сигарет: таблетка допомагає подовжувати перерви між ними.</item>
+        <item>Киньте курити не пізніше 5-го дня лікування.</item>
+        <item>Куріння під час лікування посилює побічні ефекти нікотину.</item>
+        <item>Якщо кинути не вдалося (після 5-го дня ви досі курите), припиніть курс і спробуйте знову через 2–3 місяці.</item>
+    </string-array>
+    <string name="guide_side_effects_title">Можливі побічні ефекти</string>
+    <string-array name="guide_side_effects">
+        <item>Сухість у роті, нудота, зміна смаку й апетиту, закреп або діарея.</item>
+        <item>Головний біль, запаморочення, дратівливість, порушення сну.</item>
+        <item>Прискорене серцебиття, незначне підвищення артеріального тиску.</item>
+        <item>Зазвичай ці ефекти слабко виражені й минають самі. Якщо вони сильні, зверніться до лікаря.</item>
+    </string-array>
+    <string name="guide_overdose_title">Передозування: негайно до лікаря</string>
+    <string-array name="guide_overdose">
+        <item>Нудота, блювання, розширення зіниць, загальна слабкість.</item>
+        <item>Прискорене серцебиття, судоми, порушення дихання.</item>
+    </string-array>
+    <string name="guide_contraindications_title">Протипоказання</string>
+    <string-array name="guide_contraindications">
+        <item>Гострий інфаркт міокарда, нестабільна стенокардія, нещодавно перенесений інсульт.</item>
+        <item>Виражений атеросклероз, аритмії, тяжка артеріальна гіпертензія.</item>
+        <item>Вагітність і годування груддю.</item>
+        <item>Вік до 18 або понад 65 років.</item>
+        <item>Підвищена чутливість до будь-якого з компонентів.</item>
+    </string-array>
+    <string name="guide_caution_title">З обережністю</string>
+    <string-array name="guide_caution">
+        <item>Ішемічна хвороба серця, серцева недостатність, артеріальна гіпертензія.</item>
+        <item>Виразка шлунка або дванадцятипалої кишки, ГЕРХ.</item>
+        <item>Захворювання нирок або печінки, феохромоцитома, цукровий діабет, шизофренія.</item>
+        <item>Не приймати разом із протитуберкульозними препаратами.</item>
+    </string-array>
+
+    <string name="next">Далі</string>
+    <string name="back">Назад</string>
+    <string name="notif_setup_title">Налаштування нагадувань</string>
+    <string name="notif_setup_subtitle">Схема працює, лише якщо не пропускати таблетки. Дайте застосунку кілька дозволів, щоб нагадування завжди доходили.</string>
+    <string name="notif_perm_title">Сповіщення</string>
+    <string name="notif_perm_text">Потрібні, щоб нагадувати про кожну таблетку.</string>
+    <string name="exact_perm_title">Точні будильники</string>
+    <string name="exact_perm_text">Щоб нагадування приходили вчасно, а не на кілька хвилин пізніше.</string>
+    <string name="dnd_title">Не турбувати</string>
+    <string name="dnd_text">За бажанням. Якщо користуєтеся режимом «Не турбувати», додайте Табекс до дозволених застосунків, щоб нагадування все одно приходили: Режими → Не турбувати → Застосунки.</string>
+    <string name="status_allowed">Дозволено</string>
+    <string name="open_settings">Відкрити налаштування</string>
+    <string name="reminders_not_set_title">Нагадування можуть не надходити</string>
+    <string name="reminders_not_set_text">Бракує деяких дозволів. Без них можна пропустити таблетку.</string>
+    <string name="set_up">Налаштувати</string>
+    <string name="settings_notifications">Налаштування сповіщень</string>
+    <string name="retry_notification_title">Готові спробувати Табекс знову?</string>
+    <string name="retry_notification_text">Минуло кілька місяців. Якщо ви досі хочете кинути курити, можна почати новий курс.</string>
+
+    <string name="milestone_continue">Продовжити</string>
+    <string name="milestone_first_title">Шлях розпочато</string>
+    <string name="milestone_first_text">Першу таблетку позначено. Кожна наступна наближає вас до життя без сигарет.</string>
+    <string name="milestone_day_title">День %1$d пройдено!</string>
+    <string name="milestone_day_text">Усі сьогоднішні таблетки прийнято. Чудова дисципліна! Залишилося днів: %1$d.</string>
+    <string name="milestone_quit_day_title">День відмови подолано</string>
+    <string name="milestone_quit_day_text">5-й день позаду, а це було найважче. Відтепер кожен день без сигарет — перемога.</string>
+    <string name="milestone_phase_title">Етап пройдено</string>
+    <string name="milestone_phase_text">Із завтрашнього дня графік легшає: %1$s.</string>
+    <string name="milestone_half_title">Половину шляху пройдено</string>
+    <string name="milestone_half_text">50 таблеток позаду. Так тримати, друга половина легша.</string>
+    <string name="milestone_complete_title">Курс пройдено!</string>
+    <string name="milestone_complete_text">25 днів позаду. Ви змогли! Тримайтеся подалі від сигарет: найважчу битву ви вже виграли.</string>
+    <string-array name="motivation">
+        <item>Так тримати! 💪</item>
+        <item>Чудово, точно за графіком!</item>
+        <item>Ще на крок ближче до життя без диму.</item>
+        <item>У вас усе виходить!</item>
+        <item>Кожна таблетка важлива. Молодці!</item>
+        <item>Тримайтеся, ви впораєтеся!</item>
+        <item>Оце настрій! 🙌</item>
+        <item>Ваші легені кажуть вам «дякую».</item>
+    </string-array>
+
+    <string name="smoking_check_title">День %1$d: ви кинули курити?</string>
+    <string name="smoking_check_text">За інструкцією куріння слід припинити не пізніше 5-го дня. Чесна відповідь допоможе вирішити, чи продовжувати курс.</string>
+    <string name="smoking_check_quit">Так, не курю</string>
+    <string name="smoking_check_still">Ні, досі курю</string>
+    <string name="smoking_check_later">Запитати пізніше</string>
+    <string name="stop_course_title">Варто призупинити курс</string>
+    <string name="stop_course_text">Якщо кинути курити не вдається, інструкція рекомендує припинити лікування й повторити його через 2–3 місяці. Куріння під час прийому Табексу посилює побічні ефекти нікотину. Коли вам нагадати?</string>
+    <string name="stop_course_remind_in">Нагадати через %1$d днів</string>
+    <string name="stop_course_continue">Усе одно продовжити курс</string>
+    <string name="stop_course_action">Призупинити курс</string>
+    <string name="stopped_title">Курс призупинено</string>
+    <string name="stopped_text">Ми нагадаємо про новий курс %1$s. А поки намагайтеся курити менше й повертайтеся, коли будете готові.</string>
+    <string name="stopped_text_no_date">Почніть новий курс, коли будете готові.</string>
+    <string name="start_new_course">Почати новий курс</string>
+
+    <string name="benefit_title">Навіщо це все</string>
+    <string name="benefit_more">Ще один</string>
+    <string-array name="quit_benefits">
+        <item>Кожна пропущена сигарета знижує рівень чадного газу в крові — газу, що позбавляє організм кисню.</item>
+        <item>Скорочення куріння вже заощаджує гроші. Порахуйте, скільки ви витрачаєте на сигарети за місяць, і помножте на дванадцять.</item>
+        <item>Кожна сигарета забирає 5–7 хвилин. Пів пачки на день — це понад годину вашого часу щодня.</item>
+        <item>Ваші рідні й друзі перестають дихати пасивним димом, особливо шкідливим для дітей і тварин.</item>
+        <item>Ви подаєте приклад: діти некурців рідше починають курити.</item>
+        <item>Ваш дім, автомобіль і одяг перестануть пахнути димом.</item>
+        <item>Подих і волосся пахнутимуть свіжістю — без жуйки й парфумів, щоб це замаскувати.</item>
+        <item>Більше не треба планувати день навколо перекурів чи виходити надвір у дощ і холод.</item>
+        <item>Через 20 хвилин після останньої сигарети пульс і тиск починають знижуватися.</item>
+        <item>Через 8 годин рівень чадного газу в крові зменшується вдвічі, а рівень кисню повертається до норми.</item>
+        <item>Протягом доби — кількох днів чадний газ у крові знижується до норми, а нікотин — до нуля.</item>
+        <item>Через 48 годин нервові закінчення починають відновлюватися, смак і нюх покращуються.</item>
+        <item>Їжа смакує краще: смакові рецептори відновлюються за кілька днів після відмови.</item>
+        <item>Через 72 години дихати легше, бо дихальні шляхи розслабляються, а енергії більшає.</item>
+        <item>Легені починають очищатися від слизу й смол. Тимчасовий кашель — ознака очищення, а не погіршення.</item>
+        <item>Нікотинова абстиненція найсильніша в перші дні, а потім слабшає щодня. Найважче минає.</item>
+        <item>Тяга триває лише кілька хвилин. Випийте води або трохи пройдіться — і вона мине.</item>
+        <item>Зуби й нігті перестають жовтіти.</item>
+        <item>Шкіра отримує більше кисню й поживних речовин, тож колір обличчя стає свіжішим.</item>
+        <item>Коли абстиненція минає, сон покращується: нікотин більше не будить вас уночі.</item>
+        <item>За 2–12 тижнів кровообіг покращується, тому ходити й бігати стає легше.</item>
+        <item>Сходи даються легше: задишка під час повсякденних справ зменшується.</item>
+        <item>Кращий кровообіг — це тепліші руки й ноги.</item>
+        <item>Нюх повертається, і ви відчуєте запахи, про які вже забули.</item>
+        <item>Ясна краще кровопостачаються, тож ризик захворювань ясен і втрати зубів знижується.</item>
+        <item>Імунітет відновлюється: з часом ви рідше хворітимете на застуду й бронхіт.</item>
+        <item>Рани й синці гояться швидше, коли кров переносить більше кисню.</item>
+        <item>За 1–9 місяців кашель і хрипи зменшуються, бо війки в легенях відростають.</item>
+        <item>За 3–9 місяців функція легень може покращитися до 10%.</item>
+        <item>Уже за 6 тижнів після відмови тривожність, депресія й стрес зменшуються порівняно з тими, хто продовжує курити.</item>
+        <item>Куріння не знімає стрес, воно лише знімає нікотинову абстиненцію. Без нікотину повсякденний настрій покращується.</item>
+        <item>Відмова від куріння покращує фертильність і підвищує шанси на зачаття і в жінок, і в чоловіків.</item>
+        <item>У чоловіків кращий кровообіг знижує ризик еректильної дисфункції.</item>
+        <item>Тренування даються легше: до м’язів надходить більше кисню.</item>
+        <item>Через 1 рік ризик інфаркту вдвічі нижчий, ніж у курця.</item>
+        <item>За 5–10 років ризик раку ротової порожнини, горла й гортані знижується вдвічі, а ризик інсульту зменшується.</item>
+        <item>Через 10 років ризик померти від раку легень приблизно вдвічі нижчий, ніж у курця.</item>
+        <item>Через 15 років ризик ішемічної хвороби серця близький до ризику людини, яка ніколи не курила.</item>
+        <item>Відмова від куріння знижує ризик діабету 2 типу, остеопорозу, хвороб очей і деменції.</item>
+        <item>Відмова до 40 років дозволяє уникнути близько 90% додаткового ризику смерті через куріння. Ніколи не пізно, але що раніше, то краще.</item>
+    </string-array>
+    <string name="settings_repeat_minutes">Повтор, якщо не позначено, хв</string>
+    <string name="early_pill_title">Зарано?</string>
+    <string name="early_pill_text">Наступна таблетка — о %1$s. Приймати таблетки частіше, ніж за графіком, не рекомендується. Усе одно позначити?</string>
+    <string name="early_pill_confirm">Усе одно позначити</string>
+</resources>

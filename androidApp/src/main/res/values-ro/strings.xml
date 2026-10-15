@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Citizină Tracker</string>
+
+    <string name="channel_doses_name">Mementouri pentru comprimate</string>
+    <string name="channel_doses_description">Mementouri pentru administrarea citizinei</string>
+    <string name="notification_title">Este timpul pentru citizină</string>
+    <string name="notification_text">Ziua %1$d · comprimatul %2$d din %3$d</string>
+    <string name="notification_action_taken">Luat</string>
+
+    <string name="tab_today">Azi</string>
+    <string name="tab_course">Cură</string>
+    <string name="tab_guide">Prospect</string>
+    <string name="settings">Setări</string>
+
+    <string name="done">Gata</string>
+    <string name="cancel">Anulează</string>
+    <string name="close">Închide</string>
+    <string name="more">Mai mult</string>
+    <string name="error_future_time">Această oră nu a sosit încă</string>
+    <string name="duration_days_hours">%1$d z %2$d h</string>
+    <string name="duration_hours_minutes">%1$d h %2$d min</string>
+    <string name="duration_minutes">%1$d min</string>
+    <plurals name="pills">
+        <item quantity="one">%d comprimat</item>
+        <item quantity="few">%d comprimate</item>
+        <item quantity="other">%d de comprimate</item>
+    </plurals>
+
+    <string name="onboarding_subtitle">Însoțitorul curei dvs.: vă amintește de fiecare comprimat și adaptează programul la orele la care îl luați efectiv.</string>
+    <string name="onboarding_summary_title">Cura pe scurt</string>
+    <string name="onboarding_summary_1">• 25 de zile, 100 de comprimate</string>
+    <string name="onboarding_summary_2">• Zilele 1–3: 6 comprimate pe zi, la 2 ore distanță; apoi mai puține comprimate, cu pauze mai lungi</string>
+    <string name="onboarding_summary_3">• În primele zile puteți fuma între comprimate, reducând treptat țigările; renunțați cel târziu în ziua a 5-a</string>
+    <string name="onboarding_question">Cum începeți?</string>
+    <string name="onboarding_start_today">Încep azi</string>
+    <string name="onboarding_already_taking">Iau deja</string>
+    <string name="onboarding_current_day">În ce zi a curei sunteți azi?</string>
+    <string name="onboarding_day_hint">Ziua %1$d: %2$s. Zilele anterioare vor fi marcate ca finalizate.</string>
+    <string name="onboarding_taken_today">Câte comprimate ați luat deja azi?</string>
+    <string name="onboarding_last_pill">Ultimul comprimat la</string>
+    <string name="onboarding_first_pill_hint">Marcați primul comprimat în aplicație imediat ce îl luați. Următoarele se calculează de la această oră.</string>
+    <string name="onboarding_start">Începe cura</string>
+    <string name="last_pill_time_title">Ora ultimului comprimat</string>
+
+    <string name="phase_days">Zilele %1$d–%2$d</string>
+    <string name="phase_first">6 comprimate pe zi, la 2 ore</string>
+    <string name="phase_second">5 comprimate pe zi, la 2,5 ore</string>
+    <string name="phase_third">4 comprimate pe zi, la 3 ore</string>
+    <string name="phase_fourth">3 comprimate pe zi, la 5 ore</string>
+    <string name="phase_fifth">1–2 comprimate pe zi</string>
+    <string name="phase_last_day">Ultima zi: 1 comprimat</string>
+    <string name="phase_tip_first">Zilele 1–3: etapa cea mai intensă, 6 comprimate pe zi, la 2 ore distanță. Reduceți treptat țigările.</string>
+    <string name="phase_tip_second">Zilele 4–12: 5 comprimate pe zi, la 2,5 ore distanță. Renunțați complet la fumat cel târziu în ziua a 5-a.</string>
+    <string name="phase_tip_third">Zilele 13–16: 4 comprimate pe zi, la 3 ore distanță.</string>
+    <string name="phase_tip_fourth">Zilele 17–20: 3 comprimate pe zi, la 5 ore distanță.</string>
+    <string name="phase_tip_fifth">Zilele 21–25: 1–2 comprimate pe zi. Linia dreaptă!</string>
+
+    <string name="smoking_reduce_title">Încă puteți fuma</string>
+    <string name="smoking_reduce_text">Puteți fuma între comprimate, dar reduceți în fiecare zi: comprimatul vă ajută să prelungiți pauzele dintre țigări. Renunțați cel târziu în ziua %1$d. Zile rămase: %2$d.</string>
+    <string name="smoking_tomorrow_title">Mâine e ziua renunțării</string>
+    <string name="smoking_tomorrow_text">Prospectul recomandă renunțarea la fumat cel târziu în ziua a 5-a. Azi reduceți țigările la minimum și pregătiți-vă.</string>
+    <string name="smoking_today_title">Azi este termenul limită</string>
+    <string name="smoking_today_text">Ziua a 5-a: renunțați complet la fumat. Scăpați de țigări, brichete și scrumiere.</string>
+    <string name="smoking_none_title">Nu fumați</string>
+    <string name="smoking_none_text">Fumatul în timpul tratamentului cu citizină intensifică efectele secundare ale nicotinei (greață, bătăi rapide ale inimii, durere de cap).</string>
+    <string name="still_smoking_title">Încă fumați?</string>
+    <string name="still_smoking_text">Dacă după ziua a 5-a încă fumați, prospectul recomandă oprirea curei și reluarea ei peste 2–3 luni. Fumatul în timpul tratamentului este periculos, deoarece efectele secundare ale nicotinei se intensifică.</string>
+    <plurals name="leftover_title">
+        <item quantity="one">Încă %d comprimat nu mai încape azi</item>
+        <item quantity="few">Încă %d comprimate nu mai încap azi</item>
+        <item quantity="other">Încă %d de comprimate nu mai încap azi</item>
+    </plurals>
+    <string name="leftover_text">Comprimatele rămase nu mai încap în program înainte de ora de culcare. Nu scurtați intervalele și nu luați două comprimate deodată: nu depășiți niciodată doza recomandată. Mâine continuați după schemă.</string>
+    <string name="important">Important</string>
+    <string name="disclaimer">Aplicația vă ajută să respectați schema de administrare și nu înlocuiește sfatul medicului. Citiți prospectul înainte de a începe cura.</string>
+
+    <string name="not_started_title">Cura nu a început încă</string>
+    <string name="not_started_text">Prima zi: %1$s.</string>
+    <string name="finished_title">Cură încheiată 🎉</string>
+    <string name="finished_text">Comprimate luate: %1$d din %2$d. Acum cel mai important este să nu vă întoarceți la țigări.</string>
+    <string name="day_of">Ziua %1$d din %2$d</string>
+    <string name="course_progress">Comprimate din cură: %1$d din %2$d</string>
+    <string name="next_pill">Următorul comprimat</string>
+    <string name="time_to_take">E timpul pentru comprimat</string>
+    <string name="pill_n_of">Comprimatul %1$d din %2$d</string>
+    <string name="late_by">întârziere %1$s</string>
+    <string name="due_in">în %1$s</string>
+    <string name="take_now">Luat acum</string>
+    <string name="take_at_time">Alegeți ora</string>
+    <string name="done_for_today">Atât pentru azi</string>
+    <string name="enough_for_today">Ajunge pentru azi</string>
+    <string name="tomorrow_first_pill">Mâine, ziua %1$d: primul comprimat la %2$s</string>
+    <string name="log_manually">Înregistrați manual un comprimat</string>
+    <string name="cigarettes_today">Țigări azi: %1$d</string>
+    <string name="cigarettes_hint">Notați-o pe fiecare ca să vedeți cum fumați tot mai puțin</string>
+    <string name="smoke_free_for">Fără țigară de %1$s</string>
+    <string name="cigarette_add">Am fumat o țigară</string>
+    <string name="taken_today">Luate azi</string>
+    <string name="nothing_logged">Nimic înregistrat încă</string>
+    <string name="dose_row">Comprimatul %1$d</string>
+    <string name="dose_row_backfilled">Comprimatul %1$d · adăugat la început</string>
+    <string name="edit_time">Modificați ora</string>
+    <string name="delete">Ștergeți</string>
+    <string name="when_taken_title">Când ați luat comprimatul?</string>
+    <string name="edit_dose_title">Modificați ora administrării</string>
+    <string name="delete_dose_title">Ștergeți această administrare?</string>
+    <string name="delete_dose_text">Comprimatul înregistrat la %1$s va fi șters, iar programul va fi recalculat.</string>
+    <string name="allow">Permiteți</string>
+
+    <string name="course_by_day">Pe zile · 🚭 termenul de renunțare la fumat</string>
+    <string name="course_pills_of">Comprimate: %1$d din %2$d</string>
+    <string name="course_days_left">Zile rămase după azi: %1$d</string>
+    <string name="course_dates">Început: %1$s · final: %2$s</string>
+    <plurals name="course_missed">
+        <item quantity="one">Omis: %d comprimat</item>
+        <item quantity="few">Omise: %d comprimate</item>
+        <item quantity="other">Omise: %d de comprimate</item>
+    </plurals>
+    <string name="course_schedule">Schema de administrare</string>
+
+    <string name="settings_reminders">Mementouri</string>
+    <string name="settings_first_pill">Primul comprimat al zilei</string>
+    <string name="settings_bedtime">Ora de culcare</string>
+    <string name="settings_bedtime_hint">După această oră și până dimineață nu există comprimate și nici mementouri.</string>
+    <plurals name="missed_yesterday_title">
+        <item quantity="one">Ieri a fost omis %d comprimat</item>
+        <item quantity="few">Ieri au fost omise %d comprimate</item>
+        <item quantity="other">Ieri au fost omise %d de comprimate</item>
+    </plurals>
+    <string name="missed_yesterday_text">Nu-i nimic. Nu luați comprimate în plus ca să recuperați: urmați pur și simplu programul de azi.</string>
+    <string name="repeat_off">Dezactivat</string>
+    <string name="settings_reset">Resetați cura și începeți din nou</string>
+    <string name="reset_title">Resetați cura?</string>
+    <string name="reset_text">Tot istoricul comprimatelor și al țigărilor va fi șters.</string>
+    <string name="reset">Resetați</string>
+
+    <string name="guide_how_title">Mod de administrare</string>
+    <string-array name="guide_how">
+        <item>Se înghite întreg, cu multă apă.</item>
+        <item>Cura durează 25 de zile: 100 de comprimate a câte 1,5 mg citizină.</item>
+        <item>Zilele 1–3: 1 comprimat la fiecare 2 ore (6 pe zi).</item>
+        <item>Zilele 4–12: la fiecare 2,5 ore (5 pe zi).</item>
+        <item>Zilele 13–16: la fiecare 3 ore (4 pe zi).</item>
+        <item>Zilele 17–20: la fiecare 5 ore (3 pe zi).</item>
+        <item>Zilele 21–25: 1–2 comprimate pe zi.</item>
+        <item>Nu depășiți doza recomandată.</item>
+    </string-array>
+    <string name="guide_smoking_title">Fumatul</string>
+    <string-array name="guide_smoking">
+        <item>În primele zile puteți fuma între comprimate, reducând treptat țigările: comprimatul ajută la prelungirea pauzelor dintre țigări.</item>
+        <item>Renunțați la fumat cel târziu în ziua a 5-a de tratament.</item>
+        <item>Fumatul în timpul tratamentului intensifică efectele secundare ale nicotinei.</item>
+        <item>Dacă nu reușiți să renunțați (încă fumați după ziua a 5-a), opriți cura și încercați din nou peste 2–3 luni.</item>
+    </string-array>
+    <string name="guide_side_effects_title">Posibile efecte secundare</string>
+    <string-array name="guide_side_effects">
+        <item>Gură uscată, greață, modificări ale gustului și ale poftei de mâncare, constipație sau diaree.</item>
+        <item>Durere de cap, amețeală, iritabilitate, tulburări de somn.</item>
+        <item>Bătăi rapide ale inimii, o ușoară creștere a tensiunii arteriale.</item>
+        <item>De obicei aceste efecte sunt ușoare și trec de la sine. Dacă sunt severe, adresați-vă unui medic.</item>
+    </string-array>
+    <string name="guide_overdose_title">Supradozaj: mergeți imediat la medic</string>
+    <string-array name="guide_overdose">
+        <item>Greață, vărsături, pupile dilatate, slăbiciune generală.</item>
+        <item>Bătăi rapide ale inimii, convulsii, dificultăți de respirație.</item>
+    </string-array>
+    <string name="guide_contraindications_title">Contraindicații</string>
+    <string-array name="guide_contraindications">
+        <item>Infarct miocardic acut, angină pectorală instabilă, accident vascular cerebral recent.</item>
+        <item>Ateroscleroză severă, aritmii, hipertensiune arterială severă.</item>
+        <item>Sarcină și alăptare.</item>
+        <item>Vârsta sub 18 sau peste 65 de ani.</item>
+        <item>Hipersensibilitate la oricare dintre componente.</item>
+    </string-array>
+    <string name="guide_caution_title">Utilizați cu prudență</string>
+    <string-array name="guide_caution">
+        <item>Boală coronariană, insuficiență cardiacă, hipertensiune arterială.</item>
+        <item>Ulcer gastric sau duodenal, boală de reflux gastroesofagian (BRGE).</item>
+        <item>Boli de rinichi sau de ficat, feocromocitom, diabet, schizofrenie.</item>
+        <item>Nu luați împreună cu medicamente antituberculoase.</item>
+    </string-array>
+
+    <string name="next">Înainte</string>
+    <string name="back">Înapoi</string>
+    <string name="notif_setup_title">Configurarea mementourilor</string>
+    <string name="notif_setup_subtitle">Schema funcționează doar dacă nu omiteți comprimate. Acordați aplicației câteva permisiuni, ca mementourile să ajungă mereu la dvs.</string>
+    <string name="notif_perm_title">Notificări</string>
+    <string name="notif_perm_text">Necesare pentru a vă aminti de fiecare comprimat.</string>
+    <string name="exact_perm_title">Alarme exacte</string>
+    <string name="exact_perm_text">Pentru ca mementourile să sosească exact la timp, nu cu câteva minute întârziere.</string>
+    <string name="dnd_title">Nu deranja</string>
+    <string name="dnd_text">Opțional. Dacă folosiți modul Nu deranja, adăugați Citizină Tracker la aplicațiile permise, ca mementourile să ajungă în continuare: Moduri → Nu deranja → Aplicații.</string>
+    <string name="status_allowed">Permis</string>
+    <string name="open_settings">Deschideți setările</string>
+    <string name="reminders_not_set_title">Este posibil ca mementourile să nu sosească</string>
+    <string name="reminders_not_set_text">Lipsesc unele permisiuni. Fără ele ați putea omite un comprimat.</string>
+    <string name="set_up">Configurați</string>
+    <string name="settings_notifications">Configurarea notificărilor</string>
+    <string name="retry_notification_title">Gata să încercați din nou citizina?</string>
+    <string name="retry_notification_text">Au trecut câteva luni. Dacă încă vreți să renunțați la fumat, puteți începe o cură nouă.</string>
+
+    <string name="milestone_continue">Continuați</string>
+    <string name="milestone_first_title">Drumul a început</string>
+    <string name="milestone_first_text">Primul comprimat a fost înregistrat. Fiecare următor vă apropie de o viață fără țigări.</string>
+    <string name="milestone_day_title">Ziua %1$d încheiată!</string>
+    <string name="milestone_day_text">Toate comprimatele de azi au fost luate. Disciplină excelentă! Zile rămase: %1$d.</string>
+    <string name="milestone_quit_day_title">Ziua renunțării, depășită</string>
+    <string name="milestone_quit_day_text">Ziua a 5-a a rămas în urmă, iar aceasta a fost partea cea mai grea. De acum, fiecare zi fără țigări este o victorie.</string>
+    <string name="milestone_phase_title">Etapă încheiată</string>
+    <string name="milestone_phase_text">De mâine programul devine mai ușor: %1$s.</string>
+    <string name="milestone_half_title">La jumătatea drumului</string>
+    <string name="milestone_half_text">50 de comprimate au rămas în urmă. Continuați tot așa, a doua jumătate e mai ușoară.</string>
+    <string name="milestone_complete_title">Cură încheiată!</string>
+    <string name="milestone_complete_text">25 de zile, gata. Ați reușit! Țineți-vă departe de țigări: cea mai grea bătălie ați câștigat-o deja.</string>
+    <string-array name="motivation">
+        <item>Tot așa! 💪</item>
+        <item>Excelent, exact după program!</item>
+        <item>Încă un pas spre o viață fără fum.</item>
+        <item>Vă descurcați minunat!</item>
+        <item>Fiecare comprimat contează. Bravo!</item>
+        <item>Fiți puternic, puteți reuși!</item>
+        <item>Așa da! 🙌</item>
+        <item>Plămânii vă mulțumesc.</item>
+    </string-array>
+
+    <string name="smoking_check_title">Ziua %1$d: ați renunțat la fumat?</string>
+    <string name="smoking_check_text">Conform prospectului, fumatul trebuie oprit cel târziu în ziua a 5-a. Un răspuns sincer ajută la decizia de a continua cura.</string>
+    <string name="smoking_check_quit">Da, nu fumez</string>
+    <string name="smoking_check_still">Nu, încă fumez</string>
+    <string name="smoking_check_later">Întreabă-mă mai târziu</string>
+    <string name="stop_course_title">Luați în calcul o pauză</string>
+    <string name="stop_course_text">Dacă nu reușiți să renunțați la fumat, prospectul recomandă oprirea tratamentului și reluarea lui peste 2–3 luni. Fumatul în timpul tratamentului cu citizină intensifică efectele secundare ale nicotinei. Când să vă reamintim?</string>
+    <string name="stop_course_remind_in">Amintește-mi peste %1$d de zile</string>
+    <string name="stop_course_continue">Continuă totuși cura</string>
+    <string name="stop_course_action">Întrerupe cura</string>
+    <string name="stopped_title">Cură întreruptă</string>
+    <string name="stopped_text">Vă vom aminti de o cură nouă pe %1$s. Până atunci, încercați să fumați mai puțin și reveniți când sunteți pregătit.</string>
+    <string name="stopped_text_no_date">Începeți o cură nouă când sunteți pregătit.</string>
+    <string name="start_new_course">Începe o cură nouă</string>
+
+    <string name="benefit_title">De ce merită</string>
+    <string name="benefit_more">Încă unul</string>
+    <string-array name="quit_benefits">
+        <item>Fiecare țigară pe care o săriți scade monoxidul de carbon din sânge, gazul care vă privează corpul de oxigen.</item>
+        <item>Doar reducerea fumatului economisește deja bani. Calculați cât cheltuiți pe țigări într-o lună și înmulțiți cu douăsprezece.</item>
+        <item>Fiecare țigară durează 5–7 minute. Jumătate de pachet pe zi înseamnă peste o oră din ziua dvs.</item>
+        <item>Familia și prietenii nu mai inhalează fum pasiv, deosebit de dăunător pentru copii și animale.</item>
+        <item>Dați un exemplu: copiii nefumătorilor încep mai rar să fumeze.</item>
+        <item>Casa, mașina și hainele nu vor mai mirosi a fum.</item>
+        <item>Respirația și părul vor mirosi proaspăt, fără gumă sau parfum pentru a masca mirosul.</item>
+        <item>Nu mai trebuie să vă planificați ziua în jurul pauzelor de fumat sau să ieșiți afară pe ploaie și frig.</item>
+        <item>La 20 de minute după ultima țigară, pulsul și tensiunea arterială încep să scadă.</item>
+        <item>După 8 ore, monoxidul de carbon din sânge scade la jumătate, iar oxigenul revine spre normal.</item>
+        <item>În 24 de ore până la câteva zile, monoxidul de carbon din sânge revine la normal, iar nicotina scade la zero.</item>
+        <item>După 48 de ore, terminațiile nervoase încep să se refacă, iar gustul și mirosul se îmbunătățesc.</item>
+        <item>Mâncarea are gust mai bun: papilele gustative se refac în câteva zile de la renunțare.</item>
+        <item>După 72 de ore se respiră mai ușor, căile respiratorii se relaxează și energia crește.</item>
+        <item>Plămânii încep să elimine mucusul și gudronul. O tuse temporară este un semn de curățare, nu de agravare.</item>
+        <item>Sevrajul nicotinic atinge apogeul în primele zile, apoi slăbește zi de zi. Partea cea mai grea trece.</item>
+        <item>Pofta de țigară durează doar câteva minute. Beți puțină apă sau faceți o scurtă plimbare și va trece.</item>
+        <item>Dinții și unghiile nu se mai îngălbenesc.</item>
+        <item>Pielea primește mai mult oxigen și nutrienți, așa că tenul devine mai luminos.</item>
+        <item>După ce trece sevrajul, somnul se îmbunătățește: nicotina nu vă mai trezește noaptea.</item>
+        <item>În 2–12 săptămâni circulația se îmbunătățește, iar mersul și alergatul devin mai ușoare.</item>
+        <item>Scările devin mai ușoare: lipsa de aer în activitățile zilnice scade.</item>
+        <item>O circulație mai bună înseamnă mâini și picioare mai calde.</item>
+        <item>Mirosul revine și veți simți arome pe care le uitaserăți.</item>
+        <item>Gingiile sunt mai bine irigate, ceea ce reduce riscul de boli gingivale și de pierdere a dinților.</item>
+        <item>Imunitatea se reface: cu timpul veți răci mai rar și veți avea mai puține infecții respiratorii.</item>
+        <item>Rănile și vânătăile se vindecă mai repede când sângele transportă mai mult oxigen.</item>
+        <item>În 1–9 luni tusea și respirația șuierătoare se reduc, pe măsură ce perișorii din plămâni (cilii) cresc la loc.</item>
+        <item>În 3–9 luni, funcția pulmonară se poate îmbunătăți cu până la 10%.</item>
+        <item>La doar 6 săptămâni după renunțare, anxietatea, depresia și stresul scad comparativ cu continuarea fumatului.</item>
+        <item>Fumatul nu calmează stresul, ci doar sevrajul nicotinic. Fără nicotină, starea de spirit de zi cu zi se îmbunătățește.</item>
+        <item>Renunțarea la fumat îmbunătățește fertilitatea și crește șansele de concepție atât la femei, cât și la bărbați.</item>
+        <item>La bărbați, o circulație mai bună reduce riscul de disfuncție erectilă.</item>
+        <item>Sportul devine mai plăcut: mai mult oxigen ajunge la mușchi.</item>
+        <item>După 1 an, riscul de infarct este la jumătate față de cel al unui fumător.</item>
+        <item>În 5–10 ani, riscul de cancer al gurii, gâtului și laringelui scade la jumătate, iar riscul de AVC se reduce.</item>
+        <item>După 10 ani, riscul de deces prin cancer pulmonar este aproximativ la jumătate față de cel al unui fumător.</item>
+        <item>După 15 ani, riscul de boală coronariană este apropiat de cel al unei persoane care nu a fumat niciodată.</item>
+        <item>Renunțarea la fumat reduce riscul de diabet de tip 2, osteoporoză, boli oculare și demență.</item>
+        <item>Renunțarea înainte de 40 de ani evită aproximativ 90% din riscul suplimentar de deces cauzat de fumat. Nu e niciodată prea târziu, dar cu cât mai devreme, cu atât mai bine.</item>
+    </string-array>
+    <string name="settings_repeat_minutes">Repetă dacă nu e înregistrat, min</string>
+    <string name="early_pill_title">Prea devreme?</string>
+    <string name="early_pill_text">Următorul comprimat este programat la %1$s. Nu se recomandă să luați comprimate mai des decât prevede programul. Îl înregistrați totuși?</string>
+    <string name="early_pill_confirm">Înregistrează totuși</string>
+</resources>

@@ -1,0 +1,1 @@
+Nouveau réglage « Heure du coucher » : ni comprimés ni rappels la nuit. Un comprimé pris après minuit compte désormais pour la veille.

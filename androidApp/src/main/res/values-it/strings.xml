@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Citisina Tracker</string>
+
+    <string name="channel_doses_name">Promemoria compresse</string>
+    <string name="channel_doses_description">Promemoria per prendere la citisina</string>
+    <string name="notification_title">È ora di prendere la citisina</string>
+    <string name="notification_text">Giorno %1$d · compressa %2$d di %3$d</string>
+    <string name="notification_action_taken">Presa</string>
+
+    <string name="tab_today">Oggi</string>
+    <string name="tab_course">Ciclo</string>
+    <string name="tab_guide">Guida</string>
+    <string name="settings">Impostazioni</string>
+
+    <string name="done">Fatto</string>
+    <string name="cancel">Annulla</string>
+    <string name="close">Chiudi</string>
+    <string name="more">Di più</string>
+    <string name="error_future_time">Quest’ora non è ancora arrivata</string>
+    <string name="duration_days_hours">%1$d g %2$d h</string>
+    <string name="duration_hours_minutes">%1$d h %2$d min</string>
+    <string name="duration_minutes">%1$d min</string>
+    <plurals name="pills">
+        <item quantity="one">%d compressa</item>
+        <item quantity="many">%d compresse</item>
+        <item quantity="other">%d compresse</item>
+    </plurals>
+
+    <string name="onboarding_subtitle">Il tuo compagno per il ciclo: ti ricorda ogni compressa e adatta lo schema a quando la prendi davvero.</string>
+    <string name="onboarding_summary_title">Il ciclo in breve</string>
+    <string name="onboarding_summary_1">• 25 giorni, 100 compresse</string>
+    <string name="onboarding_summary_2">• Giorni 1–3: 6 compresse al giorno, a 2 ore di distanza; poi meno compresse con pause più lunghe</string>
+    <string name="onboarding_summary_3">• Nei primi giorni puoi fumare tra una compressa e l’altra riducendo le sigarette; smetti al più tardi entro il 5° giorno</string>
+    <string name="onboarding_question">Come inizi?</string>
+    <string name="onboarding_start_today">Inizio oggi</string>
+    <string name="onboarding_already_taking">La sto già prendendo</string>
+    <string name="onboarding_current_day">Che giorno del ciclo è oggi?</string>
+    <string name="onboarding_day_hint">Giorno %1$d: %2$s. I giorni precedenti saranno segnati come completati.</string>
+    <string name="onboarding_taken_today">Quante compresse hai già preso oggi?</string>
+    <string name="onboarding_last_pill">Ultima compressa alle</string>
+    <string name="onboarding_first_pill_hint">Segna la prima compressa nell’app appena la prendi. Le successive vengono calcolate da quell’ora.</string>
+    <string name="onboarding_start">Inizia il ciclo</string>
+    <string name="last_pill_time_title">Ora dell’ultima compressa</string>
+
+    <string name="phase_days">Giorni %1$d–%2$d</string>
+    <string name="phase_first">6 compresse al giorno, ogni 2 ore</string>
+    <string name="phase_second">5 compresse al giorno, ogni 2,5 ore</string>
+    <string name="phase_third">4 compresse al giorno, ogni 3 ore</string>
+    <string name="phase_fourth">3 compresse al giorno, ogni 5 ore</string>
+    <string name="phase_fifth">1–2 compresse al giorno</string>
+    <string name="phase_last_day">Ultimo giorno: 1 compressa</string>
+    <string name="phase_tip_first">Giorni 1–3: la fase più intensa, 6 compresse al giorno ogni 2 ore. Riduci gradualmente le sigarette.</string>
+    <string name="phase_tip_second">Giorni 4–12: 5 compresse al giorno ogni 2,5 ore. Smetti del tutto di fumare entro il 5° giorno al più tardi.</string>
+    <string name="phase_tip_third">Giorni 13–16: 4 compresse al giorno ogni 3 ore.</string>
+    <string name="phase_tip_fourth">Giorni 17–20: 3 compresse al giorno ogni 5 ore.</string>
+    <string name="phase_tip_fifth">Giorni 21–25: 1–2 compresse al giorno. Il rettilineo finale!</string>
+
+    <string name="smoking_reduce_title">Puoi ancora fumare</string>
+    <string name="smoking_reduce_text">Puoi fumare tra una compressa e l’altra, ma riduci ogni giorno: la compressa ti aiuta ad allungare le pause tra le sigarette. Smetti al più tardi entro il giorno %1$d. Giorni rimasti: %2$d.</string>
+    <string name="smoking_tomorrow_title">Domani è il giorno in cui smetti</string>
+    <string name="smoking_tomorrow_text">Il foglietto illustrativo consiglia di smettere al più tardi entro il 5° giorno. Oggi riduci le sigarette al minimo e preparati.</string>
+    <string name="smoking_today_title">Oggi è la scadenza</string>
+    <string name="smoking_today_text">5° giorno: smetti completamente di fumare. Liberati di sigarette, accendini e posacenere.</string>
+    <string name="smoking_none_title">Non fumare</string>
+    <string name="smoking_none_text">Fumare durante l’assunzione di citisina intensifica gli effetti indesiderati della nicotina (nausea, battito accelerato, mal di testa).</string>
+    <string name="still_smoking_title">Fumi ancora?</string>
+    <string name="still_smoking_text">Se dopo il 5° giorno fumi ancora, il foglietto illustrativo consiglia di interrompere il ciclo e riprovare tra 2–3 mesi. Fumare durante il trattamento è pericoloso perché gli effetti indesiderati della nicotina si intensificano.</string>
+    <plurals name="leftover_title">
+        <item quantity="one">Oggi non c’è più posto per %d compressa</item>
+        <item quantity="many">Oggi non c’è più posto per %d compresse</item>
+        <item quantity="other">Oggi non c’è più posto per %d compresse</item>
+    </plurals>
+    <string name="leftover_text">Le compresse rimanenti non rientrano nello schema prima dell’ora di dormire. Non accorciare gli intervalli e non prendere due compresse insieme: non superare mai la dose raccomandata. Domani continua secondo lo schema.</string>
+    <string name="important">Importante</string>
+    <string name="disclaimer">L’app ti aiuta a seguire lo schema di assunzione e non sostituisce il parere del medico. Leggi il foglietto illustrativo prima di iniziare il ciclo.</string>
+
+    <string name="not_started_title">Il ciclo non è ancora iniziato</string>
+    <string name="not_started_text">Primo giorno: %1$s.</string>
+    <string name="finished_title">Ciclo completato 🎉</string>
+    <string name="finished_text">Prese %1$d compresse su %2$d. Ora la cosa più importante è non tornare alle sigarette.</string>
+    <string name="day_of">Giorno %1$d di %2$d</string>
+    <string name="course_progress">Ciclo: %1$d compresse su %2$d</string>
+    <string name="next_pill">Prossima compressa</string>
+    <string name="time_to_take">È ora della compressa</string>
+    <string name="pill_n_of">Compressa %1$d di %2$d</string>
+    <string name="late_by">in ritardo di %1$s</string>
+    <string name="due_in">tra %1$s</string>
+    <string name="take_now">Presa ora</string>
+    <string name="take_at_time">Imposta l’ora</string>
+    <string name="done_for_today">Per oggi è tutto</string>
+    <string name="enough_for_today">Basta per oggi</string>
+    <string name="tomorrow_first_pill">Domani, giorno %1$d: prima compressa alle %2$s</string>
+    <string name="log_manually">Registra una compressa a mano</string>
+    <string name="cigarettes_today">Sigarette oggi: %1$d</string>
+    <string name="cigarettes_hint">Registrale tutte per vedere il fumo diminuire</string>
+    <string name="smoke_free_for">Senza fumo da %1$s</string>
+    <string name="cigarette_add">Ho fumato una sigaretta</string>
+    <string name="taken_today">Prese oggi</string>
+    <string name="nothing_logged">Ancora niente registrato</string>
+    <string name="dose_row">Compressa %1$d</string>
+    <string name="dose_row_backfilled">Compressa %1$d · aggiunta all’inizio</string>
+    <string name="edit_time">Modifica ora</string>
+    <string name="delete">Elimina</string>
+    <string name="when_taken_title">Quando hai preso la compressa?</string>
+    <string name="edit_dose_title">Modifica l’ora di assunzione</string>
+    <string name="delete_dose_title">Eliminare questa assunzione?</string>
+    <string name="delete_dose_text">La compressa registrata alle %1$s verrà rimossa e lo schema ricalcolato.</string>
+    <string name="allow">Consenti</string>
+
+    <string name="course_by_day">Per giorno · 🚭 scadenza per smettere di fumare</string>
+    <string name="course_pills_of">%1$d compresse su %2$d</string>
+    <string name="course_days_left">Giorni rimasti dopo oggi: %1$d</string>
+    <string name="course_dates">Inizio: %1$s · fine: %2$s</string>
+    <plurals name="course_missed">
+        <item quantity="one">Saltata: %d compressa</item>
+        <item quantity="many">Saltate: %d compresse</item>
+        <item quantity="other">Saltate: %d compresse</item>
+    </plurals>
+    <string name="course_schedule">Schema di assunzione</string>
+
+    <string name="settings_reminders">Promemoria</string>
+    <string name="settings_first_pill">Prima compressa del giorno</string>
+    <string name="settings_bedtime">Ora di dormire</string>
+    <string name="settings_bedtime_hint">Da quest’ora fino al mattino niente compresse né promemoria.</string>
+    <plurals name="missed_yesterday_title">
+        <item quantity="one">Ieri hai saltato %d compressa</item>
+        <item quantity="many">Ieri hai saltato %d compresse</item>
+        <item quantity="other">Ieri hai saltato %d compresse</item>
+    </plurals>
+    <string name="missed_yesterday_text">Non fa niente. Non prendere compresse in più per recuperare: segui semplicemente lo schema di oggi.</string>
+    <string name="repeat_off">No</string>
+    <string name="settings_reset">Azzera il ciclo e ricomincia</string>
+    <string name="reset_title">Azzerare il ciclo?</string>
+    <string name="reset_text">Tutta la cronologia di compresse e sigarette verrà eliminata.</string>
+    <string name="reset">Azzera</string>
+
+    <string name="guide_how_title">Come assumerla</string>
+    <string-array name="guide_how">
+        <item>Deglutire intera con abbondante acqua.</item>
+        <item>Il ciclo dura 25 giorni: 100 compresse da 1,5 mg di citisina.</item>
+        <item>Giorni 1–3: 1 compressa ogni 2 ore (6 al giorno).</item>
+        <item>Giorni 4–12: ogni 2,5 ore (5 al giorno).</item>
+        <item>Giorni 13–16: ogni 3 ore (4 al giorno).</item>
+        <item>Giorni 17–20: ogni 5 ore (3 al giorno).</item>
+        <item>Giorni 21–25: 1–2 compresse al giorno.</item>
+        <item>Non superare la dose raccomandata.</item>
+    </string-array>
+    <string name="guide_smoking_title">Fumo</string>
+    <string-array name="guide_smoking">
+        <item>Nei primi giorni puoi fumare tra una compressa e l’altra riducendo gradualmente: la compressa aiuta ad allungare le pause tra le sigarette.</item>
+        <item>Smetti di fumare al più tardi entro il 5° giorno di trattamento.</item>
+        <item>Fumare durante il trattamento intensifica gli effetti indesiderati della nicotina.</item>
+        <item>Se non riesci a smettere (fumi ancora dopo il 5° giorno), interrompi il ciclo e riprova tra 2–3 mesi.</item>
+    </string-array>
+    <string name="guide_side_effects_title">Possibili effetti indesiderati</string>
+    <string-array name="guide_side_effects">
+        <item>Bocca secca, nausea, alterazioni del gusto e dell’appetito, stitichezza o diarrea.</item>
+        <item>Mal di testa, capogiri, irritabilità, disturbi del sonno.</item>
+        <item>Battito accelerato, lieve aumento della pressione sanguigna.</item>
+        <item>Di solito sono lievi e passano da soli. Se sono intensi, rivolgiti a un medico.</item>
+    </string-array>
+    <string name="guide_overdose_title">Sovradosaggio: contatta subito un medico</string>
+    <string-array name="guide_overdose">
+        <item>Nausea, vomito, pupille dilatate, debolezza generale.</item>
+        <item>Battito accelerato, convulsioni, difficoltà respiratorie.</item>
+    </string-array>
+    <string name="guide_contraindications_title">Controindicazioni</string>
+    <string-array name="guide_contraindications">
+        <item>Infarto miocardico acuto, angina instabile, ictus recente.</item>
+        <item>Aterosclerosi grave, aritmie, ipertensione grave.</item>
+        <item>Gravidanza e allattamento.</item>
+        <item>Età inferiore a 18 o superiore a 65 anni.</item>
+        <item>Ipersensibilità a uno qualsiasi dei componenti.</item>
+    </string-array>
+    <string name="guide_caution_title">Usare con cautela</string>
+    <string-array name="guide_caution">
+        <item>Cardiopatia ischemica, insufficienza cardiaca, ipertensione.</item>
+        <item>Ulcera gastrica o duodenale, malattia da reflusso gastroesofageo (MRGE).</item>
+        <item>Malattie renali o epatiche, feocromocitoma, diabete, schizofrenia.</item>
+        <item>Non assumere insieme a farmaci antitubercolari.</item>
+    </string-array>
+
+    <string name="next">Avanti</string>
+    <string name="back">Indietro</string>
+    <string name="notif_setup_title">Configura i promemoria</string>
+    <string name="notif_setup_subtitle">Lo schema funziona solo se non salti compresse. Concedi all’app alcuni permessi perché i promemoria ti raggiungano sempre.</string>
+    <string name="notif_perm_title">Notifiche</string>
+    <string name="notif_perm_text">Servono per ricordarti ogni compressa.</string>
+    <string name="exact_perm_title">Sveglie esatte</string>
+    <string name="exact_perm_text">Così i promemoria arrivano puntuali e non con qualche minuto di ritardo.</string>
+    <string name="dnd_title">Non disturbare</string>
+    <string name="dnd_text">Facoltativo. Se usi Non disturbare, aggiungi Citisina Tracker alle app consentite perché i promemoria arrivino comunque: Modalità → Non disturbare → App.</string>
+    <string name="status_allowed">Consentito</string>
+    <string name="open_settings">Apri impostazioni</string>
+    <string name="reminders_not_set_title">I promemoria potrebbero non arrivare</string>
+    <string name="reminders_not_set_text">Mancano alcuni permessi. Senza di essi potresti saltare una compressa.</string>
+    <string name="set_up">Configura</string>
+    <string name="settings_notifications">Configura notifiche</string>
+    <string name="retry_notification_title">Pronto a riprovare con la citisina?</string>
+    <string name="retry_notification_text">Sono passati alcuni mesi. Se vuoi ancora smettere di fumare, puoi iniziare un nuovo ciclo.</string>
+
+    <string name="milestone_continue">Continua</string>
+    <string name="milestone_first_title">Il viaggio è iniziato</string>
+    <string name="milestone_first_text">Prima compressa registrata. Ognuna delle prossime ti avvicina a una vita senza sigarette.</string>
+    <string name="milestone_day_title">Giorno %1$d completato!</string>
+    <string name="milestone_day_text">Tutte le compresse di oggi sono state prese. Ottima disciplina! Giorni rimasti: %1$d.</string>
+    <string name="milestone_quit_day_title">Giorno dello stop superato</string>
+    <string name="milestone_quit_day_text">Il 5° giorno è alle spalle ed era la parte più difficile. D’ora in poi ogni giorno senza sigarette è una vittoria.</string>
+    <string name="milestone_phase_title">Fase completata</string>
+    <string name="milestone_phase_text">Da domani lo schema diventa più leggero: %1$s.</string>
+    <string name="milestone_half_title">A metà strada</string>
+    <string name="milestone_half_text">50 compresse alle spalle. Continua così, la seconda metà è più facile.</string>
+    <string name="milestone_complete_title">Ciclo completato!</string>
+    <string name="milestone_complete_text">25 giorni, fatto. Ce l’hai fatta! Stai lontano dalle sigarette: hai già vinto la battaglia più dura.</string>
+    <string-array name="motivation">
+        <item>Continua così! 💪</item>
+        <item>Ottimo, perfettamente in orario!</item>
+        <item>Un passo più vicino a una vita senza fumo.</item>
+        <item>Stai andando alla grande!</item>
+        <item>Ogni compressa conta. Bravo!</item>
+        <item>Tieni duro, ce la puoi fare!</item>
+        <item>Questo è lo spirito giusto! 🙌</item>
+        <item>I tuoi polmoni ti ringraziano.</item>
+    </string-array>
+
+    <string name="smoking_check_title">Giorno %1$d: hai smesso di fumare?</string>
+    <string name="smoking_check_text">Secondo il foglietto illustrativo, si deve smettere di fumare entro il 5° giorno. Una risposta sincera aiuta a decidere se continuare il ciclo.</string>
+    <string name="smoking_check_quit">Sì, non fumo</string>
+    <string name="smoking_check_still">No, fumo ancora</string>
+    <string name="smoking_check_later">Chiedimelo più tardi</string>
+    <string name="stop_course_title">Valuta di sospendere il ciclo</string>
+    <string name="stop_course_text">Se non riesci a smettere di fumare, il foglietto illustrativo consiglia di interrompere il trattamento e riprovare tra 2–3 mesi. Fumare durante l’assunzione di citisina intensifica gli effetti indesiderati della nicotina. Quando vuoi che te lo ricordiamo?</string>
+    <string name="stop_course_remind_in">Ricordamelo tra %1$d giorni</string>
+    <string name="stop_course_continue">Continua comunque il ciclo</string>
+    <string name="stop_course_action">Sospendi il ciclo</string>
+    <string name="stopped_title">Ciclo sospeso</string>
+    <string name="stopped_text">Ti ricorderemo di un nuovo ciclo il %1$s. Nel frattempo cerca di fumare meno e torna quando sei pronto.</string>
+    <string name="stopped_text_no_date">Inizia un nuovo ciclo quando sei pronto.</string>
+    <string name="start_new_course">Inizia un nuovo ciclo</string>
+
+    <string name="benefit_title">Perché ne vale la pena</string>
+    <string name="benefit_more">Un altro</string>
+    <string-array name="quit_benefits">
+        <item>Ogni sigaretta che salti riduce il monossido di carbonio nel sangue, il gas che priva il corpo di ossigeno.</item>
+        <item>Già ridurre fa risparmiare. Calcola quanto spendi in sigarette in un mese e moltiplicalo per dodici.</item>
+        <item>Ogni sigaretta richiede 5–7 minuti. Mezzo pacchetto al giorno fa più di un’ora della tua giornata.</item>
+        <item>Famiglia e amici smettono di respirare fumo passivo, particolarmente dannoso per bambini e animali.</item>
+        <item>Dai il buon esempio: i figli dei non fumatori iniziano a fumare meno spesso.</item>
+        <item>Casa, auto e vestiti smetteranno di puzzare di fumo.</item>
+        <item>Alito e capelli profumeranno di fresco, senza bisogno di gomme o profumi per coprire l’odore.</item>
+        <item>Basta organizzare la giornata intorno alle pause sigaretta o uscire sotto la pioggia e al freddo.</item>
+        <item>20 minuti dopo l’ultima sigaretta, battito cardiaco e pressione iniziano a scendere.</item>
+        <item>Dopo 8 ore il monossido di carbonio nel sangue si dimezza e l’ossigeno torna verso livelli normali.</item>
+        <item>Nel giro di 24 ore o pochi giorni il monossido di carbonio nel sangue torna normale e la nicotina scende a zero.</item>
+        <item>Dopo 48 ore le terminazioni nervose iniziano a riprendersi e gusto e olfatto migliorano.</item>
+        <item>Il cibo ha un sapore migliore: le papille gustative si riprendono pochi giorni dopo aver smesso.</item>
+        <item>Dopo 72 ore si respira meglio perché le vie respiratorie si rilassano, e l’energia aumenta.</item>
+        <item>I polmoni iniziano a liberarsi di muco e catrame. Una tosse temporanea è segno di pulizia, non di peggioramento.</item>
+        <item>L’astinenza da nicotina è più forte nei primi giorni e poi si attenua ogni giorno. Il peggio passa.</item>
+        <item>La voglia di fumare dura solo pochi minuti. Bevi un po’ d’acqua o fai una breve passeggiata e passerà.</item>
+        <item>Denti e unghie smettono di ingiallire.</item>
+        <item>La pelle riceve più ossigeno e nutrienti, così il colorito diventa più luminoso.</item>
+        <item>Superata l’astinenza, il sonno migliora: la nicotina non ti sveglia più di notte.</item>
+        <item>In 2–12 settimane la circolazione migliora e camminare e correre diventa più facile.</item>
+        <item>Le scale diventano più facili: il fiato corto nelle attività quotidiane diminuisce.</item>
+        <item>Una circolazione migliore significa mani e piedi più caldi.</item>
+        <item>L’olfatto ritorna e sentirai profumi che avevi dimenticato.</item>
+        <item>Le gengive sono più irrorate, riducendo il rischio di malattie gengivali e perdita dei denti.</item>
+        <item>Il sistema immunitario si riprende: col tempo prenderai meno raffreddori e infezioni respiratorie.</item>
+        <item>Ferite e lividi guariscono più in fretta quando il sangue trasporta più ossigeno.</item>
+        <item>In 1–9 mesi tosse e respiro sibilante diminuiscono, perché le ciglia dei polmoni ricrescono.</item>
+        <item>In 3–9 mesi la funzione polmonare può migliorare fino al 10%.</item>
+        <item>Già 6 settimane dopo aver smesso, ansia, depressione e stress diminuiscono rispetto a chi continua a fumare.</item>
+        <item>Fumare non allevia lo stress, allevia solo l’astinenza da nicotina. Senza nicotina, l’umore quotidiano migliora.</item>
+        <item>Smettere migliora la fertilità e aumenta le probabilità di concepimento sia nelle donne sia negli uomini.</item>
+        <item>Negli uomini una migliore circolazione riduce il rischio di disfunzione erettile.</item>
+        <item>L’attività fisica è più piacevole: ai muscoli arriva più ossigeno.</item>
+        <item>Dopo 1 anno il rischio di infarto è la metà di quello di un fumatore.</item>
+        <item>In 5–10 anni il rischio di tumore di bocca, gola e laringe si dimezza e il rischio di ictus diminuisce.</item>
+        <item>Dopo 10 anni il rischio di morire di tumore al polmone è circa la metà di quello di un fumatore.</item>
+        <item>Dopo 15 anni il rischio di cardiopatia coronarica è vicino a quello di chi non ha mai fumato.</item>
+        <item>Smettere riduce il rischio di diabete di tipo 2, osteoporosi, malattie degli occhi e demenza.</item>
+        <item>Smettere prima dei 40 anni evita circa il 90% del rischio aggiuntivo di morte dovuto al fumo. Non è mai troppo tardi, ma prima è meglio.</item>
+    </string-array>
+    <string name="settings_repeat_minutes">Ripeti se non registrata, min</string>
+    <string name="early_pill_title">Troppo presto?</string>
+    <string name="early_pill_text">La prossima compressa è prevista alle %1$s. Non è consigliato prendere le compresse più spesso dello schema. Registrarla comunque?</string>
+    <string name="early_pill_confirm">Registra comunque</string>
+</resources>
