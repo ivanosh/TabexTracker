@@ -1,0 +1,1 @@
+Nuevo ajuste «Hora de dormir»: por la noche, ni comprimidos ni recordatorios. Un comprimido tomado después de medianoche cuenta ahora para el día anterior.

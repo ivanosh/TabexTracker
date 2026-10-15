@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Citisina Tracker</string>
+
+    <string name="channel_doses_name">Lembretes de comprimidos</string>
+    <string name="channel_doses_description">Lembretes para tomar a citisina</string>
+    <string name="notification_title">Está na hora de tomar a citisina</string>
+    <string name="notification_text">Dia %1$d · comprimido %2$d de %3$d</string>
+    <string name="notification_action_taken">Tomado</string>
+
+    <string name="tab_today">Hoje</string>
+    <string name="tab_course">Tratamento</string>
+    <string name="tab_guide">Folheto</string>
+    <string name="settings">Definições</string>
+
+    <string name="done">Concluído</string>
+    <string name="cancel">Cancelar</string>
+    <string name="close">Fechar</string>
+    <string name="more">Mais</string>
+    <string name="error_future_time">Esta hora ainda não chegou</string>
+    <string name="duration_days_hours">%1$d d %2$d h</string>
+    <string name="duration_hours_minutes">%1$d h %2$d min</string>
+    <string name="duration_minutes">%1$d min</string>
+    <plurals name="pills">
+        <item quantity="one">%d comprimido</item>
+        <item quantity="many">%d comprimidos</item>
+        <item quantity="other">%d comprimidos</item>
+    </plurals>
+
+    <string name="onboarding_subtitle">O seu companheiro de tratamento: lembra-o de cada comprimido e ajusta o horário à hora em que realmente o toma.</string>
+    <string name="onboarding_summary_title">O tratamento em resumo</string>
+    <string name="onboarding_summary_1">• 25 dias, 100 comprimidos</string>
+    <string name="onboarding_summary_2">• Dias 1–3: 6 comprimidos por dia, de 2 em 2 horas; depois menos comprimidos, com pausas mais longas</string>
+    <string name="onboarding_summary_3">• Nos primeiros dias pode fumar entre comprimidos, reduzindo aos poucos; deixe de fumar o mais tardar no 5.º dia</string>
+    <string name="onboarding_question">Como vai começar?</string>
+    <string name="onboarding_start_today">Começo hoje</string>
+    <string name="onboarding_already_taking">Já estou a tomar</string>
+    <string name="onboarding_current_day">Em que dia do tratamento está hoje?</string>
+    <string name="onboarding_day_hint">Dia %1$d: %2$s. Os dias anteriores serão marcados como concluídos.</string>
+    <string name="onboarding_taken_today">Quantos comprimidos já tomou hoje?</string>
+    <string name="onboarding_last_pill">Último comprimido às</string>
+    <string name="onboarding_first_pill_hint">Marque o primeiro comprimido na app assim que o tomar. Os seguintes são calculados a partir dessa hora.</string>
+    <string name="onboarding_start">Começar o tratamento</string>
+    <string name="last_pill_time_title">Hora do último comprimido</string>
+
+    <string name="phase_days">Dias %1$d–%2$d</string>
+    <string name="phase_first">6 comprimidos por dia, de 2 em 2 horas</string>
+    <string name="phase_second">5 comprimidos por dia, de 2,5 em 2,5 horas</string>
+    <string name="phase_third">4 comprimidos por dia, de 3 em 3 horas</string>
+    <string name="phase_fourth">3 comprimidos por dia, de 5 em 5 horas</string>
+    <string name="phase_fifth">1–2 comprimidos por dia</string>
+    <string name="phase_last_day">Último dia: 1 comprimido</string>
+    <string name="phase_tip_first">Dias 1–3: a fase mais intensa, 6 comprimidos por dia de 2 em 2 horas. Reduza os cigarros aos poucos.</string>
+    <string name="phase_tip_second">Dias 4–12: 5 comprimidos por dia de 2,5 em 2,5 horas. Deixe de fumar por completo o mais tardar no 5.º dia.</string>
+    <string name="phase_tip_third">Dias 13–16: 4 comprimidos por dia de 3 em 3 horas.</string>
+    <string name="phase_tip_fourth">Dias 17–20: 3 comprimidos por dia de 5 em 5 horas.</string>
+    <string name="phase_tip_fifth">Dias 21–25: 1–2 comprimidos por dia. A reta final!</string>
+
+    <string name="smoking_reduce_title">Ainda pode fumar</string>
+    <string name="smoking_reduce_text">Pode fumar entre comprimidos, mas reduza todos os dias: o comprimido ajuda a alargar as pausas entre cigarros. Deixe de fumar o mais tardar no dia %1$d. Dias restantes: %2$d.</string>
+    <string name="smoking_tomorrow_title">Amanhã é o dia de deixar</string>
+    <string name="smoking_tomorrow_text">O folheto recomenda deixar de fumar o mais tardar no 5.º dia. Hoje reduza os cigarros ao mínimo e prepare-se.</string>
+    <string name="smoking_today_title">Hoje é o prazo final</string>
+    <string name="smoking_today_text">5.º dia: deixe de fumar por completo. Livre-se de cigarros, isqueiros e cinzeiros.</string>
+    <string name="smoking_none_title">Não fume</string>
+    <string name="smoking_none_text">Fumar durante o tratamento com citisina intensifica os efeitos indesejáveis da nicotina (náuseas, batimento cardíaco acelerado, dor de cabeça).</string>
+    <string name="still_smoking_title">Ainda fuma?</string>
+    <string name="still_smoking_text">Se ainda fumar depois do 5.º dia, o folheto aconselha a interromper o tratamento e voltar a tentar dentro de 2–3 meses. Fumar durante o tratamento é perigoso, porque os efeitos indesejáveis da nicotina se intensificam.</string>
+    <plurals name="leftover_title">
+        <item quantity="one">Hoje já não cabe mais %d comprimido</item>
+        <item quantity="many">Hoje já não cabem mais %d comprimidos</item>
+        <item quantity="other">Hoje já não cabem mais %d comprimidos</item>
+    </plurals>
+    <string name="leftover_text">Os comprimidos restantes já não cabem no horário antes da hora de dormir. Não encurte os intervalos nem tome dois comprimidos ao mesmo tempo: nunca exceda a dose recomendada. Amanhã continue de acordo com o esquema.</string>
+    <string name="important">Importante</string>
+    <string name="disclaimer">A app ajuda a seguir o esquema posológico e não substitui o aconselhamento médico. Leia o folheto informativo antes de começar o tratamento.</string>
+
+    <string name="not_started_title">O tratamento ainda não começou</string>
+    <string name="not_started_text">Primeiro dia: %1$s.</string>
+    <string name="finished_title">Tratamento concluído 🎉</string>
+    <string name="finished_text">Tomados: %1$d de %2$d comprimidos. Agora o mais importante é não voltar aos cigarros.</string>
+    <string name="day_of">Dia %1$d de %2$d</string>
+    <string name="course_progress">Tratamento: %1$d de %2$d comprimidos</string>
+    <string name="next_pill">Próximo comprimido</string>
+    <string name="time_to_take">Está na hora do comprimido</string>
+    <string name="pill_n_of">Comprimido %1$d de %2$d</string>
+    <string name="late_by">com %1$s de atraso</string>
+    <string name="due_in">daqui a %1$s</string>
+    <string name="take_now">Tomado agora</string>
+    <string name="take_at_time">Indicar hora</string>
+    <string name="done_for_today">Por hoje é tudo</string>
+    <string name="enough_for_today">Chega por hoje</string>
+    <string name="tomorrow_first_pill">Amanhã, dia %1$d: primeiro comprimido às %2$s</string>
+    <string name="log_manually">Registar um comprimido manualmente</string>
+    <string name="cigarettes_today">Cigarros hoje: %1$d</string>
+    <string name="cigarettes_hint">Registe cada um para ver o consumo a descer</string>
+    <string name="smoke_free_for">Sem fumar há %1$s</string>
+    <string name="cigarette_add">Fumei um cigarro</string>
+    <string name="taken_today">Tomados hoje</string>
+    <string name="nothing_logged">Ainda nada registado</string>
+    <string name="dose_row">Comprimido %1$d</string>
+    <string name="dose_row_backfilled">Comprimido %1$d · adicionado no início</string>
+    <string name="edit_time">Editar hora</string>
+    <string name="delete">Eliminar</string>
+    <string name="when_taken_title">Quando tomou o comprimido?</string>
+    <string name="edit_dose_title">Editar hora da toma</string>
+    <string name="delete_dose_title">Eliminar esta toma?</string>
+    <string name="delete_dose_text">O comprimido registado às %1$s será removido e o horário recalculado.</string>
+    <string name="allow">Permitir</string>
+
+    <string name="course_by_day">Por dia · 🚭 prazo para deixar de fumar</string>
+    <string name="course_pills_of">%1$d de %2$d comprimidos</string>
+    <string name="course_days_left">Dias restantes depois de hoje: %1$d</string>
+    <string name="course_dates">Início: %1$s · fim: %2$s</string>
+    <plurals name="course_missed">
+        <item quantity="one">Esquecido: %d comprimido</item>
+        <item quantity="many">Esquecidos: %d comprimidos</item>
+        <item quantity="other">Esquecidos: %d comprimidos</item>
+    </plurals>
+    <string name="course_schedule">Esquema posológico</string>
+
+    <string name="settings_reminders">Lembretes</string>
+    <string name="settings_first_pill">Primeiro comprimido do dia</string>
+    <string name="settings_bedtime">Hora de dormir</string>
+    <string name="settings_bedtime_hint">A partir desta hora e até de manhã, nem comprimidos nem lembretes.</string>
+    <plurals name="missed_yesterday_title">
+        <item quantity="one">Ontem ficou por tomar %d comprimido</item>
+        <item quantity="many">Ontem ficaram por tomar %d comprimidos</item>
+        <item quantity="other">Ontem ficaram por tomar %d comprimidos</item>
+    </plurals>
+    <string name="missed_yesterday_text">Não faz mal. Não tome comprimidos a mais para compensar: siga apenas o horário de hoje.</string>
+    <string name="repeat_off">Desativado</string>
+    <string name="settings_reset">Repor o tratamento e recomeçar</string>
+    <string name="reset_title">Repor o tratamento?</string>
+    <string name="reset_text">Todo o histórico de comprimidos e cigarros será eliminado.</string>
+    <string name="reset">Repor</string>
+
+    <string name="guide_how_title">Como tomar</string>
+    <string-array name="guide_how">
+        <item>Engolir inteiro com bastante água.</item>
+        <item>O tratamento dura 25 dias: 100 comprimidos de 1,5 mg de citisina.</item>
+        <item>Dias 1–3: 1 comprimido de 2 em 2 horas (6 por dia).</item>
+        <item>Dias 4–12: de 2,5 em 2,5 horas (5 por dia).</item>
+        <item>Dias 13–16: de 3 em 3 horas (4 por dia).</item>
+        <item>Dias 17–20: de 5 em 5 horas (3 por dia).</item>
+        <item>Dias 21–25: 1–2 comprimidos por dia.</item>
+        <item>Não exceda a dose recomendada.</item>
+    </string-array>
+    <string name="guide_smoking_title">Tabaco</string>
+    <string-array name="guide_smoking">
+        <item>Nos primeiros dias pode fumar entre comprimidos, reduzindo aos poucos: o comprimido ajuda a alargar as pausas entre cigarros.</item>
+        <item>Deixe de fumar o mais tardar no 5.º dia de tratamento.</item>
+        <item>Fumar durante o tratamento intensifica os efeitos indesejáveis da nicotina.</item>
+        <item>Se não conseguir deixar (ainda fuma depois do 5.º dia), interrompa o tratamento e volte a tentar dentro de 2–3 meses.</item>
+    </string-array>
+    <string name="guide_side_effects_title">Possíveis efeitos indesejáveis</string>
+    <string-array name="guide_side_effects">
+        <item>Boca seca, náuseas, alterações do paladar e do apetite, prisão de ventre ou diarreia.</item>
+        <item>Dor de cabeça, tonturas, irritabilidade, perturbações do sono.</item>
+        <item>Batimento cardíaco acelerado, ligeiro aumento da tensão arterial.</item>
+        <item>Estes efeitos são normalmente ligeiros e passam por si. Se forem intensos, consulte um médico.</item>
+    </string-array>
+    <string name="guide_overdose_title">Sobredosagem: procure um médico de imediato</string>
+    <string-array name="guide_overdose">
+        <item>Náuseas, vómitos, pupilas dilatadas, fraqueza geral.</item>
+        <item>Batimento cardíaco acelerado, convulsões, dificuldades respiratórias.</item>
+    </string-array>
+    <string name="guide_contraindications_title">Contraindicações</string>
+    <string-array name="guide_contraindications">
+        <item>Enfarte agudo do miocárdio, angina instável, AVC recente.</item>
+        <item>Aterosclerose grave, arritmias, hipertensão grave.</item>
+        <item>Gravidez e amamentação.</item>
+        <item>Idade inferior a 18 ou superior a 65 anos.</item>
+        <item>Hipersensibilidade a qualquer um dos componentes.</item>
+    </string-array>
+    <string name="guide_caution_title">Usar com precaução</string>
+    <string-array name="guide_caution">
+        <item>Doença coronária, insuficiência cardíaca, hipertensão.</item>
+        <item>Úlcera gástrica ou duodenal, doença de refluxo gastroesofágico (DRGE).</item>
+        <item>Doença renal ou hepática, feocromocitoma, diabetes, esquizofrenia.</item>
+        <item>Não tomar juntamente com medicamentos antituberculosos.</item>
+    </string-array>
+
+    <string name="next">Seguinte</string>
+    <string name="back">Anterior</string>
+    <string name="notif_setup_title">Configurar lembretes</string>
+    <string name="notif_setup_subtitle">O esquema só funciona se não falhar comprimidos. Dê algumas permissões à app para que os lembretes cheguem sempre.</string>
+    <string name="notif_perm_title">Notificações</string>
+    <string name="notif_perm_text">Necessárias para o lembrar de cada comprimido.</string>
+    <string name="exact_perm_title">Alarmes exatos</string>
+    <string name="exact_perm_text">Para que os lembretes cheguem a horas e não alguns minutos depois.</string>
+    <string name="dnd_title">Não incomodar</string>
+    <string name="dnd_text">Opcional. Se usar o modo Não incomodar, adicione o Citisina Tracker às apps permitidas para que os lembretes continuem a chegar: Modos → Não incomodar → Apps.</string>
+    <string name="status_allowed">Permitido</string>
+    <string name="open_settings">Abrir definições</string>
+    <string name="reminders_not_set_title">Os lembretes podem não chegar</string>
+    <string name="reminders_not_set_text">Faltam algumas permissões. Sem elas, pode falhar um comprimido.</string>
+    <string name="set_up">Configurar</string>
+    <string name="settings_notifications">Configurar notificações</string>
+    <string name="retry_notification_title">Pronto para voltar a tentar com citisina?</string>
+    <string name="retry_notification_text">Passaram alguns meses. Se ainda quiser deixar de fumar, pode começar um novo tratamento.</string>
+
+    <string name="milestone_continue">Continuar</string>
+    <string name="milestone_first_title">O caminho começou</string>
+    <string name="milestone_first_text">Primeiro comprimido registado. Cada um dos seguintes aproxima-o de uma vida sem cigarros.</string>
+    <string name="milestone_day_title">Dia %1$d concluído!</string>
+    <string name="milestone_day_text">Todos os comprimidos de hoje foram tomados. Excelente disciplina! Dias restantes: %1$d.</string>
+    <string name="milestone_quit_day_title">Dia de deixar superado</string>
+    <string name="milestone_quit_day_text">O 5.º dia ficou para trás, e essa era a parte mais difícil. A partir de agora, cada dia sem cigarros é uma vitória.</string>
+    <string name="milestone_phase_title">Fase concluída</string>
+    <string name="milestone_phase_text">A partir de amanhã o horário fica mais leve: %1$s.</string>
+    <string name="milestone_half_title">A meio do caminho</string>
+    <string name="milestone_half_text">50 comprimidos ficaram para trás. Continue assim, a segunda metade é mais fácil.</string>
+    <string name="milestone_complete_title">Tratamento concluído!</string>
+    <string name="milestone_complete_text">25 dias, feito. Conseguiu! Mantenha-se longe dos cigarros: já ganhou a batalha mais difícil.</string>
+    <string-array name="motivation">
+        <item>Continue assim! 💪</item>
+        <item>Ótimo, mesmo a horas!</item>
+        <item>Mais um passo rumo a uma vida sem fumo.</item>
+        <item>Está a sair-se muito bem!</item>
+        <item>Cada comprimido conta. Muito bem!</item>
+        <item>Aguente firme, vai conseguir!</item>
+        <item>É assim mesmo! 🙌</item>
+        <item>Os seus pulmões agradecem.</item>
+    </string-array>
+
+    <string name="smoking_check_title">Dia %1$d: deixou de fumar?</string>
+    <string name="smoking_check_text">Segundo o folheto, deve deixar de fumar o mais tardar no 5.º dia. Uma resposta sincera ajuda a decidir se deve continuar o tratamento.</string>
+    <string name="smoking_check_quit">Sim, não fumo</string>
+    <string name="smoking_check_still">Não, ainda fumo</string>
+    <string name="smoking_check_later">Perguntar mais tarde</string>
+    <string name="stop_course_title">Pondere pausar o tratamento</string>
+    <string name="stop_course_text">Se não conseguir deixar de fumar, o folheto recomenda interromper o tratamento e voltar a tentar dentro de 2–3 meses. Fumar durante o tratamento com citisina intensifica os efeitos indesejáveis da nicotina. Quando quer que o lembremos?</string>
+    <string name="stop_course_remind_in">Lembrar daqui a %1$d dias</string>
+    <string name="stop_course_continue">Continuar o tratamento mesmo assim</string>
+    <string name="stop_course_action">Pausar o tratamento</string>
+    <string name="stopped_title">Tratamento em pausa</string>
+    <string name="stopped_text">Vamos lembrá-lo de um novo tratamento a %1$s. Até lá, tente fumar menos e volte quando estiver pronto.</string>
+    <string name="stopped_text_no_date">Comece um novo tratamento quando estiver pronto.</string>
+    <string name="start_new_course">Começar um novo tratamento</string>
+
+    <string name="benefit_title">Porque vale a pena</string>
+    <string name="benefit_more">Mais um</string>
+    <string-array name="quit_benefits">
+        <item>Cada cigarro que não fuma reduz o monóxido de carbono no sangue, o gás que rouba oxigénio ao corpo.</item>
+        <item>Reduzir já poupa dinheiro. Calcule quanto gasta em cigarros por mês e multiplique por doze.</item>
+        <item>Cada cigarro leva 5–7 minutos. Meio maço por dia são mais de uma hora do seu dia.</item>
+        <item>A família e os amigos deixam de respirar fumo passivo, especialmente prejudicial para crianças e animais.</item>
+        <item>Dá o exemplo: os filhos de não fumadores começam a fumar com menos frequência.</item>
+        <item>A casa, o carro e a roupa vão deixar de cheirar a fumo.</item>
+        <item>O hálito e o cabelo vão cheirar a fresco, sem pastilhas nem perfume para disfarçar.</item>
+        <item>Acabou-se planear o dia à volta das pausas para fumar ou sair à rua com chuva e frio.</item>
+        <item>20 minutos depois do último cigarro, a frequência cardíaca e a tensão arterial começam a descer.</item>
+        <item>Após 8 horas, o monóxido de carbono no sangue cai para metade e o oxigénio volta ao normal.</item>
+        <item>Em 24 horas a alguns dias, o monóxido de carbono no sangue volta ao normal e a nicotina desce a zero.</item>
+        <item>Após 48 horas, as terminações nervosas começam a recuperar e o paladar e o olfato melhoram.</item>
+        <item>A comida sabe melhor: as papilas gustativas recuperam poucos dias depois de deixar de fumar.</item>
+        <item>Após 72 horas respira-se melhor, porque as vias respiratórias relaxam, e a energia aumenta.</item>
+        <item>Os pulmões começam a eliminar muco e alcatrão. Uma tosse passageira é sinal de limpeza, não de agravamento.</item>
+        <item>A abstinência de nicotina é mais forte nos primeiros dias e depois enfraquece a cada dia. O mais difícil passa.</item>
+        <item>A vontade de fumar dura apenas alguns minutos. Beba água ou dê uma pequena caminhada e ela passa.</item>
+        <item>Os dentes e as unhas deixam de amarelar.</item>
+        <item>A pele recebe mais oxigénio e nutrientes, e a tez fica mais luminosa.</item>
+        <item>Quando a abstinência passa, o sono melhora: a nicotina já não o acorda durante a noite.</item>
+        <item>Em 2–12 semanas a circulação melhora, e andar e correr tornam-se mais fáceis.</item>
+        <item>As escadas custam menos: a falta de ar nas atividades do dia a dia diminui.</item>
+        <item>Melhor circulação significa mãos e pés mais quentes.</item>
+        <item>O olfato regressa e vai sentir cheiros de que já se tinha esquecido.</item>
+        <item>As gengivas ficam mais irrigadas, o que reduz o risco de doença gengival e perda de dentes.</item>
+        <item>O sistema imunitário recupera: com o tempo, terá menos constipações e infeções respiratórias.</item>
+        <item>Feridas e nódoas negras saram mais depressa quando o sangue transporta mais oxigénio.</item>
+        <item>Em 1–9 meses, a tosse e a pieira diminuem, porque os cílios dos pulmões voltam a crescer.</item>
+        <item>Em 3–9 meses, a função pulmonar pode melhorar até 10%.</item>
+        <item>Apenas 6 semanas depois de deixar, a ansiedade, a depressão e o stress diminuem em comparação com quem continua a fumar.</item>
+        <item>Fumar não alivia o stress, só alivia a abstinência de nicotina. Sem nicotina, o humor do dia a dia melhora.</item>
+        <item>Deixar de fumar melhora a fertilidade e aumenta as hipóteses de conceção, tanto nas mulheres como nos homens.</item>
+        <item>Nos homens, uma melhor circulação reduz o risco de disfunção erétil.</item>
+        <item>O exercício sabe melhor: chega mais oxigénio aos músculos.</item>
+        <item>Após 1 ano, o risco de enfarte é metade do de um fumador.</item>
+        <item>Em 5–10 anos, o risco de cancro da boca, garganta e laringe cai para metade e o risco de AVC diminui.</item>
+        <item>Após 10 anos, o risco de morrer de cancro do pulmão é cerca de metade do de um fumador.</item>
+        <item>Após 15 anos, o risco de doença coronária aproxima-se do de quem nunca fumou.</item>
+        <item>Deixar de fumar reduz o risco de diabetes tipo 2, osteoporose, doenças oculares e demência.</item>
+        <item>Deixar antes dos 40 anos evita cerca de 90% do risco adicional de morte causado pelo tabaco. Nunca é tarde, e quanto mais cedo, melhor.</item>
+    </string-array>
+    <string name="settings_repeat_minutes">Repetir se não registado, min</string>
+    <string name="early_pill_title">Demasiado cedo?</string>
+    <string name="early_pill_text">O próximo comprimido está previsto para as %1$s. Não é recomendado tomar comprimidos com mais frequência do que o horário indica. Registar mesmo assim?</string>
+    <string name="early_pill_confirm">Registar mesmo assim</string>
+</resources>

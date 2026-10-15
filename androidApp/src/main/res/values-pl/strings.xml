@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tabex Tracker</string>
+
+    <string name="channel_doses_name">Przypomnienia o tabletkach</string>
+    <string name="channel_doses_description">Przypomnienia o przyjęciu Tabexu</string>
+    <string name="notification_title">Czas przyjąć Tabex</string>
+    <string name="notification_text">Dzień %1$d · tabletka %2$d z %3$d</string>
+    <string name="notification_action_taken">Przyjęta</string>
+
+    <string name="tab_today">Dziś</string>
+    <string name="tab_course">Kuracja</string>
+    <string name="tab_guide">Ulotka</string>
+    <string name="settings">Ustawienia</string>
+
+    <string name="done">Gotowe</string>
+    <string name="cancel">Anuluj</string>
+    <string name="close">Zamknij</string>
+    <string name="more">Więcej</string>
+    <string name="error_future_time">Ta godzina jeszcze nie nadeszła</string>
+    <string name="duration_days_hours">%1$d d %2$d godz.</string>
+    <string name="duration_hours_minutes">%1$d godz. %2$d min</string>
+    <string name="duration_minutes">%1$d min</string>
+    <plurals name="pills">
+        <item quantity="one">%d tabletka</item>
+        <item quantity="few">%d tabletki</item>
+        <item quantity="many">%d tabletek</item>
+        <item quantity="other">%d tabletki</item>
+    </plurals>
+
+    <string name="onboarding_subtitle">Twój pomocnik w kuracji: przypomni o każdej tabletce i dopasuje harmonogram do tego, kiedy faktycznie ją przyjmujesz.</string>
+    <string name="onboarding_summary_title">Kuracja w skrócie</string>
+    <string name="onboarding_summary_1">• 25 dni, 100 tabletek</string>
+    <string name="onboarding_summary_2">• Dni 1–3: 6 tabletek dziennie co 2 godziny; później mniej tabletek i dłuższe przerwy</string>
+    <string name="onboarding_summary_3">• W pierwszych dniach możesz palić między tabletkami, stopniowo ograniczając papierosy; rzuć najpóźniej 5. dnia</string>
+    <string name="onboarding_question">Jak zaczynasz?</string>
+    <string name="onboarding_start_today">Zaczynam dziś</string>
+    <string name="onboarding_already_taking">Już przyjmuję</string>
+    <string name="onboarding_current_day">Który dzień kuracji jest dzisiaj?</string>
+    <string name="onboarding_day_hint">Dzień %1$d: %2$s. Wcześniejsze dni zostaną oznaczone jako ukończone.</string>
+    <string name="onboarding_taken_today">Ile tabletek przyjęto już dzisiaj?</string>
+    <string name="onboarding_last_pill">Ostatnia tabletka o</string>
+    <string name="onboarding_first_pill_hint">Zaznacz pierwszą tabletkę w aplikacji, gdy tylko ją przyjmiesz. Kolejne są liczone od tej godziny.</string>
+    <string name="onboarding_start">Rozpocznij kurację</string>
+    <string name="last_pill_time_title">Godzina ostatniej tabletki</string>
+
+    <string name="phase_days">Dni %1$d–%2$d</string>
+    <string name="phase_first">6 tabletek dziennie co 2 godziny</string>
+    <string name="phase_second">5 tabletek dziennie co 2,5 godziny</string>
+    <string name="phase_third">4 tabletki dziennie co 3 godziny</string>
+    <string name="phase_fourth">3 tabletki dziennie co 5 godzin</string>
+    <string name="phase_fifth">1–2 tabletki dziennie</string>
+    <string name="phase_last_day">Ostatni dzień: 1 tabletka</string>
+    <string name="phase_tip_first">Dni 1–3: najbardziej intensywny etap, 6 tabletek dziennie co 2 godziny. Stopniowo ograniczaj papierosy.</string>
+    <string name="phase_tip_second">Dni 4–12: 5 tabletek dziennie co 2,5 godziny. Całkowicie rzuć palenie najpóźniej 5. dnia.</string>
+    <string name="phase_tip_third">Dni 13–16: 4 tabletki dziennie co 3 godziny.</string>
+    <string name="phase_tip_fourth">Dni 17–20: 3 tabletki dziennie co 5 godzin.</string>
+    <string name="phase_tip_fifth">Dni 21–25: 1–2 tabletki dziennie. Ostatnia prosta!</string>
+
+    <string name="smoking_reduce_title">Na razie możesz palić</string>
+    <string name="smoking_reduce_text">Możesz palić między tabletkami, ale każdego dnia pal mniej: tabletka pomaga wydłużać przerwy między papierosami. Rzuć najpóźniej %1$d. dnia. Pozostało dni: %2$d.</string>
+    <string name="smoking_tomorrow_title">Jutro dzień rzucenia</string>
+    <string name="smoking_tomorrow_text">Ulotka zaleca rzucenie palenia najpóźniej 5. dnia. Dziś ogranicz papierosy do minimum i przygotuj się.</string>
+    <string name="smoking_today_title">Dziś mija termin</string>
+    <string name="smoking_today_text">Dzień 5: całkowicie przestań palić. Pozbądź się papierosów, zapalniczek i popielniczek.</string>
+    <string name="smoking_none_title">Nie pal</string>
+    <string name="smoking_none_text">Palenie podczas przyjmowania Tabexu nasila działania niepożądane nikotyny (nudności, przyspieszone bicie serca, ból głowy).</string>
+    <string name="still_smoking_title">Nadal palisz?</string>
+    <string name="still_smoking_text">Jeśli po 5. dniu nadal palisz, ulotka zaleca przerwanie kuracji i ponowną próbę za 2–3 miesiące. Palenie podczas przyjmowania leku jest niebezpieczne, bo nasilają się działania niepożądane nikotyny.</string>
+    <plurals name="leftover_title">
+        <item quantity="one">Dziś nie zmieści się już %d tabletka</item>
+        <item quantity="few">Dziś nie zmieszczą się już %d tabletki</item>
+        <item quantity="many">Dziś nie zmieści się już %d tabletek</item>
+        <item quantity="other">Dziś nie zmieści się już %d tabletki</item>
+    </plurals>
+    <string name="leftover_text">Pozostałe tabletki nie mieszczą się w harmonogramie przed porą snu. Nie skracaj odstępów i nie bierz dwóch tabletek naraz: nigdy nie przekraczaj zalecanej dawki. Jutro kontynuuj według schematu.</string>
+    <string name="important">Ważne</string>
+    <string name="disclaimer">Aplikacja pomaga przestrzegać schematu dawkowania i nie zastępuje porady lekarza. Przed rozpoczęciem kuracji przeczytaj ulotkę dołączoną do opakowania.</string>
+
+    <string name="not_started_title">Kuracja jeszcze się nie rozpoczęła</string>
+    <string name="not_started_text">Pierwszy dzień: %1$s.</string>
+    <string name="finished_title">Kuracja zakończona 🎉</string>
+    <string name="finished_text">Przyjęto %1$d z %2$d tabletek. Teraz najważniejsze, by nie wrócić do papierosów.</string>
+    <string name="day_of">Dzień %1$d z %2$d</string>
+    <string name="course_progress">Kuracja: %1$d z %2$d tabletek</string>
+    <string name="next_pill">Następna tabletka</string>
+    <string name="time_to_take">Czas przyjąć tabletkę</string>
+    <string name="pill_n_of">Tabletka %1$d z %2$d</string>
+    <string name="late_by">spóźnienie %1$s</string>
+    <string name="due_in">za %1$s</string>
+    <string name="take_now">Przyjęta teraz</string>
+    <string name="take_at_time">Ustaw godzinę</string>
+    <string name="done_for_today">To wszystko na dziś</string>
+    <string name="enough_for_today">Wystarczy na dziś</string>
+    <string name="tomorrow_first_pill">Jutro, dzień %1$d: pierwsza tabletka o %2$s</string>
+    <string name="log_manually">Zaznacz tabletkę ręcznie</string>
+    <string name="cigarettes_today">Papierosy dziś: %1$d</string>
+    <string name="cigarettes_hint">Zapisuj każdego, by widzieć, jak palisz coraz mniej</string>
+    <string name="smoke_free_for">Bez papierosa: %1$s</string>
+    <string name="cigarette_add">Wypalony papieros</string>
+    <string name="taken_today">Przyjęte dziś</string>
+    <string name="nothing_logged">Jeszcze nic nie zapisano</string>
+    <string name="dose_row">Tabletka %1$d</string>
+    <string name="dose_row_backfilled">Tabletka %1$d · dodana na starcie</string>
+    <string name="edit_time">Zmień godzinę</string>
+    <string name="delete">Usuń</string>
+    <string name="when_taken_title">Kiedy przyjęto tabletkę?</string>
+    <string name="edit_dose_title">Zmień godzinę przyjęcia</string>
+    <string name="delete_dose_title">Usunąć to przyjęcie?</string>
+    <string name="delete_dose_text">Tabletka zapisana o %1$s zostanie usunięta, a harmonogram przeliczony na nowo.</string>
+    <string name="allow">Zezwól</string>
+
+    <string name="course_by_day">Według dni · 🚭 termin rzucenia palenia</string>
+    <string name="course_pills_of">%1$d z %2$d tabletek</string>
+    <string name="course_days_left">Pozostało dni po dzisiejszym: %1$d</string>
+    <string name="course_dates">Start: %1$s · koniec: %2$s</string>
+    <plurals name="course_missed">
+        <item quantity="one">Pominięto %d tabletkę</item>
+        <item quantity="few">Pominięto %d tabletki</item>
+        <item quantity="many">Pominięto %d tabletek</item>
+        <item quantity="other">Pominięto %d tabletki</item>
+    </plurals>
+    <string name="course_schedule">Schemat dawkowania</string>
+
+    <string name="settings_reminders">Przypomnienia</string>
+    <string name="settings_first_pill">Pierwsza tabletka dnia</string>
+    <string name="settings_bedtime">Pora snu</string>
+    <string name="settings_bedtime_hint">Po tej godzinie aż do rana żadnych tabletek ani przypomnień.</string>
+    <plurals name="missed_yesterday_title">
+        <item quantity="one">Wczoraj pominięto %d tabletkę</item>
+        <item quantity="few">Wczoraj pominięto %d tabletki</item>
+        <item quantity="many">Wczoraj pominięto %d tabletek</item>
+        <item quantity="other">Wczoraj pominięto %d tabletki</item>
+    </plurals>
+    <string name="missed_yesterday_text">Nic się nie stało. Nie bierz dodatkowych tabletek, żeby nadrobić: po prostu trzymaj się dzisiejszego harmonogramu.</string>
+    <string name="repeat_off">Wył.</string>
+    <string name="settings_reset">Zresetuj kurację i zacznij od nowa</string>
+    <string name="reset_title">Zresetować kurację?</string>
+    <string name="reset_text">Cała historia tabletek i papierosów zostanie usunięta.</string>
+    <string name="reset">Resetuj</string>
+
+    <string name="guide_how_title">Jak przyjmować</string>
+    <string-array name="guide_how">
+        <item>Połykać w całości, popijając dużą ilością wody.</item>
+        <item>Kuracja trwa 25 dni: 100 tabletek po 1,5 mg cytyzyny.</item>
+        <item>Dni 1–3: 1 tabletka co 2 godziny (6 dziennie).</item>
+        <item>Dni 4–12: co 2,5 godziny (5 dziennie).</item>
+        <item>Dni 13–16: co 3 godziny (4 dziennie).</item>
+        <item>Dni 17–20: co 5 godzin (3 dziennie).</item>
+        <item>Dni 21–25: 1–2 tabletki dziennie.</item>
+        <item>Nie przekraczaj zalecanej dawki.</item>
+    </string-array>
+    <string name="guide_smoking_title">Palenie</string>
+    <string-array name="guide_smoking">
+        <item>W pierwszych dniach możesz palić między tabletkami, stopniowo ograniczając papierosy: tabletka pomaga wydłużać przerwy między nimi.</item>
+        <item>Rzuć palenie najpóźniej 5. dnia leczenia.</item>
+        <item>Palenie w trakcie leczenia nasila działania niepożądane nikotyny.</item>
+        <item>Jeśli nie uda się rzucić (nadal palisz po 5. dniu), przerwij kurację i spróbuj ponownie za 2–3 miesiące.</item>
+    </string-array>
+    <string name="guide_side_effects_title">Możliwe działania niepożądane</string>
+    <string-array name="guide_side_effects">
+        <item>Suchość w ustach, nudności, zmiany smaku i apetytu, zaparcia lub biegunka.</item>
+        <item>Ból głowy, zawroty głowy, drażliwość, zaburzenia snu.</item>
+        <item>Przyspieszone bicie serca, niewielki wzrost ciśnienia krwi.</item>
+        <item>Zwykle są łagodne i ustępują samoistnie. Jeśli są nasilone, skontaktuj się z lekarzem.</item>
+    </string-array>
+    <string name="guide_overdose_title">Przedawkowanie: natychmiast do lekarza</string>
+    <string-array name="guide_overdose">
+        <item>Nudności, wymioty, rozszerzone źrenice, ogólne osłabienie.</item>
+        <item>Przyspieszone bicie serca, drgawki, zaburzenia oddychania.</item>
+    </string-array>
+    <string name="guide_contraindications_title">Przeciwwskazania</string>
+    <string-array name="guide_contraindications">
+        <item>Ostry zawał mięśnia sercowego, niestabilna dławica piersiowa, niedawno przebyty udar.</item>
+        <item>Zaawansowana miażdżyca, zaburzenia rytmu serca, ciężkie nadciśnienie tętnicze.</item>
+        <item>Ciąża i karmienie piersią.</item>
+        <item>Wiek poniżej 18 lub powyżej 65 lat.</item>
+        <item>Nadwrażliwość na którykolwiek ze składników.</item>
+    </string-array>
+    <string name="guide_caution_title">Zachowaj ostrożność</string>
+    <string-array name="guide_caution">
+        <item>Choroba niedokrwienna serca, niewydolność serca, nadciśnienie tętnicze.</item>
+        <item>Choroba wrzodowa żołądka lub dwunastnicy, GERD.</item>
+        <item>Choroby nerek lub wątroby, guz chromochłonny, cukrzyca, schizofrenia.</item>
+        <item>Nie przyjmować razem z lekami przeciwgruźliczymi.</item>
+    </string-array>
+
+    <string name="next">Dalej</string>
+    <string name="back">Wstecz</string>
+    <string name="notif_setup_title">Konfiguracja przypomnień</string>
+    <string name="notif_setup_subtitle">Schemat działa tylko wtedy, gdy nie pomijasz tabletek. Nadaj aplikacji kilka uprawnień, aby przypomnienia zawsze docierały.</string>
+    <string name="notif_perm_title">Powiadomienia</string>
+    <string name="notif_perm_text">Potrzebne, by przypominać o każdej tabletce.</string>
+    <string name="exact_perm_title">Dokładne alarmy</string>
+    <string name="exact_perm_text">Aby przypomnienia przychodziły punktualnie, a nie kilka minut później.</string>
+    <string name="dnd_title">Nie przeszkadzać</string>
+    <string name="dnd_text">Opcjonalnie. Jeśli używasz trybu Nie przeszkadzać, dodaj Tabex do dozwolonych aplikacji, aby przypomnienia nadal docierały: Tryby → Nie przeszkadzać → Aplikacje.</string>
+    <string name="status_allowed">Zezwolono</string>
+    <string name="open_settings">Otwórz ustawienia</string>
+    <string name="reminders_not_set_title">Przypomnienia mogą nie docierać</string>
+    <string name="reminders_not_set_text">Brakuje niektórych uprawnień. Bez nich możesz pominąć tabletkę.</string>
+    <string name="set_up">Skonfiguruj</string>
+    <string name="settings_notifications">Konfiguracja powiadomień</string>
+    <string name="retry_notification_title">Gotowy, by znów spróbować z Tabexem?</string>
+    <string name="retry_notification_text">Minęło kilka miesięcy. Jeśli nadal chcesz rzucić palenie, możesz rozpocząć nową kurację.</string>
+
+    <string name="milestone_continue">Dalej</string>
+    <string name="milestone_first_title">Podróż się zaczęła</string>
+    <string name="milestone_first_text">Pierwsza tabletka zapisana. Każda kolejna przybliża cię do życia bez papierosów.</string>
+    <string name="milestone_day_title">Dzień %1$d zaliczony!</string>
+    <string name="milestone_day_text">Wszystkie dzisiejsze tabletki przyjęte. Świetna dyscyplina! Pozostało dni: %1$d.</string>
+    <string name="milestone_quit_day_title">Dzień rzucenia za tobą</string>
+    <string name="milestone_quit_day_text">Dzień 5 za tobą, a to była najtrudniejsza część. Od teraz każdy dzień bez papierosów to zwycięstwo.</string>
+    <string name="milestone_phase_title">Etap ukończony</string>
+    <string name="milestone_phase_text">Od jutra harmonogram jest łatwiejszy: %1$s.</string>
+    <string name="milestone_half_title">Półmetek</string>
+    <string name="milestone_half_text">50 tabletek za tobą. Tak trzymaj, druga połowa jest łatwiejsza.</string>
+    <string name="milestone_complete_title">Kuracja ukończona!</string>
+    <string name="milestone_complete_text">25 dni za tobą. Udało się! Trzymaj się z dala od papierosów: najtrudniejszą bitwę już wygrałeś.</string>
+    <string-array name="motivation">
+        <item>Tak trzymaj! 💪</item>
+        <item>Świetnie, zgodnie z planem!</item>
+        <item>Krok bliżej życia bez dymu.</item>
+        <item>Świetnie ci idzie!</item>
+        <item>Każda tabletka się liczy. Brawo!</item>
+        <item>Nie poddawaj się, dasz radę!</item>
+        <item>Tak to się robi! 🙌</item>
+        <item>Twoje płuca dziękują.</item>
+    </string-array>
+
+    <string name="smoking_check_title">Dzień %1$d: rzuciłeś palenie?</string>
+    <string name="smoking_check_text">Według ulotki palenie należy rzucić najpóźniej 5. dnia. Szczera odpowiedź pomoże zdecydować, czy kontynuować kurację.</string>
+    <string name="smoking_check_quit">Tak, nie palę</string>
+    <string name="smoking_check_still">Nie, nadal palę</string>
+    <string name="smoking_check_later">Zapytaj później</string>
+    <string name="stop_course_title">Rozważ przerwanie kuracji</string>
+    <string name="stop_course_text">Jeśli nie udaje się rzucić palenia, ulotka zaleca przerwanie leczenia i ponowną próbę za 2–3 miesiące. Palenie podczas przyjmowania Tabexu nasila działania niepożądane nikotyny. Kiedy ci przypomnieć?</string>
+    <string name="stop_course_remind_in">Przypomnij za %1$d dni</string>
+    <string name="stop_course_continue">Mimo to kontynuuj kurację</string>
+    <string name="stop_course_action">Przerwij kurację</string>
+    <string name="stopped_title">Kuracja przerwana</string>
+    <string name="stopped_text">Przypomnimy o nowej kuracji %1$s. Do tego czasu staraj się palić mniej i wróć, gdy będziesz gotowy.</string>
+    <string name="stopped_text_no_date">Rozpocznij nową kurację, gdy będziesz gotowy.</string>
+    <string name="start_new_course">Rozpocznij nową kurację</string>
+
+    <string name="benefit_title">Dlaczego warto</string>
+    <string name="benefit_more">Kolejny</string>
+    <string-array name="quit_benefits">
+        <item>Każdy niewypalony papieros obniża poziom tlenku węgla we krwi, gazu, który pozbawia organizm tlenu.</item>
+        <item>Samo ograniczenie palenia już oszczędza pieniądze. Policz, ile wydajesz na papierosy w miesiącu, i pomnóż przez dwanaście.</item>
+        <item>Każdy papieros to 5–7 minut. Pół paczki dziennie to ponad godzina twojego dnia.</item>
+        <item>Twoja rodzina i przyjaciele przestają wdychać bierny dym, szczególnie szkodliwy dla dzieci i zwierząt.</item>
+        <item>Dajesz przykład: dzieci niepalących rzadziej zaczynają palić.</item>
+        <item>Twój dom, samochód i ubrania przestaną pachnieć dymem.</item>
+        <item>Oddech i włosy będą pachnieć świeżo, bez gumy do żucia i perfum, które to maskują.</item>
+        <item>Koniec z planowaniem dnia wokół przerw na papierosa i wychodzeniem na deszcz i zimno.</item>
+        <item>20 minut po ostatnim papierosie tętno i ciśnienie krwi zaczynają spadać.</item>
+        <item>Po 8 godzinach poziom tlenku węgla we krwi spada o połowę, a poziom tlenu wraca do normy.</item>
+        <item>W ciągu doby do kilku dni tlenek węgla we krwi spada do normy, a nikotyna do zera.</item>
+        <item>Po 48 godzinach zakończenia nerwowe zaczynają się regenerować, a smak i węch się poprawiają.</item>
+        <item>Jedzenie smakuje lepiej: kubki smakowe regenerują się w ciągu kilku dni od rzucenia.</item>
+        <item>Po 72 godzinach oddycha się łatwiej, bo drogi oddechowe się rozluźniają, a energii przybywa.</item>
+        <item>Płuca zaczynają oczyszczać się ze śluzu i substancji smolistych. Przejściowy kaszel to oznaka oczyszczania, a nie pogorszenia.</item>
+        <item>Głód nikotynowy jest najsilniejszy w pierwszych dniach, a potem słabnie z każdym dniem. Najtrudniejsze minie.</item>
+        <item>Chęć zapalenia trwa tylko kilka minut. Napij się wody albo przejdź się chwilę, a minie.</item>
+        <item>Zęby i paznokcie przestają żółknąć.</item>
+        <item>Skóra dostaje więcej tlenu i składników odżywczych, więc cera staje się promienniejsza.</item>
+        <item>Gdy minie głód nikotynowy, sen się poprawia: nikotyna nie budzi cię już w nocy.</item>
+        <item>W ciągu 2–12 tygodni poprawia się krążenie, więc chodzenie i bieganie są łatwiejsze.</item>
+        <item>Schody stają się łatwiejsze: zadyszka podczas codziennych czynności maleje.</item>
+        <item>Lepsze krążenie to cieplejsze dłonie i stopy.</item>
+        <item>Wraca węch i poczujesz zapachy, o których już zapomniałeś.</item>
+        <item>Dziąsła są lepiej ukrwione, co zmniejsza ryzyko chorób dziąseł i utraty zębów.</item>
+        <item>Odporność się odbudowuje: z czasem rzadziej łapiesz przeziębienia i infekcje dróg oddechowych.</item>
+        <item>Rany i siniaki goją się szybciej, gdy krew przenosi więcej tlenu.</item>
+        <item>W ciągu 1–9 miesięcy kaszel i świszczący oddech słabną, bo odrastają rzęski w płucach.</item>
+        <item>W ciągu 3–9 miesięcy wydolność płuc może poprawić się nawet o 10%.</item>
+        <item>Już 6 tygodni po rzuceniu niepokój, depresja i stres maleją w porównaniu z dalszym paleniem.</item>
+        <item>Palenie nie łagodzi stresu, tylko objawy głodu nikotynowego. Bez nikotyny codzienny nastrój się poprawia.</item>
+        <item>Rzucenie palenia poprawia płodność i zwiększa szanse na poczęcie zarówno u kobiet, jak i u mężczyzn.</item>
+        <item>U mężczyzn lepsze ukrwienie zmniejsza ryzyko zaburzeń erekcji.</item>
+        <item>Ćwiczenia są przyjemniejsze: do mięśni dociera więcej tlenu.</item>
+        <item>Po roku ryzyko zawału serca jest o połowę mniejsze niż u palacza.</item>
+        <item>W ciągu 5–10 lat ryzyko raka jamy ustnej, gardła i krtani spada o połowę, a ryzyko udaru maleje.</item>
+        <item>Po 10 latach ryzyko zgonu z powodu raka płuca jest mniej więcej o połowę mniejsze niż u palacza.</item>
+        <item>Po 15 latach ryzyko choroby wieńcowej jest zbliżone do ryzyka osoby, która nigdy nie paliła.</item>
+        <item>Rzucenie palenia zmniejsza ryzyko cukrzycy typu 2, osteoporozy, chorób oczu i demencji.</item>
+        <item>Rzucenie przed 40. rokiem życia pozwala uniknąć około 90% dodatkowego ryzyka zgonu z powodu palenia. Nigdy nie jest za późno, ale im wcześniej, tym lepiej.</item>
+    </string-array>
+    <string name="settings_repeat_minutes">Powtórz, jeśli nie zapisano, min</string>
+    <string name="early_pill_title">Za wcześnie?</string>
+    <string name="early_pill_text">Następna tabletka przypada o %1$s. Nie zaleca się przyjmowania tabletek częściej niż według harmonogramu. Zapisać mimo to?</string>
+    <string name="early_pill_confirm">Zapisz mimo to</string>
+</resources>
