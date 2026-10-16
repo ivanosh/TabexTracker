@@ -57,16 +57,3 @@ class MilestonesTest {
     @Test
     fun courseComplete() = assertEquals(Milestone.CourseComplete, milestone(day = 25, takenBefore = 0, backfilledBefore = false))
 }
-
-class DailyBenefitsTest {
-    @Test
-    fun everyFactIsShownExactlyOnceDuringCourse() {
-        val shown = (1..TabexSchedule.COURSE_DAYS).flatMap { DailyBenefits.indicesFor(it, 40) }
-        assertEquals((0 until 40).toList(), shown)
-    }
-
-    @Test
-    fun fewerFactsThanDaysStillShowsOne() {
-        (1..TabexSchedule.COURSE_DAYS).forEach { assertEquals(1, DailyBenefits.indicesFor(it, 10).count()) }
-    }
-}

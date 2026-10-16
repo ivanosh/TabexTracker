@@ -248,7 +248,7 @@
     <string name="stopped_text_no_date">Start a new course whenever you\'re ready.</string>
     <string name="start_new_course">Start a new course</string>
 
-    <!-- Daily quit-smoking benefits (NHS, American Cancer Society), ordered along the course -->
+    <!-- Quit-smoking benefits (NHS, American Cancer Society), shown in random order -->
     <string name="benefit_title">Why it\'s worth it</string>
     <string name="benefit_more">Another one</string>
     <string-array name="quit_benefits">
