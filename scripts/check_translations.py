@@ -17,8 +17,15 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RES = ROOT / "androidApp/src/main/res"
 PLAY = ROOT / "androidApp/src/main/play"
-PLACEHOLDER = re.compile(r"%(?:\d+\$)?[sd]")
+PLACEHOLDER = re.compile(r"%(?:\d+\$)?[-#+ 0,(]*\d*(?:\.\d+)?[a-zA-Z%]")
 LIMITS = {"title.txt": 30, "short-description.txt": 80, "full-description.txt": 4000}
+# Play store listing language codes verified against Google's list
+# (support.google.com/googleplay/android-developer/answer/9844778).
+# Play is strict: e.g. it rejects bg-BG and needs bg.
+PLAY_CODES = {
+    "en-GB", "en-CA", "ru-RU", "uk", "kk", "pl-PL", "bg", "sr", "de-DE",
+    "cs-CZ", "ro", "it-IT", "es-ES", "fr-FR", "fr-CA", "pt-PT", "nl-NL",
+}
 REQUIRED_QUANTITIES = {
     # CLDR integer categories that actually occur; "other" is always required.
     "uk": {"one", "few", "many"}, "ru": {"one", "few", "many"}, "pl": {"one", "few", "many"},
@@ -102,6 +109,10 @@ def check_locales():
 def check_listings():
     errors = []
     listings = sorted(d for d in (PLAY / "listings").iterdir() if d.is_dir())
+    for kind in ("listings", "release-notes"):
+        for d in sorted((PLAY / kind).iterdir()):
+            if d.is_dir() and d.name not in PLAY_CODES:
+                errors.append(f"[{kind}/{d.name}] not a known Play listing language code")
     for d in listings:
         for name, limit in LIMITS.items():
             f = d / name
