@@ -194,7 +194,7 @@
     <string name="exact_perm_title">Dokładne alarmy</string>
     <string name="exact_perm_text">Aby przypomnienia przychodziły punktualnie, a nie kilka minut później.</string>
     <string name="dnd_title">Nie przeszkadzać</string>
-    <string name="dnd_text">Opcjonalnie. Jeśli używasz trybu Nie przeszkadzać, dodaj Tabex do dozwolonych aplikacji, aby przypomnienia nadal docierały: Tryby → Nie przeszkadzać → Aplikacje.</string>
+    <string name="dnd_text">Opcjonalnie. Jeśli używasz trybu Nie przeszkadzać, dodaj Tabex Tracker do dozwolonych aplikacji, aby przypomnienia nadal docierały: Tryby → Nie przeszkadzać → Aplikacje.</string>
     <string name="status_allowed">Zezwolono</string>
     <string name="open_settings">Otwórz ustawienia</string>
     <string name="reminders_not_set_title">Przypomnienia mogą nie docierać</string>
