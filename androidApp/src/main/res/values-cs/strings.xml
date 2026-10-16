@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cytisin Tracker</string>
+
+    <string name="channel_doses_name">Připomínky tablet</string>
+    <string name="channel_doses_description">Připomínky užití cytisinu</string>
+    <string name="notification_title">Čas užít cytisin</string>
+    <string name="notification_text">Den %1$d · tableta %2$d z %3$d</string>
+    <string name="notification_action_taken">Užito</string>
+
+    <string name="tab_today">Dnes</string>
+    <string name="tab_course">Kúra</string>
+    <string name="tab_guide">Příbalový leták</string>
+    <string name="settings">Nastavení</string>
+
+    <string name="done">Hotovo</string>
+    <string name="cancel">Zrušit</string>
+    <string name="close">Zavřít</string>
+    <string name="more">Více</string>
+    <string name="error_future_time">Tento čas ještě nenastal</string>
+    <string name="duration_days_hours">%1$d d %2$d h</string>
+    <string name="duration_hours_minutes">%1$d h %2$d min</string>
+    <string name="duration_minutes">%1$d min</string>
+    <plurals name="pills">
+        <item quantity="one">%d tableta</item>
+        <item quantity="few">%d tablety</item>
+        <item quantity="many">%d tablety</item>
+        <item quantity="other">%d tablet</item>
+    </plurals>
+
+    <string name="onboarding_subtitle">Váš průvodce kúrou: připomene každou tabletu a přizpůsobí rozpis času, kdy ji skutečně užijete.</string>
+    <string name="onboarding_summary_title">Kúra ve zkratce</string>
+    <string name="onboarding_summary_1">• 25 dní, 100 tablet</string>
+    <string name="onboarding_summary_2">• Dny 1–3: 6 tablet denně po 2 hodinách; později méně tablet s delšími přestávkami</string>
+    <string name="onboarding_summary_3">• V prvních dnech můžete mezi tabletami kouřit a postupně omezovat cigarety; přestaňte nejpozději 5. den</string>
+    <string name="onboarding_question">Jak začínáte?</string>
+    <string name="onboarding_start_today">Začínám dnes</string>
+    <string name="onboarding_already_taking">Už užívám</string>
+    <string name="onboarding_current_day">Kolikátý den kúry je dnes?</string>
+    <string name="onboarding_day_hint">Den %1$d: %2$s. Předchozí dny budou označeny jako dokončené.</string>
+    <string name="onboarding_taken_today">Kolik tablet jste dnes už užili?</string>
+    <string name="onboarding_last_pill">Poslední tableta v</string>
+    <string name="onboarding_first_pill_hint">Jakmile užijete první tabletu, označte ji v aplikaci. Další se počítají od tohoto času.</string>
+    <string name="onboarding_start">Zahájit kúru</string>
+    <string name="last_pill_time_title">Čas poslední tablety</string>
+
+    <string name="phase_days">Dny %1$d–%2$d</string>
+    <string name="phase_first">6 tablet denně, po 2 hodinách</string>
+    <string name="phase_second">5 tablet denně, po 2,5 hodiny</string>
+    <string name="phase_third">4 tablety denně, po 3 hodinách</string>
+    <string name="phase_fourth">3 tablety denně, po 5 hodinách</string>
+    <string name="phase_fifth">1–2 tablety denně</string>
+    <string name="phase_last_day">Poslední den: 1 tableta</string>
+    <string name="phase_tip_first">Dny 1–3: nejintenzivnější fáze, 6 tablet denně po 2 hodinách. Postupně omezujte cigarety.</string>
+    <string name="phase_tip_second">Dny 4–12: 5 tablet denně po 2,5 hodiny. S kouřením úplně přestaňte nejpozději 5. den.</string>
+    <string name="phase_tip_third">Dny 13–16: 4 tablety denně po 3 hodinách.</string>
+    <string name="phase_tip_fourth">Dny 17–20: 3 tablety denně po 5 hodinách.</string>
+    <string name="phase_tip_fifth">Dny 21–25: 1–2 tablety denně. Cílová rovinka!</string>
+
+    <string name="smoking_reduce_title">Zatím můžete kouřit</string>
+    <string name="smoking_reduce_text">Mezi tabletami můžete kouřit, ale každý den méně: tableta pomáhá prodlužovat pauzy mezi cigaretami. Přestaňte nejpozději %1$d. den. Zbývá dní: %2$d.</string>
+    <string name="smoking_tomorrow_title">Zítra je den bez cigaret</string>
+    <string name="smoking_tomorrow_text">Příbalový leták doporučuje přestat kouřit nejpozději 5. den. Dnes omezte cigarety na minimum a připravte se.</string>
+    <string name="smoking_today_title">Dnes je poslední termín</string>
+    <string name="smoking_today_text">5. den: úplně přestaňte kouřit. Zbavte se cigaret, zapalovačů a popelníků.</string>
+    <string name="smoking_none_title">Nekuřte</string>
+    <string name="smoking_none_text">Kouření při užívání cytisinu zesiluje nežádoucí účinky nikotinu (nevolnost, bušení srdce, bolest hlavy).</string>
+    <string name="still_smoking_title">Stále kouříte?</string>
+    <string name="still_smoking_text">Pokud po 5. dni stále kouříte, příbalový leták doporučuje kúru ukončit a zkusit to znovu za 2–3 měsíce. Kouření během užívání přípravku je nebezpečné, protože se zesilují nežádoucí účinky nikotinu.</string>
+    <plurals name="leftover_title">
+        <item quantity="one">Dnes se už nevejde %d tableta</item>
+        <item quantity="few">Dnes se už nevejdou %d tablety</item>
+        <item quantity="many">Dnes se už nevejde %d tablety</item>
+        <item quantity="other">Dnes se už nevejde %d tablet</item>
+    </plurals>
+    <string name="leftover_text">Zbývající tablety se do rozpisu před spaním nevejdou. Nezkracujte intervaly a neberte dvě tablety najednou: nikdy nepřekračujte doporučenou dávku. Zítra pokračujte podle rozpisu.</string>
+    <string name="important">Důležité</string>
+    <string name="disclaimer">Aplikace pomáhá dodržovat dávkovací rozpis a nenahrazuje radu lékaře. Před zahájením kúry si přečtěte příbalový leták.</string>
+
+    <string name="not_started_title">Kúra ještě nezačala</string>
+    <string name="not_started_text">První den: %1$s.</string>
+    <string name="finished_title">Kúra dokončena 🎉</string>
+    <string name="finished_text">Užito %1$d z %2$d tablet. Teď je nejdůležitější nevrátit se k cigaretám.</string>
+    <string name="day_of">Den %1$d z %2$d</string>
+    <string name="course_progress">Kúra: %1$d z %2$d tablet</string>
+    <string name="next_pill">Další tableta</string>
+    <string name="time_to_take">Čas užít tabletu</string>
+    <string name="pill_n_of">Tableta %1$d z %2$d</string>
+    <string name="late_by">zpoždění %1$s</string>
+    <string name="due_in">za %1$s</string>
+    <string name="take_now">Užito teď</string>
+    <string name="take_at_time">Zadat čas</string>
+    <string name="done_for_today">Pro dnešek hotovo</string>
+    <string name="enough_for_today">Pro dnešek stačí</string>
+    <string name="tomorrow_first_pill">Zítra, den %1$d: první tableta v %2$s</string>
+    <string name="log_manually">Zapsat tabletu ručně</string>
+    <string name="cigarettes_today">Cigarety dnes: %1$d</string>
+    <string name="cigarettes_hint">Zapisujte každou a uvidíte, jak kouříte méně</string>
+    <string name="smoke_free_for">Bez cigarety: %1$s</string>
+    <string name="cigarette_add">Vykouřená cigareta</string>
+    <string name="taken_today">Dnes užito</string>
+    <string name="nothing_logged">Zatím nic nezapsáno</string>
+    <string name="dose_row">Tableta %1$d</string>
+    <string name="dose_row_backfilled">Tableta %1$d · doplněno na začátku</string>
+    <string name="edit_time">Upravit čas</string>
+    <string name="delete">Smazat</string>
+    <string name="when_taken_title">Kdy jste tabletu užili?</string>
+    <string name="edit_dose_title">Upravit čas užití</string>
+    <string name="delete_dose_title">Smazat tento záznam?</string>
+    <string name="delete_dose_text">Tableta zapsaná v %1$s bude odstraněna a rozpis se přepočítá.</string>
+    <string name="allow">Povolit</string>
+
+    <string name="course_by_day">Po dnech · 🚭 termín pro přestání kouření</string>
+    <string name="course_pills_of">%1$d z %2$d tablet</string>
+    <string name="course_days_left">Zbývá dní po dnešku: %1$d</string>
+    <string name="course_dates">Začátek: %1$s · konec: %2$s</string>
+    <plurals name="course_missed">
+        <item quantity="one">Vynecháno: %d tableta</item>
+        <item quantity="few">Vynecháno: %d tablety</item>
+        <item quantity="many">Vynecháno: %d tablety</item>
+        <item quantity="other">Vynecháno: %d tablet</item>
+    </plurals>
+    <string name="course_schedule">Dávkovací rozpis</string>
+
+    <string name="settings_reminders">Připomínky</string>
+    <string name="settings_first_pill">První tableta dne</string>
+    <string name="settings_bedtime">Večerka</string>
+    <string name="settings_bedtime_hint">Od tohoto času do rána žádné tablety ani připomínky.</string>
+    <plurals name="missed_yesterday_title">
+        <item quantity="one">Včera jste vynechali %d tabletu</item>
+        <item quantity="few">Včera jste vynechali %d tablety</item>
+        <item quantity="many">Včera jste vynechali %d tablety</item>
+        <item quantity="other">Včera jste vynechali %d tablet</item>
+    </plurals>
+    <string name="missed_yesterday_text">To nevadí. Neberte tablety navíc, abyste to dohnali: jen se řiďte dnešním rozpisem.</string>
+    <string name="repeat_off">Vyp.</string>
+    <string name="settings_reset">Resetovat kúru a začít znovu</string>
+    <string name="reset_title">Resetovat kúru?</string>
+    <string name="reset_text">Celá historie tablet a cigaret bude smazána.</string>
+    <string name="reset">Resetovat</string>
+
+    <string name="guide_how_title">Jak užívat</string>
+    <string-array name="guide_how">
+        <item>Polykejte celé a zapijte dostatečným množstvím vody.</item>
+        <item>Kúra trvá 25 dní: 100 tablet po 1,5 mg cytisinu.</item>
+        <item>Dny 1–3: 1 tableta každé 2 hodiny (6 denně).</item>
+        <item>Dny 4–12: každých 2,5 hodiny (5 denně).</item>
+        <item>Dny 13–16: každé 3 hodiny (4 denně).</item>
+        <item>Dny 17–20: každých 5 hodin (3 denně).</item>
+        <item>Dny 21–25: 1–2 tablety denně.</item>
+        <item>Nepřekračujte doporučenou dávku.</item>
+    </string-array>
+    <string name="guide_smoking_title">Kouření</string>
+    <string-array name="guide_smoking">
+        <item>V prvních dnech můžete mezi tabletami kouřit a postupně cigarety omezovat: tableta pomáhá prodlužovat přestávky mezi nimi.</item>
+        <item>Přestaňte kouřit nejpozději 5. den léčby.</item>
+        <item>Kouření během léčby zesiluje nežádoucí účinky nikotinu.</item>
+        <item>Pokud se přestat nepodaří (po 5. dni stále kouříte), kúru ukončete a zkuste to znovu za 2–3 měsíce.</item>
+    </string-array>
+    <string name="guide_side_effects_title">Možné nežádoucí účinky</string>
+    <string-array name="guide_side_effects">
+        <item>Sucho v ústech, nevolnost, změny chuti a chuti k jídlu, zácpa nebo průjem.</item>
+        <item>Bolest hlavy, závratě, podrážděnost, poruchy spánku.</item>
+        <item>Zrychlený tep, mírné zvýšení krevního tlaku.</item>
+        <item>Tyto účinky jsou obvykle mírné a odezní samy. Pokud jsou silné, vyhledejte lékaře.</item>
+    </string-array>
+    <string name="guide_overdose_title">Předávkování: ihned k lékaři</string>
+    <string-array name="guide_overdose">
+        <item>Nevolnost, zvracení, rozšířené zornice, celková slabost.</item>
+        <item>Zrychlený tep, křeče, potíže s dýcháním.</item>
+    </string-array>
+    <string name="guide_contraindications_title">Kontraindikace</string>
+    <string-array name="guide_contraindications">
+        <item>Akutní infarkt myokardu, nestabilní angina pectoris, nedávno prodělaná cévní mozková příhoda.</item>
+        <item>Těžká ateroskleróza, arytmie, těžká hypertenze.</item>
+        <item>Těhotenství a kojení.</item>
+        <item>Věk pod 18 nebo nad 65 let.</item>
+        <item>Přecitlivělost na kteroukoli složku přípravku.</item>
+    </string-array>
+    <string name="guide_caution_title">Se zvýšenou opatrností</string>
+    <string-array name="guide_caution">
+        <item>Ischemická choroba srdeční, srdeční selhání, hypertenze.</item>
+        <item>Vřed žaludku nebo dvanáctníku, refluxní choroba (GERD).</item>
+        <item>Onemocnění ledvin nebo jater, feochromocytom, cukrovka, schizofrenie.</item>
+        <item>Neužívejte současně s léky proti tuberkulóze.</item>
+    </string-array>
+
+    <string name="next">Další</string>
+    <string name="back">Zpět</string>
+    <string name="notif_setup_title">Nastavení připomínek</string>
+    <string name="notif_setup_subtitle">Rozpis funguje, jen když nevynecháváte tablety. Udělte aplikaci několik oprávnění, aby k vám připomínky vždy dorazily.</string>
+    <string name="notif_perm_title">Oznámení</string>
+    <string name="notif_perm_text">Nutná k připomenutí každé tablety.</string>
+    <string name="exact_perm_title">Přesné budíky</string>
+    <string name="exact_perm_text">Aby připomínky přišly přesně včas, ne o několik minut později.</string>
+    <string name="dnd_title">Nerušit</string>
+    <string name="dnd_text">Volitelné. Pokud používáte režim Nerušit, přidejte Cytisin Tracker mezi povolené aplikace, aby připomínky stále docházely: Režimy → Nerušit → Aplikace.</string>
+    <string name="status_allowed">Povoleno</string>
+    <string name="open_settings">Otevřít nastavení</string>
+    <string name="reminders_not_set_title">Připomínky nemusí dorazit</string>
+    <string name="reminders_not_set_text">Některá oprávnění chybí. Bez nich můžete tabletu vynechat.</string>
+    <string name="set_up">Nastavit</string>
+    <string name="settings_notifications">Nastavení oznámení</string>
+    <string name="retry_notification_title">Jste připraveni zkusit cytisin znovu?</string>
+    <string name="retry_notification_text">Uplynulo několik měsíců. Pokud stále chcete přestat kouřit, můžete začít novou kúru.</string>
+
+    <string name="milestone_continue">Pokračovat</string>
+    <string name="milestone_first_title">Cesta začala</string>
+    <string name="milestone_first_text">První tableta zapsána. Každá další vás přibližuje k životu bez cigaret.</string>
+    <string name="milestone_day_title">Den %1$d zvládnut!</string>
+    <string name="milestone_day_text">Všechny dnešní tablety jsou užity. Skvělá disciplína! Zbývá dní: %1$d.</string>
+    <string name="milestone_quit_day_title">Den bez cigaret zvládnut</string>
+    <string name="milestone_quit_day_text">5. den je za vámi, a to byla ta nejtěžší část. Od teď je každý den bez cigaret vítězství.</string>
+    <string name="milestone_phase_title">Fáze dokončena</string>
+    <string name="milestone_phase_text">Od zítřka je rozpis lehčí: %1$s.</string>
+    <string name="milestone_half_title">Polovina cesty</string>
+    <string name="milestone_half_text">50 tablet je za vámi. Jen tak dál, druhá polovina je lehčí.</string>
+    <string name="milestone_complete_title">Kúra dokončena!</string>
+    <string name="milestone_complete_text">25 dní za vámi. Zvládli jste to! Držte se dál od cigaret: nejtěžší bitvu už máte vyhranou.</string>
+    <string-array name="motivation">
+        <item>Jen tak dál! 💪</item>
+        <item>Skvělé, přesně podle plánu!</item>
+        <item>O krok blíž k životu bez kouře.</item>
+        <item>Vede se vám skvěle!</item>
+        <item>Každá tableta se počítá. Výborně!</item>
+        <item>Vydržte, zvládnete to!</item>
+        <item>Tak se to dělá! 🙌</item>
+        <item>Vaše plíce děkují.</item>
+    </string-array>
+
+    <string name="smoking_check_title">Den %1$d: přestali jste kouřit?</string>
+    <string name="smoking_check_text">Podle příbalového letáku je třeba přestat kouřit nejpozději 5. den. Upřímná odpověď pomůže rozhodnout, zda v kúře pokračovat.</string>
+    <string name="smoking_check_quit">Ano, nekouřím</string>
+    <string name="smoking_check_still">Ne, stále kouřím</string>
+    <string name="smoking_check_later">Zeptat se později</string>
+    <string name="stop_course_title">Zvažte přerušení kúry</string>
+    <string name="stop_course_text">Pokud se vám nedaří přestat kouřit, příbalový leták doporučuje léčbu ukončit a zkusit to znovu za 2–3 měsíce. Kouření při užívání cytisinu zesiluje nežádoucí účinky nikotinu. Kdy vám máme připomenout?</string>
+    <string name="stop_course_remind_in">Připomenout za %1$d dní</string>
+    <string name="stop_course_continue">Přesto v kúře pokračovat</string>
+    <string name="stop_course_action">Přerušit kúru</string>
+    <string name="stopped_title">Kúra přerušena</string>
+    <string name="stopped_text">Novou kúru vám připomeneme %1$s. Do té doby zkuste kouřit méně a vraťte se, až budete připraveni.</string>
+    <string name="stopped_text_no_date">Začněte novou kúru, až budete připraveni.</string>
+    <string name="start_new_course">Začít novou kúru</string>
+
+    <string name="benefit_title">Proč to stojí za to</string>
+    <string name="benefit_more">Další</string>
+    <string-array name="quit_benefits">
+        <item>Každá vynechaná cigareta snižuje oxid uhelnatý v krvi, plyn, který tělo připravuje o kyslík.</item>
+        <item>Už samotné omezení kouření šetří peníze. Spočítejte, kolik měsíčně utratíte za cigarety, a vynásobte to dvanácti.</item>
+        <item>Každá cigareta zabere 5–7 minut. Půl krabičky denně je víc než hodina vašeho dne.</item>
+        <item>Rodina a přátelé přestanou dýchat pasivní kouř, který škodí zejména dětem a domácím zvířatům.</item>
+        <item>Jdete příkladem: děti nekuřáků začínají kouřit méně často.</item>
+        <item>Domov, auto i oblečení přestanou páchnout kouřem.</item>
+        <item>Dech i vlasy budou vonět svěže, bez žvýkaček a parfémů na zamaskování.</item>
+        <item>Už žádné plánování dne podle cigaretových pauz ani vycházení ven v dešti a zimě.</item>
+        <item>20 minut po poslední cigaretě začne klesat tep a krevní tlak.</item>
+        <item>Po 8 hodinách klesne oxid uhelnatý v krvi na polovinu a hladina kyslíku se vrací k normálu.</item>
+        <item>Během 24 hodin až několika dnů klesne oxid uhelnatý v krvi na normální úroveň a nikotin na nulu.</item>
+        <item>Po 48 hodinách se začnou obnovovat nervová zakončení a zlepšuje se chuť i čich.</item>
+        <item>Jídlo chutná lépe: chuťové pohárky se zotaví během několika dnů po přestání.</item>
+        <item>Po 72 hodinách se lépe dýchá, protože se dýchací cesty uvolní, a přibývá energie.</item>
+        <item>Plíce se začnou čistit od hlenu a dehtu. Dočasný kašel je známkou čištění, ne zhoršení.</item>
+        <item>Abstinenční příznaky jsou nejsilnější v prvních dnech a pak každým dnem slábnou. To nejtěžší přejde.</item>
+        <item>Chuť na cigaretu trvá jen pár minut. Napijte se vody nebo se krátce projděte a přejde.</item>
+        <item>Zuby a nehty přestanou žloutnout.</item>
+        <item>Pokožka dostává víc kyslíku a živin, takže pleť je svěžejší.</item>
+        <item>Jakmile odezní abstinenční příznaky, zlepší se spánek: nikotin vás už v noci nebudí.</item>
+        <item>Během 2–12 týdnů se zlepší krevní oběh, takže chůze i běh jsou snazší.</item>
+        <item>Schody jsou snazší: zadýchávání při běžných činnostech ubývá.</item>
+        <item>Lepší krevní oběh znamená teplejší ruce a nohy.</item>
+        <item>Vrací se čich a ucítíte vůně, na které jste zapomněli.</item>
+        <item>Dásně jsou lépe prokrvené, což snižuje riziko onemocnění dásní a ztráty zubů.</item>
+        <item>Imunita se zotavuje: časem budete méně často chytat nachlazení a záněty dýchacích cest.</item>
+        <item>Rány a modřiny se hojí rychleji, když krev přenáší víc kyslíku.</item>
+        <item>Během 1–9 měsíců ubývá kašle a sípání, protože v plicích dorůstají řasinky.</item>
+        <item>Během 3–9 měsíců se funkce plic může zlepšit až o 10 %.</item>
+        <item>Už 6 týdnů po přestání jsou úzkost, deprese a stres nižší než při dalším kouření.</item>
+        <item>Kouření stres neuleví, ulevuje jen od abstinenčních příznaků. Bez nikotinu se každodenní nálada zlepší.</item>
+        <item>Přestání kouřit zlepšuje plodnost a zvyšuje šanci na početí u žen i mužů.</item>
+        <item>U mužů lepší prokrvení snižuje riziko poruch erekce.</item>
+        <item>Cvičení je příjemnější: do svalů se dostává víc kyslíku.</item>
+        <item>Po 1 roce je riziko infarktu poloviční oproti kuřákovi.</item>
+        <item>Během 5–10 let klesne riziko rakoviny úst, hrdla a hrtanu na polovinu a sníží se riziko mrtvice.</item>
+        <item>Po 10 letech je riziko úmrtí na rakovinu plic zhruba poloviční oproti kuřákovi.</item>
+        <item>Po 15 letech je riziko ischemické choroby srdeční blízké riziku člověka, který nikdy nekouřil.</item>
+        <item>Přestání kouřit snižuje riziko cukrovky 2. typu, osteoporózy, očních onemocnění a demence.</item>
+        <item>Kdo přestane před čtyřicítkou, vyhne se asi 90 % dodatečného rizika úmrtí v důsledku kouření. Nikdy není pozdě, ale čím dřív, tím líp.</item>
+    </string-array>
+    <string name="settings_repeat_minutes">Opakovat, pokud není zapsáno, min</string>
+    <string name="early_pill_title">Příliš brzy?</string>
+    <string name="early_pill_text">Další tableta je na řadě v %1$s. Užívat tablety častěji, než určuje rozpis, se nedoporučuje. Přesto zapsat?</string>
+    <string name="early_pill_confirm">Přesto zapsat</string>
+</resources>

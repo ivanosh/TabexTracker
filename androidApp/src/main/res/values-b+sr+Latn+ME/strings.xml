@@ -201,7 +201,7 @@
     <string name="exact_perm_title">Precizni alarmi</string>
     <string name="exact_perm_text">Da podsjetnici stižu tačno na vrijeme, a ne nekoliko minuta kasnije.</string>
     <string name="dnd_title">Ne uznemiravaj</string>
-    <string name="dnd_text">Opciono. Ako koristite režim Ne uznemiravaj, dodajte Tabex među dozvoljene aplikacije kako bi podsjetnici ipak stizali: Režimi → Ne uznemiravaj → Aplikacije.</string>
+    <string name="dnd_text">Opciono. Ako koristite režim Ne uznemiravaj, dodajte Tabex Tracker među dozvoljene aplikacije kako bi podsjetnici ipak stizali: Režimi → Ne uznemiravaj → Aplikacije.</string>
     <string name="status_allowed">Dozvoljeno</string>
     <string name="open_settings">Otvori podešavanja</string>
     <string name="reminders_not_set_title">Podsjetnici možda neće stići</string>

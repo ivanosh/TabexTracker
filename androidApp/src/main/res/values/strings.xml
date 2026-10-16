@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Tabex Tracker</string>
+    <string name="app_name">Cytisine Tracker</string>
 
     <!-- Notifications -->
     <string name="channel_doses_name">Pill reminders</string>
-    <string name="channel_doses_description">Reminders to take Tabex</string>
-    <string name="notification_title">Time to take Tabex</string>
+    <string name="channel_doses_description">Reminders to take cytisine</string>
+    <string name="notification_title">Time to take cytisine</string>
     <string name="notification_text">Day %1$d · pill %2$d of %3$d</string>
     <string name="notification_action_taken">Taken</string>
 
@@ -68,7 +68,7 @@
     <string name="smoking_today_title">Today is the deadline</string>
     <string name="smoking_today_text">Day 5: stop smoking completely. Get rid of cigarettes, lighters and ashtrays.</string>
     <string name="smoking_none_title">Don\'t smoke</string>
-    <string name="smoking_none_text">Smoking while taking Tabex intensifies the side effects of nicotine (nausea, rapid heartbeat, headache).</string>
+    <string name="smoking_none_text">Smoking while taking cytisine intensifies the side effects of nicotine (nausea, rapid heartbeat, headache).</string>
     <string name="still_smoking_title">Still smoking?</string>
     <string name="still_smoking_text">If you are still smoking after day 5, the instructions advise stopping the course and starting again in 2–3 months. Smoking while on the medication is dangerous because nicotine side effects become stronger.</string>
     <plurals name="leftover_title">
@@ -197,14 +197,14 @@
     <string name="exact_perm_title">Exact alarms</string>
     <string name="exact_perm_text">So reminders arrive right on time, not several minutes late.</string>
     <string name="dnd_title">Do Not Disturb</string>
-    <string name="dnd_text">Optional. If you use Do Not Disturb, add Tabex to its allowed apps so reminders still come through: Modes → Do Not Disturb → Apps.</string>
+    <string name="dnd_text">Optional. If you use Do Not Disturb, add Cytisine Tracker to its allowed apps so reminders still come through: Modes → Do Not Disturb → Apps.</string>
     <string name="status_allowed">Allowed</string>
     <string name="open_settings">Open settings</string>
     <string name="reminders_not_set_title">Reminders may not arrive</string>
     <string name="reminders_not_set_text">Some permissions are missing. Without them you may miss a pill.</string>
     <string name="set_up">Set up</string>
     <string name="settings_notifications">Notification setup</string>
-    <string name="retry_notification_title">Ready to try Tabex again?</string>
+    <string name="retry_notification_title">Ready to try cytisine again?</string>
     <string name="retry_notification_text">A few months have passed. If you still want to quit smoking, you can start a new course.</string>
 
     <!-- Motivation -->
@@ -239,7 +239,7 @@
     <string name="smoking_check_still">No, I still smoke</string>
     <string name="smoking_check_later">Ask me later</string>
     <string name="stop_course_title">Consider pausing the course</string>
-    <string name="stop_course_text">If you can\'t quit smoking, the instructions recommend stopping the treatment and trying again in 2–3 months. Smoking while taking Tabex intensifies the side effects of nicotine. When should we remind you?</string>
+    <string name="stop_course_text">If you can\'t quit smoking, the instructions recommend stopping the treatment and trying again in 2–3 months. Smoking while taking cytisine intensifies the side effects of nicotine. When should we remind you?</string>
     <string name="stop_course_remind_in">Remind me in %1$d days</string>
     <string name="stop_course_continue">Continue the course anyway</string>
     <string name="stop_course_action">Pause the course</string>
