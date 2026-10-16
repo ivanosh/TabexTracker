@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cytisin Tracker</string>
+
+    <string name="channel_doses_name">Tabletten-Erinnerungen</string>
+    <string name="channel_doses_description">Erinnerungen an die Einnahme von Cytisin</string>
+    <string name="notification_title">Zeit für Cytisin</string>
+    <string name="notification_text">Tag %1$d · Tablette %2$d von %3$d</string>
+    <string name="notification_action_taken">Eingenommen</string>
+
+    <string name="tab_today">Heute</string>
+    <string name="tab_course">Kur</string>
+    <string name="tab_guide">Info</string>
+    <string name="settings">Einstellungen</string>
+
+    <string name="done">Fertig</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="close">Schließen</string>
+    <string name="more">Mehr</string>
+    <string name="error_future_time">Diese Uhrzeit ist noch nicht erreicht</string>
+    <string name="duration_days_hours">%1$d T. %2$d Std.</string>
+    <string name="duration_hours_minutes">%1$d Std. %2$d Min.</string>
+    <string name="duration_minutes">%1$d Min.</string>
+    <plurals name="pills">
+        <item quantity="one">%d Tablette</item>
+        <item quantity="other">%d Tabletten</item>
+    </plurals>
+
+    <string name="onboarding_subtitle">Dein Begleiter für die Kur: erinnert dich an jede Tablette und passt den Plan an die Zeiten an, zu denen du sie tatsächlich nimmst.</string>
+    <string name="onboarding_summary_title">Die Kur im Überblick</string>
+    <string name="onboarding_summary_1">• 25 Tage, 100 Tabletten</string>
+    <string name="onboarding_summary_2">• Tag 1–3: 6 Tabletten täglich im Abstand von 2 Stunden; danach weniger Tabletten mit längeren Pausen</string>
+    <string name="onboarding_summary_3">• In den ersten Tagen darfst du zwischen den Tabletten rauchen und reduzierst dabei; spätestens am 5. Tag hörst du auf</string>
+    <string name="onboarding_question">Wie startest du?</string>
+    <string name="onboarding_start_today">Ich beginne heute</string>
+    <string name="onboarding_already_taking">Ich nehme es schon</string>
+    <string name="onboarding_current_day">Welcher Kurtag ist heute?</string>
+    <string name="onboarding_day_hint">Tag %1$d: %2$s. Frühere Tage werden als abgeschlossen markiert.</string>
+    <string name="onboarding_taken_today">Wie viele Tabletten hast du heute schon genommen?</string>
+    <string name="onboarding_last_pill">Letzte Tablette um</string>
+    <string name="onboarding_first_pill_hint">Markiere deine erste Tablette in der App, sobald du sie genommen hast. Die nächsten werden ab dieser Uhrzeit berechnet.</string>
+    <string name="onboarding_start">Kur starten</string>
+    <string name="last_pill_time_title">Uhrzeit der letzten Tablette</string>
+
+    <string name="phase_days">Tag %1$d–%2$d</string>
+    <string name="phase_first">6 Tabletten täglich, alle 2 Stunden</string>
+    <string name="phase_second">5 Tabletten täglich, alle 2,5 Stunden</string>
+    <string name="phase_third">4 Tabletten täglich, alle 3 Stunden</string>
+    <string name="phase_fourth">3 Tabletten täglich, alle 5 Stunden</string>
+    <string name="phase_fifth">1–2 Tabletten täglich</string>
+    <string name="phase_last_day">Letzter Tag: 1 Tablette</string>
+    <string name="phase_tip_first">Tag 1–3: die intensivste Phase, 6 Tabletten täglich im Abstand von 2 Stunden. Rauche nach und nach weniger.</string>
+    <string name="phase_tip_second">Tag 4–12: 5 Tabletten täglich im Abstand von 2,5 Stunden. Hör spätestens am 5. Tag ganz mit dem Rauchen auf.</string>
+    <string name="phase_tip_third">Tag 13–16: 4 Tabletten täglich im Abstand von 3 Stunden.</string>
+    <string name="phase_tip_fourth">Tag 17–20: 3 Tabletten täglich im Abstand von 5 Stunden.</string>
+    <string name="phase_tip_fifth">Tag 21–25: 1–2 Tabletten täglich. Die Zielgerade!</string>
+
+    <string name="smoking_reduce_title">Rauchen ist noch erlaubt</string>
+    <string name="smoking_reduce_text">Du darfst zwischen den Tabletten rauchen, aber reduziere jeden Tag: Die Tablette hilft dir, die Pausen zwischen den Zigaretten zu verlängern. Hör spätestens am %1$d. Tag auf. Verbleibende Tage: %2$d.</string>
+    <string name="smoking_tomorrow_title">Morgen ist Rauchstopp</string>
+    <string name="smoking_tomorrow_text">Laut Packungsbeilage solltest du spätestens am 5. Tag aufhören. Rauche heute so wenig wie möglich und bereite dich vor.</string>
+    <string name="smoking_today_title">Heute ist der letzte Termin</string>
+    <string name="smoking_today_text">Tag 5: Hör ganz mit dem Rauchen auf. Entsorge Zigaretten, Feuerzeuge und Aschenbecher.</string>
+    <string name="smoking_none_title">Nicht rauchen</string>
+    <string name="smoking_none_text">Rauchen während der Einnahme von Cytisin verstärkt die Nebenwirkungen von Nikotin (Übelkeit, Herzrasen, Kopfschmerzen).</string>
+    <string name="still_smoking_title">Rauchst du noch?</string>
+    <string name="still_smoking_text">Wenn du nach dem 5. Tag noch rauchst, rät die Packungsbeilage, die Kur abzubrechen und es in 2–3 Monaten erneut zu versuchen. Rauchen während der Einnahme ist gefährlich, weil die Nebenwirkungen von Nikotin stärker werden.</string>
+    <plurals name="leftover_title">
+        <item quantity="one">%d weitere Tablette passt heute nicht mehr</item>
+        <item quantity="other">%d weitere Tabletten passen heute nicht mehr</item>
+    </plurals>
+    <string name="leftover_text">Die restlichen Tabletten passen vor der Schlafenszeit nicht mehr in den Plan. Verkürze die Abstände nicht und nimm keine zwei Tabletten auf einmal: Überschreite nie die empfohlene Dosis. Mach morgen nach Plan weiter.</string>
+    <string name="important">Wichtig</string>
+    <string name="disclaimer">Die App hilft dir, den Einnahmeplan einzuhalten, und ersetzt keine ärztliche Beratung. Lies vor Beginn der Kur die Packungsbeilage.</string>
+
+    <string name="not_started_title">Die Kur hat noch nicht begonnen</string>
+    <string name="not_started_text">Erster Tag: %1$s.</string>
+    <string name="finished_title">Kur abgeschlossen 🎉</string>
+    <string name="finished_text">Eingenommen: %1$d von %2$d Tabletten. Jetzt ist das Wichtigste, nicht wieder mit dem Rauchen anzufangen.</string>
+    <string name="day_of">Tag %1$d von %2$d</string>
+    <string name="course_progress">Kur: %1$d von %2$d Tabletten</string>
+    <string name="next_pill">Nächste Tablette</string>
+    <string name="time_to_take">Zeit für deine Tablette</string>
+    <string name="pill_n_of">Tablette %1$d von %2$d</string>
+    <string name="late_by">%1$s zu spät</string>
+    <string name="due_in">in %1$s</string>
+    <string name="take_now">Jetzt genommen</string>
+    <string name="take_at_time">Uhrzeit wählen</string>
+    <string name="done_for_today">Das war’s für heute</string>
+    <string name="enough_for_today">Genug für heute</string>
+    <string name="tomorrow_first_pill">Morgen, Tag %1$d: erste Tablette um %2$s</string>
+    <string name="log_manually">Tablette manuell eintragen</string>
+    <string name="cigarettes_today">Zigaretten heute: %1$d</string>
+    <string name="cigarettes_hint">Trag jede ein und sieh zu, wie es weniger wird</string>
+    <string name="smoke_free_for">Rauchfrei seit %1$s</string>
+    <string name="cigarette_add">Zigarette geraucht</string>
+    <string name="taken_today">Heute eingenommen</string>
+    <string name="nothing_logged">Noch nichts eingetragen</string>
+    <string name="dose_row">Tablette %1$d</string>
+    <string name="dose_row_backfilled">Tablette %1$d · beim Start ergänzt</string>
+    <string name="edit_time">Uhrzeit ändern</string>
+    <string name="delete">Löschen</string>
+    <string name="when_taken_title">Wann hast du die Tablette genommen?</string>
+    <string name="edit_dose_title">Einnahmezeit ändern</string>
+    <string name="delete_dose_title">Diese Einnahme löschen?</string>
+    <string name="delete_dose_text">Die um %1$s eingetragene Tablette wird entfernt und der Plan neu berechnet.</string>
+    <string name="allow">Erlauben</string>
+
+    <string name="course_by_day">Nach Tagen · 🚭 Rauchstopp-Frist</string>
+    <string name="course_pills_of">%1$d von %2$d Tabletten</string>
+    <string name="course_days_left">Verbleibende Tage nach heute: %1$d</string>
+    <string name="course_dates">Start: %1$s · Ende: %2$s</string>
+    <plurals name="course_missed">
+        <item quantity="one">Verpasst: %d Tablette</item>
+        <item quantity="other">Verpasst: %d Tabletten</item>
+    </plurals>
+    <string name="course_schedule">Einnahmeplan</string>
+
+    <string name="settings_reminders">Erinnerungen</string>
+    <string name="settings_first_pill">Erste Tablette des Tages</string>
+    <string name="settings_bedtime">Schlafenszeit</string>
+    <string name="settings_bedtime_hint">Ab dieser Uhrzeit bis zum Morgen keine Tabletten und keine Erinnerungen.</string>
+    <plurals name="missed_yesterday_title">
+        <item quantity="one">Gestern wurde %d Tablette verpasst</item>
+        <item quantity="other">Gestern wurden %d Tabletten verpasst</item>
+    </plurals>
+    <string name="missed_yesterday_text">Kein Problem. Nimm keine zusätzlichen Tabletten, um aufzuholen: Halte dich einfach an den heutigen Plan.</string>
+    <string name="repeat_off">Aus</string>
+    <string name="settings_reset">Kur zurücksetzen und neu beginnen</string>
+    <string name="reset_title">Kur zurücksetzen?</string>
+    <string name="reset_text">Der gesamte Verlauf von Tabletten und Zigaretten wird gelöscht.</string>
+    <string name="reset">Zurücksetzen</string>
+
+    <string name="guide_how_title">Einnahme</string>
+    <string-array name="guide_how">
+        <item>Unzerkaut mit reichlich Wasser schlucken.</item>
+        <item>Die Kur dauert 25 Tage: 100 Tabletten mit je 1,5 mg Cytisin.</item>
+        <item>Tag 1–3: 1 Tablette alle 2 Stunden (6 pro Tag).</item>
+        <item>Tag 4–12: alle 2,5 Stunden (5 pro Tag).</item>
+        <item>Tag 13–16: alle 3 Stunden (4 pro Tag).</item>
+        <item>Tag 17–20: alle 5 Stunden (3 pro Tag).</item>
+        <item>Tag 21–25: 1–2 Tabletten pro Tag.</item>
+        <item>Die empfohlene Dosis nicht überschreiten.</item>
+    </string-array>
+    <string name="guide_smoking_title">Rauchen</string>
+    <string-array name="guide_smoking">
+        <item>In den ersten Tagen darfst du zwischen den Tabletten rauchen und dabei schrittweise reduzieren: Die Tablette hilft, die Pausen zwischen den Zigaretten zu verlängern.</item>
+        <item>Hör spätestens am 5. Behandlungstag mit dem Rauchen auf.</item>
+        <item>Rauchen während der Behandlung verstärkt die Nebenwirkungen von Nikotin.</item>
+        <item>Wenn der Rauchstopp nicht gelingt (du rauchst nach dem 5. Tag noch), brich die Kur ab und versuche es in 2–3 Monaten erneut.</item>
+    </string-array>
+    <string name="guide_side_effects_title">Mögliche Nebenwirkungen</string>
+    <string-array name="guide_side_effects">
+        <item>Mundtrockenheit, Übelkeit, veränderter Geschmack und Appetit, Verstopfung oder Durchfall.</item>
+        <item>Kopfschmerzen, Schwindel, Reizbarkeit, Schlafstörungen.</item>
+        <item>Herzrasen, leichter Blutdruckanstieg.</item>
+        <item>Diese Beschwerden sind meist mild und verschwinden von selbst. Wenn sie stark sind, sprich mit einem Arzt.</item>
+    </string-array>
+    <string name="guide_overdose_title">Überdosierung: sofort zum Arzt</string>
+    <string-array name="guide_overdose">
+        <item>Übelkeit, Erbrechen, erweiterte Pupillen, allgemeine Schwäche.</item>
+        <item>Herzrasen, Krampfanfälle, Atemprobleme.</item>
+    </string-array>
+    <string name="guide_contraindications_title">Gegenanzeigen</string>
+    <string-array name="guide_contraindications">
+        <item>Akuter Herzinfarkt, instabile Angina pectoris, kürzlich erlittener Schlaganfall.</item>
+        <item>Schwere Arteriosklerose, Herzrhythmusstörungen, schwerer Bluthochdruck.</item>
+        <item>Schwangerschaft und Stillzeit.</item>
+        <item>Alter unter 18 oder über 65 Jahre.</item>
+        <item>Überempfindlichkeit gegen einen der Bestandteile.</item>
+    </string-array>
+    <string name="guide_caution_title">Vorsicht geboten</string>
+    <string-array name="guide_caution">
+        <item>Koronare Herzkrankheit, Herzinsuffizienz, Bluthochdruck.</item>
+        <item>Magen- oder Zwölffingerdarmgeschwür, Refluxkrankheit (GERD).</item>
+        <item>Nieren- oder Lebererkrankungen, Phäochromozytom, Diabetes, Schizophrenie.</item>
+        <item>Nicht zusammen mit Tuberkulosemedikamenten einnehmen.</item>
+    </string-array>
+
+    <string name="next">Weiter</string>
+    <string name="back">Zurück</string>
+    <string name="notif_setup_title">Erinnerungen einrichten</string>
+    <string name="notif_setup_subtitle">Der Plan funktioniert nur, wenn du keine Tablette verpasst. Gib der App ein paar Berechtigungen, damit Erinnerungen dich immer erreichen.</string>
+    <string name="notif_perm_title">Benachrichtigungen</string>
+    <string name="notif_perm_text">Nötig, um dich an jede Tablette zu erinnern.</string>
+    <string name="exact_perm_title">Exakte Wecker</string>
+    <string name="exact_perm_text">Damit Erinnerungen pünktlich kommen und nicht ein paar Minuten zu spät.</string>
+    <string name="dnd_title">Bitte nicht stören</string>
+    <string name="dnd_text">Optional. Wenn du „Bitte nicht stören“ nutzt, füge Cytisin Tracker zu den erlaubten Apps hinzu, damit Erinnerungen trotzdem ankommen: Modi → Bitte nicht stören → Apps.</string>
+    <string name="status_allowed">Erlaubt</string>
+    <string name="open_settings">Einstellungen öffnen</string>
+    <string name="reminders_not_set_title">Erinnerungen kommen evtl. nicht an</string>
+    <string name="reminders_not_set_text">Einige Berechtigungen fehlen. Ohne sie verpasst du vielleicht eine Tablette.</string>
+    <string name="set_up">Einrichten</string>
+    <string name="settings_notifications">Benachrichtigungen einrichten</string>
+    <string name="retry_notification_title">Bereit für einen neuen Versuch mit Cytisin?</string>
+    <string name="retry_notification_text">Ein paar Monate sind vergangen. Wenn du immer noch mit dem Rauchen aufhören möchtest, kannst du eine neue Kur beginnen.</string>
+
+    <string name="milestone_continue">Weiter so</string>
+    <string name="milestone_first_title">Der Weg hat begonnen</string>
+    <string name="milestone_first_text">Erste Tablette eingetragen. Jede weitere bringt dich einem Leben ohne Zigaretten näher.</string>
+    <string name="milestone_day_title">Tag %1$d geschafft!</string>
+    <string name="milestone_day_text">Alle heutigen Tabletten sind genommen. Starke Disziplin! Verbleibende Tage: %1$d.</string>
+    <string name="milestone_quit_day_title">Rauchstopp-Tag gemeistert</string>
+    <string name="milestone_quit_day_text">Tag 5 liegt hinter dir, und das war der schwerste Teil. Ab jetzt ist jeder Tag ohne Zigaretten ein Sieg.</string>
+    <string name="milestone_phase_title">Phase geschafft</string>
+    <string name="milestone_phase_text">Ab morgen wird der Plan leichter: %1$s.</string>
+    <string name="milestone_half_title">Halbzeit</string>
+    <string name="milestone_half_text">50 Tabletten liegen hinter dir. Weiter so, die zweite Hälfte ist leichter.</string>
+    <string name="milestone_complete_title">Kur geschafft!</string>
+    <string name="milestone_complete_text">25 Tage, erledigt. Du hast es geschafft! Halte dich von Zigaretten fern: Den schwersten Kampf hast du schon gewonnen.</string>
+    <string-array name="motivation">
+        <item>Weiter so! 💪</item>
+        <item>Super, genau nach Plan!</item>
+        <item>Einen Schritt näher am rauchfreien Leben.</item>
+        <item>Du machst das großartig!</item>
+        <item>Jede Tablette zählt. Gut gemacht!</item>
+        <item>Bleib stark, du schaffst das!</item>
+        <item>So ist es richtig! 🙌</item>
+        <item>Deine Lunge sagt Danke.</item>
+    </string-array>
+
+    <string name="smoking_check_title">Tag %1$d: Hast du mit dem Rauchen aufgehört?</string>
+    <string name="smoking_check_text">Laut Packungsbeilage sollte das Rauchen bis zum 5. Tag aufhören. Eine ehrliche Antwort hilft zu entscheiden, ob die Kur fortgesetzt wird.</string>
+    <string name="smoking_check_quit">Ja, ich rauche nicht</string>
+    <string name="smoking_check_still">Nein, ich rauche noch</string>
+    <string name="smoking_check_later">Später fragen</string>
+    <string name="stop_course_title">Kur pausieren?</string>
+    <string name="stop_course_text">Wenn du nicht aufhören kannst, empfiehlt die Packungsbeilage, die Behandlung abzubrechen und es in 2–3 Monaten erneut zu versuchen. Rauchen während der Einnahme von Cytisin verstärkt die Nebenwirkungen von Nikotin. Wann sollen wir dich erinnern?</string>
+    <string name="stop_course_remind_in">In %1$d Tagen erinnern</string>
+    <string name="stop_course_continue">Kur trotzdem fortsetzen</string>
+    <string name="stop_course_action">Kur pausieren</string>
+    <string name="stopped_title">Kur pausiert</string>
+    <string name="stopped_text">Wir erinnern dich am %1$s an eine neue Kur. Versuch bis dahin, weniger zu rauchen, und komm zurück, wenn du bereit bist.</string>
+    <string name="stopped_text_no_date">Starte eine neue Kur, wann immer du bereit bist.</string>
+    <string name="start_new_course">Neue Kur starten</string>
+
+    <string name="benefit_title">Warum es sich lohnt</string>
+    <string name="benefit_more">Noch einer</string>
+    <string-array name="quit_benefits">
+        <item>Jede ausgelassene Zigarette senkt das Kohlenmonoxid in deinem Blut, das Gas, das deinem Körper Sauerstoff raubt.</item>
+        <item>Schon das Reduzieren spart Geld. Rechne aus, was du im Monat für Zigaretten ausgibst, und nimm es mal zwölf.</item>
+        <item>Jede Zigarette dauert 5–7 Minuten. Eine halbe Schachtel am Tag ergibt mehr als eine Stunde deines Tages.</item>
+        <item>Familie und Freunde atmen keinen Passivrauch mehr ein, der besonders für Kinder und Haustiere schädlich ist.</item>
+        <item>Du bist ein Vorbild: Kinder von Nichtrauchern fangen seltener mit dem Rauchen an.</item>
+        <item>Wohnung, Auto und Kleidung riechen nicht mehr nach Rauch.</item>
+        <item>Atem und Haare riechen frisch, ganz ohne Kaugummi oder Parfüm zum Überdecken.</item>
+        <item>Kein Planen des Tages mehr um Raucherpausen herum, kein Rausgehen bei Regen und Kälte.</item>
+        <item>20 Minuten nach der letzten Zigarette beginnen Puls und Blutdruck zu sinken.</item>
+        <item>Nach 8 Stunden halbiert sich das Kohlenmonoxid im Blut, und der Sauerstoffgehalt normalisiert sich.</item>
+        <item>Innerhalb von 24 Stunden bis zu einigen Tagen sinkt das Kohlenmonoxid im Blut auf Normalwerte und das Nikotin auf null.</item>
+        <item>Nach 48 Stunden beginnen sich die Nervenenden zu erholen, Geschmack und Geruch werden besser.</item>
+        <item>Essen schmeckt besser: Die Geschmacksknospen erholen sich wenige Tage nach dem Rauchstopp.</item>
+        <item>Nach 72 Stunden fällt das Atmen leichter, weil sich die Atemwege entspannen, und die Energie nimmt zu.</item>
+        <item>Die Lunge beginnt, Schleim und Teer abzubauen. Vorübergehender Husten ist ein Zeichen der Reinigung, keine Verschlechterung.</item>
+        <item>Der Nikotinentzug ist in den ersten Tagen am stärksten und wird dann jeden Tag schwächer. Das Schwerste geht vorbei.</item>
+        <item>Ein Rauchverlangen dauert nur wenige Minuten. Trink etwas Wasser oder geh ein paar Schritte, und es vergeht.</item>
+        <item>Zähne und Fingernägel werden nicht mehr gelb.</item>
+        <item>Die Haut bekommt mehr Sauerstoff und Nährstoffe, dein Teint wird frischer.</item>
+        <item>Ist der Entzug vorbei, schläfst du besser: Nikotin weckt dich nachts nicht mehr.</item>
+        <item>Innerhalb von 2–12 Wochen verbessert sich die Durchblutung, Gehen und Laufen fallen leichter.</item>
+        <item>Treppen werden leichter: Die Atemnot bei Alltagsaktivitäten nimmt ab.</item>
+        <item>Bessere Durchblutung bedeutet wärmere Hände und Füße.</item>
+        <item>Dein Geruchssinn kehrt zurück, und du bemerkst Düfte, die du vergessen hattest.</item>
+        <item>Dein Zahnfleisch wird besser durchblutet, das senkt das Risiko für Zahnfleischerkrankungen und Zahnverlust.</item>
+        <item>Dein Immunsystem erholt sich: Mit der Zeit bekommst du seltener Erkältungen und Bronchitis.</item>
+        <item>Wunden und blaue Flecken heilen schneller, wenn dein Blut mehr Sauerstoff transportiert.</item>
+        <item>Innerhalb von 1–9 Monaten nehmen Husten und pfeifende Atmung ab, weil die Flimmerhärchen in der Lunge nachwachsen.</item>
+        <item>Innerhalb von 3–9 Monaten kann sich die Lungenfunktion um bis zu 10 % verbessern.</item>
+        <item>Schon 6 Wochen nach dem Rauchstopp sind Angst, Depression und Stress geringer als bei weiterem Rauchen.</item>
+        <item>Rauchen baut keinen Stress ab, es lindert nur den Nikotinentzug. Ohne Nikotin wird die Stimmung im Alltag besser.</item>
+        <item>Der Rauchstopp verbessert die Fruchtbarkeit und erhöht bei Frauen wie Männern die Chance auf eine Schwangerschaft.</item>
+        <item>Bei Männern senkt die bessere Durchblutung das Risiko für Erektionsstörungen.</item>
+        <item>Sport fühlt sich besser an: Mehr Sauerstoff erreicht deine Muskeln.</item>
+        <item>Nach 1 Jahr ist dein Herzinfarktrisiko nur noch halb so hoch wie das eines Rauchers.</item>
+        <item>Innerhalb von 5–10 Jahren halbiert sich das Risiko für Mund-, Rachen- und Kehlkopfkrebs, und das Schlaganfallrisiko sinkt.</item>
+        <item>Nach 10 Jahren ist das Risiko, an Lungenkrebs zu sterben, etwa halb so hoch wie bei einem Raucher.</item>
+        <item>Nach 15 Jahren ist das Risiko für koronare Herzkrankheit fast so niedrig wie bei jemandem, der nie geraucht hat.</item>
+        <item>Der Rauchstopp senkt das Risiko für Typ-2-Diabetes, Osteoporose, Augenerkrankungen und Demenz.</item>
+        <item>Wer vor 40 aufhört, vermeidet etwa 90 % des zusätzlichen Sterberisikos durch Rauchen. Es ist nie zu spät, aber je früher, desto besser.</item>
+    </string-array>
+    <string name="settings_repeat_minutes">Wiederholen, falls nicht eingetragen, Min.</string>
+    <string name="early_pill_title">Zu früh?</string>
+    <string name="early_pill_text">Die nächste Tablette ist um %1$s fällig. Tabletten häufiger als nach Plan zu nehmen wird nicht empfohlen. Trotzdem eintragen?</string>
+    <string name="early_pill_confirm">Trotzdem eintragen</string>
+</resources>

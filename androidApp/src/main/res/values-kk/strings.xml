@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Табекс Трекер</string>
+
+    <string name="channel_doses_name">Таблетка қабылдау</string>
+    <string name="channel_doses_description">Табексті қабылдау туралы еске салғыштар</string>
+    <string name="notification_title">Табексті қабылдау уақыты</string>
+    <string name="notification_text">%1$d-күн · таблетка %2$d / %3$d</string>
+    <string name="notification_action_taken">Қабылдадым</string>
+
+    <string name="tab_today">Бүгін</string>
+    <string name="tab_course">Курс</string>
+    <string name="tab_guide">Нұсқаулық</string>
+    <string name="settings">Баптаулар</string>
+
+    <string name="done">Дайын</string>
+    <string name="cancel">Бас тарту</string>
+    <string name="close">Жабу</string>
+    <string name="more">Көбірек</string>
+    <string name="error_future_time">Бұл уақыт әлі келген жоқ</string>
+    <string name="duration_days_hours">%1$d күн %2$d сағ</string>
+    <string name="duration_hours_minutes">%1$d сағ %2$d мин</string>
+    <string name="duration_minutes">%1$d мин</string>
+    <plurals name="pills">
+        <item quantity="one">%d таблетка</item>
+        <item quantity="other">%d таблетка</item>
+    </plurals>
+
+    <string name="onboarding_subtitle">Курс көмекшісі: әр таблетканы еске салады және кестені нақты қабылдау уақытына қарай бейімдейді.</string>
+    <string name="onboarding_summary_title">Курс қысқаша</string>
+    <string name="onboarding_summary_1">• 25 күн, 100 таблетка</string>
+    <string name="onboarding_summary_2">• 1–3-күндер: күніне 6 таблетка, 2 сағат аралықпен; кейін таблетка азаяды, үзілістер ұзарады</string>
+    <string name="onboarding_summary_3">• Алғашқы күндері темекіні біртіндеп азайта отырып, таблеткалар арасында шегуге болады; 5-күннен кешіктірмей тастау керек</string>
+    <string name="onboarding_question">Неден бастаймыз?</string>
+    <string name="onboarding_start_today">Бүгін бастаймын</string>
+    <string name="onboarding_already_taking">Қазірдің өзінде қабылдап жүрмін</string>
+    <string name="onboarding_current_day">Бүгін курстың нешінші күні?</string>
+    <string name="onboarding_day_hint">%1$d-күн: %2$s. Алдыңғы күндер өткен деп белгіленеді.</string>
+    <string name="onboarding_taken_today">Бүгін неше таблетка қабылдадыңыз?</string>
+    <string name="onboarding_last_pill">Соңғы таблетка уақыты</string>
+    <string name="onboarding_first_pill_hint">Алғашқы таблетканы ішкен бойда қолданбада белгілеңіз. Келесілері осы уақыттан бастап есептеледі.</string>
+    <string name="onboarding_start">Курсты бастау</string>
+    <string name="last_pill_time_title">Соңғы таблетка уақыты</string>
+
+    <string name="phase_days">%1$d–%2$d-күндер</string>
+    <string name="phase_first">Күніне 6 таблетка, 2 сағат аралықпен</string>
+    <string name="phase_second">Күніне 5 таблетка, 2,5 сағат аралықпен</string>
+    <string name="phase_third">Күніне 4 таблетка, 3 сағат аралықпен</string>
+    <string name="phase_fourth">Күніне 3 таблетка, 5 сағат аралықпен</string>
+    <string name="phase_fifth">Күніне 1–2 таблетка</string>
+    <string name="phase_last_day">Соңғы күн: 1 таблетка</string>
+    <string name="phase_tip_first">1–3-күндер: ең қарқынды кезең — күніне 6 таблетка, 2 сағат аралықпен. Темекіні біртіндеп азайтыңыз.</string>
+    <string name="phase_tip_second">4–12-күндер: күніне 5 таблетка, 2,5 сағат аралықпен. Темекіні 5-күннен кешіктірмей толық тастаңыз.</string>
+    <string name="phase_tip_third">13–16-күндер: күніне 4 таблетка, 3 сағат аралықпен.</string>
+    <string name="phase_tip_fourth">17–20-күндер: күніне 3 таблетка, 5 сағат аралықпен.</string>
+    <string name="phase_tip_fifth">21–25-күндер: күніне 1–2 таблетка. Мәреге аз қалды!</string>
+
+    <string name="smoking_reduce_title">Әзірге шегуге болады</string>
+    <string name="smoking_reduce_text">Таблеткалар арасында шегуге болады, бірақ күн сайын темекі санын азайтыңыз: таблетка олардың арасындағы үзілісті ұзартуға көмектеседі. %1$d-күннен кешіктірмей тастау керек. Қалған күндер: %2$d.</string>
+    <string name="smoking_tomorrow_title">Ертең — темекіден бас тарту күні</string>
+    <string name="smoking_tomorrow_text">Нұсқаулық темекіні 5-күннен кешіктірмей тастауды ұсынады. Бүгін темекіні барынша азайтып, дайындалыңыз.</string>
+    <string name="smoking_today_title">Бүгін — соңғы мерзім</string>
+    <string name="smoking_today_text">5-күн: темекі шегуді толық тоқтатыңыз. Темекі, оттық пен күлсалғыштарды алып тастаңыз.</string>
+    <string name="smoking_none_title">Темекі шекпеңіз</string>
+    <string name="smoking_none_text">Табексті қабылдау кезінде темекі шегу никотиннің жанама әсерлерін күшейтеді (жүрек айну, жүрек соғуының жиілеуі, бас ауруы).</string>
+    <string name="still_smoking_title">Әлі шегесіз бе?</string>
+    <string name="still_smoking_text">Егер 5-күннен кейін де шегіп жүрсеңіз, нұсқаулық курсты тоқтатып, оны 2–3 айдан кейін қайталауға кеңес береді. Препаратты қабылдау кезінде шегу қауіпті — никотиннің жанама әсерлері күшейеді.</string>
+    <plurals name="leftover_title">
+        <item quantity="one">Бүгін тағы %d таблеткаға үлгермейсіз</item>
+        <item quantity="other">Бүгін тағы %d таблеткаға үлгермейсіз</item>
+    </plurals>
+    <string name="leftover_text">Қалған таблеткалар ұйқы уақытына дейінгі кестеге сыймайды. Аралықтарды қысқартпаңыз және екі таблетканы бірден ішпеңіз: ұсынылған дозадан асыруға болмайды. Ертең кесте бойынша жалғастырыңыз.</string>
+    <string name="important">Маңызды</string>
+    <string name="disclaimer">Қолданба қабылдау кестесін сақтауға көмектеседі және дәрігер кеңесін алмастырмайды. Курсты бастамас бұрын препараттың нұсқаулығын оқыңыз.</string>
+
+    <string name="not_started_title">Курс әлі басталған жоқ</string>
+    <string name="not_started_text">Бірінші күн — %1$s.</string>
+    <string name="finished_title">Курс аяқталды 🎉</string>
+    <string name="finished_text">Қабылданды: %1$d / %2$d таблетка. Енді ең бастысы — темекіге қайта оралмау.</string>
+    <string name="day_of">Күн %1$d / %2$d</string>
+    <string name="course_progress">Курс: %1$d / %2$d таблетка</string>
+    <string name="next_pill">Келесі таблетка</string>
+    <string name="time_to_take">Таблетка ішу уақыты</string>
+    <string name="pill_n_of">Таблетка %1$d / %2$d</string>
+    <string name="late_by">кешігу: %1$s</string>
+    <string name="due_in">%1$s қалды</string>
+    <string name="take_now">Қазір қабылдадым</string>
+    <string name="take_at_time">Уақытты көрсету</string>
+    <string name="done_for_today">Бүгінге бәрі осы</string>
+    <string name="enough_for_today">Бүгінге жеткілікті</string>
+    <string name="tomorrow_first_pill">Ертең, %1$d-күн: бірінші таблетка %2$s</string>
+    <string name="log_manually">Қабылдауды қолмен белгілеу</string>
+    <string name="cigarettes_today">Бүгінгі темекі: %1$d</string>
+    <string name="cigarettes_hint">Әрқайсысын белгілеңіз — шегудің азайғанын көресіз</string>
+    <string name="smoke_free_for">Темекісіз: %1$s</string>
+    <string name="cigarette_add">Темекі шектім</string>
+    <string name="taken_today">Бүгін қабылданды</string>
+    <string name="nothing_logged">Әзірге ештеңе белгіленбеген</string>
+    <string name="dose_row">Таблетка %1$d</string>
+    <string name="dose_row_backfilled">Таблетка %1$d · бастауда қосылды</string>
+    <string name="edit_time">Уақытты өзгерту</string>
+    <string name="delete">Жою</string>
+    <string name="when_taken_title">Таблетканы қашан қабылдадыңыз?</string>
+    <string name="edit_dose_title">Қабылдау уақытын өзгерту</string>
+    <string name="delete_dose_title">Бұл қабылдауды жою керек пе?</string>
+    <string name="delete_dose_text">%1$s уақытындағы таблетка жазбасы жойылып, кесте қайта есептеледі.</string>
+    <string name="allow">Рұқсат беру</string>
+
+    <string name="course_by_day">Күндер бойынша · 🚭 — темекіні тастаудың соңғы мерзімі</string>
+    <string name="course_pills_of">%1$d / %2$d таблетка</string>
+    <string name="course_days_left">Бүгіннен кейін қалған күндер: %1$d</string>
+    <string name="course_dates">Басы: %1$s · соңы: %2$s</string>
+    <plurals name="course_missed">
+        <item quantity="one">Өткізіп алынды: %d таблетка</item>
+        <item quantity="other">Өткізіп алынды: %d таблетка</item>
+    </plurals>
+    <string name="course_schedule">Қабылдау кестесі</string>
+
+    <string name="settings_reminders">Еске салғыштар</string>
+    <string name="settings_first_pill">Күннің бірінші таблеткасы</string>
+    <string name="settings_bedtime">Ұйқы уақыты</string>
+    <string name="settings_bedtime_hint">Осы уақыттан бастап таңға дейін таблетка да, еске салғыш та жоқ.</string>
+    <plurals name="missed_yesterday_title">
+        <item quantity="one">Кеше %d таблетка өткізіп алынды</item>
+        <item quantity="other">Кеше %d таблетка өткізіп алынды</item>
+    </plurals>
+    <string name="missed_yesterday_text">Ештеңе етпейді. Қуып жету үшін артық таблетка ішпеңіз: бүгінгі кестені ұстаныңыз.</string>
+    <string name="repeat_off">Өшірулі</string>
+    <string name="settings_reset">Курсты қалпына келтіріп, қайта бастау</string>
+    <string name="reset_title">Курсты қалпына келтіру керек пе?</string>
+    <string name="reset_text">Таблеткалар мен темекілердің бүкіл тарихы жойылады.</string>
+    <string name="reset">Қалпына келтіру</string>
+
+    <string name="guide_how_title">Қалай қабылдау керек</string>
+    <string-array name="guide_how">
+        <item>Тұтастай жұтып, жеткілікті мөлшерде сумен ішіңіз.</item>
+        <item>Курс 25 күнге созылады: 1,5 мг цитизиннен 100 таблетка.</item>
+        <item>1–3-күндер: әр 2 сағат сайын 1 таблеткадан (күніне 6).</item>
+        <item>4–12-күндер: әр 2,5 сағат сайын (күніне 5).</item>
+        <item>13–16-күндер: әр 3 сағат сайын (күніне 4).</item>
+        <item>17–20-күндер: әр 5 сағат сайын (күніне 3).</item>
+        <item>21–25-күндер: күніне 1–2 таблетка.</item>
+        <item>Ұсынылған дозадан асырмаңыз.</item>
+    </string-array>
+    <string name="guide_smoking_title">Темекі шегу</string>
+    <string-array name="guide_smoking">
+        <item>Алғашқы күндері темекіні біртіндеп азайта отырып, таблеткалар арасында шегуге болады: таблетка темекілер арасындағы үзілісті ұзартуға көмектеседі.</item>
+        <item>Темекіні емделудің 5-күнінен кешіктірмей тастаңыз.</item>
+        <item>Емделу кезінде темекі шегу никотиннің жанама әсерлерін күшейтеді.</item>
+        <item>Егер тастай алмасаңыз (5-күннен кейін де шегіп жүрсеңіз), курсты тоқтатып, 2–3 айдан кейін қайта көріңіз.</item>
+    </string-array>
+    <string name="guide_side_effects_title">Ықтимал жанама әсерлер</string>
+    <string-array name="guide_side_effects">
+        <item>Ауыздың құрғауы, жүрек айну, дәм мен тәбеттің өзгеруі, іш қату немесе диарея.</item>
+        <item>Бас ауруы, бас айналу, ашуланшақтық, ұйқының бұзылуы.</item>
+        <item>Жүрек соғуының жиілеуі, қан қысымының сәл көтерілуі.</item>
+        <item>Бұл әсерлер әдетте жеңіл болады және өздігінен өтеді. Егер олар қатты болса, дәрігерге қаралыңыз.</item>
+    </string-array>
+    <string name="guide_overdose_title">Артық доза: дереу дәрігерге қаралыңыз</string>
+    <string-array name="guide_overdose">
+        <item>Жүрек айну, құсу, қарашықтардың кеңеюі, жалпы әлсіздік.</item>
+        <item>Жүрек соғуының жиілеуі, құрысулар, тыныс алудың бұзылуы.</item>
+    </string-array>
+    <string name="guide_contraindications_title">Қарсы көрсетілімдер</string>
+    <string-array name="guide_contraindications">
+        <item>Жедел миокард инфарктісі, тұрақсыз стенокардия, жақында болған инсульт.</item>
+        <item>Айқын атеросклероз, аритмиялар, ауыр артериялық гипертензия.</item>
+        <item>Жүктілік және бала емізу кезеңі.</item>
+        <item>18 жасқа дейін немесе 65 жастан жоғары.</item>
+        <item>Кез келген құрамдас бөлікке жоғары сезімталдық.</item>
+    </string-array>
+    <string name="guide_caution_title">Сақтықпен</string>
+    <string-array name="guide_caution">
+        <item>Жүректің ишемиялық ауруы, жүрек жеткіліксіздігі, артериялық гипертензия.</item>
+        <item>Асқазан немесе он екі елі ішек жарасы, ГЭРА.</item>
+        <item>Бүйрек немесе бауыр аурулары, феохромоцитома, қант диабеті, шизофрения.</item>
+        <item>Туберкулезге қарсы дәрілермен бірге қабылдамаңыз.</item>
+    </string-array>
+
+    <string name="next">Келесі</string>
+    <string name="back">Артқа</string>
+    <string name="notif_setup_title">Еске салғыштарды баптау</string>
+    <string name="notif_setup_subtitle">Кесте таблеткаларды өткізіп алмағанда ғана жұмыс істейді. Еске салғыштар әрдайым жетуі үшін қолданбаға бірнеше рұқсат беріңіз.</string>
+    <string name="notif_perm_title">Хабарландырулар</string>
+    <string name="notif_perm_text">Әр таблетканы еске салу үшін қажет.</string>
+    <string name="exact_perm_title">Дәл оятқыштар</string>
+    <string name="exact_perm_text">Еске салғыштар бірнеше минут кешікпей, дәл уақытында келуі үшін.</string>
+    <string name="dnd_title">Мазаламау</string>
+    <string name="dnd_text">Міндетті емес. Егер «Мазаламау» режимін қолдансаңыз, еске салғыштар бәрібір келуі үшін Табекс Трекерді рұқсат етілген қолданбаларға қосыңыз: Режимдер → Мазаламау → Қолданбалар.</string>
+    <string name="status_allowed">Рұқсат етілген</string>
+    <string name="open_settings">Баптауларды ашу</string>
+    <string name="reminders_not_set_title">Еске салғыштар келмеуі мүмкін</string>
+    <string name="reminders_not_set_text">Кейбір рұқсаттар жоқ. Оларсыз таблетканы өткізіп алуыңыз мүмкін.</string>
+    <string name="set_up">Баптау</string>
+    <string name="settings_notifications">Хабарландыруларды баптау</string>
+    <string name="retry_notification_title">Табексті қайта көруге дайынсыз ба?</string>
+    <string name="retry_notification_text">Бірнеше ай өтті. Егер әлі де темекіні тастағыңыз келсе, жаңа курс бастай аласыз.</string>
+
+    <string name="milestone_continue">Жалғастыру</string>
+    <string name="milestone_first_title">Жол басталды</string>
+    <string name="milestone_first_text">Бірінші таблетка белгіленді. Әр келесісі сізді темекісіз өмірге жақындатады.</string>
+    <string name="milestone_day_title">%1$d-күн аяқталды!</string>
+    <string name="milestone_day_text">Бүгінгі таблеткалардың бәрі қабылданды. Керемет тәртіп! Қалған күндер: %1$d.</string>
+    <string name="milestone_quit_day_title">Бас тарту күні жеңілді</string>
+    <string name="milestone_quit_day_text">5-күн артта қалды, ал бұл ең қиыны еді. Енді темекісіз әр күн — жеңіс.</string>
+    <string name="milestone_phase_title">Кезең аяқталды</string>
+    <string name="milestone_phase_text">Ертеңнен бастап кесте жеңілдейді: %1$s.</string>
+    <string name="milestone_half_title">Жолдың жартысы</string>
+    <string name="milestone_half_text">50 таблетка артта қалды. Осылай жалғастырыңыз, екінші жартысы жеңілірек.</string>
+    <string name="milestone_complete_title">Курс аяқталды!</string>
+    <string name="milestone_complete_text">25 күн артта. Сіз мұны жасадыңыз! Темекіден аулақ болыңыз: ең қиын шайқаста сіз әлдеқашан жеңдіңіз.</string>
+    <string-array name="motivation">
+        <item>Осылай жалғастырыңыз! 💪</item>
+        <item>Керемет, дәл кесте бойынша!</item>
+        <item>Түтінсіз өмірге тағы бір қадам жақын.</item>
+        <item>Сізде бәрі жақсы шығып жатыр!</item>
+        <item>Әр таблетка маңызды. Жарайсыз!</item>
+        <item>Берік болыңыз, сіз мұны істей аласыз!</item>
+        <item>Міне, осындай рух! 🙌</item>
+        <item>Өкпеңіз сізге рахмет айтады.</item>
+    </string-array>
+
+    <string name="smoking_check_title">%1$d-күн: темекіні тастадыңыз ба?</string>
+    <string name="smoking_check_text">Нұсқаулық бойынша темекіні 5-күннен кешіктірмей тастау керек. Шынайы жауап курсты жалғастыру-жалғастырмауды шешуге көмектеседі.</string>
+    <string name="smoking_check_quit">Иә, шекпеймін</string>
+    <string name="smoking_check_still">Жоқ, әлі шегемін</string>
+    <string name="smoking_check_later">Кейінірек сұрау</string>
+    <string name="stop_course_title">Курсты тоқтата тұрған жөн</string>
+    <string name="stop_course_text">Егер темекіні тастай алмасаңыз, нұсқаулық емделуді тоқтатып, оны 2–3 айдан кейін қайталауды ұсынады. Табексті қабылдау кезінде темекі шегу никотиннің жанама әсерлерін күшейтеді. Сізге қашан еске салайық?</string>
+    <string name="stop_course_remind_in">%1$d күннен кейін еске салу</string>
+    <string name="stop_course_continue">Курсты бәрібір жалғастыру</string>
+    <string name="stop_course_action">Курсты тоқтата тұру</string>
+    <string name="stopped_title">Курс тоқтатылды</string>
+    <string name="stopped_text">Жаңа курс туралы %1$s еске саламыз. Оған дейін азырақ шегуге тырысыңыз және дайын болғанда оралыңыз.</string>
+    <string name="stopped_text_no_date">Дайын болғанда жаңа курс бастаңыз.</string>
+    <string name="start_new_course">Жаңа курс бастау</string>
+
+    <string name="benefit_title">Бұл неге тұрарлық</string>
+    <string name="benefit_more">Тағы біреуі</string>
+    <string-array name="quit_benefits">
+        <item>Шекпеген әр темекі қандағы көміртек тотығын азайтады, ал бұл газ ағзаны оттегіден айырады.</item>
+        <item>Темекіні азайтудың өзі ақша үнемдейді. Айына темекіге қанша жұмсайтыныңызды есептеп, он екіге көбейтіңіз.</item>
+        <item>Әр темекі 5–7 минут алады. Күніне жарты қорап — күніне бір сағаттан астам уақыт.</item>
+        <item>Отбасыңыз бен достарыңыз енді пассивті түтінмен тыныс алмайды, ал ол әсіресе балалар мен үй жануарларына зиянды.</item>
+        <item>Сіз үлгі көрсетесіз: темекі шекпейтін ата-аналардың балалары темекіге сирек әуестенеді.</item>
+        <item>Үйіңізден, көлігіңізден және киіміңізден түтін иісі кетеді.</item>
+        <item>Тынысыңыз бен шашыңыз сағыз бен иіссусыз-ақ таза иіс береді.</item>
+        <item>Енді күніңізді темекі үзілістеріне қарай жоспарлап, жаңбыр мен суықта сыртқа шығудың қажеті жоқ.</item>
+        <item>Соңғы темекіден 20 минут өткен соң жүрек соғуы мен қан қысымы төмендей бастайды.</item>
+        <item>8 сағаттан кейін қандағы көміртек тотығы екі есе азайып, оттегі деңгейі қалыпқа келе бастайды.</item>
+        <item>Бір тәуліктен бірнеше күнге дейін қандағы көміртек тотығы қалыпқа түседі, ал никотин нөлге дейін азаяды.</item>
+        <item>48 сағаттан кейін жүйке ұштары қалпына келе бастайды, дәм мен иіс сезу жақсарады.</item>
+        <item>Тамақ дәмдірек болады: дәм рецепторлары темекіні тастағаннан кейін бірнеше күнде қалпына келеді.</item>
+        <item>72 сағаттан кейін тыныс жолдары босаңсып, тыныс алу жеңілдейді, ал қуат көбейеді.</item>
+        <item>Өкпе шырыш пен шайырдан тазара бастайды. Уақытша жөтел — нашарлаудың емес, тазарудың белгісі.</item>
+        <item>Никотинге деген абстиненция алғашқы күндері ең күшті болады, содан кейін күн сайын әлсірейді. Ең қиыны өтеді.</item>
+        <item>Темекіге құштарлық бірнеше минутқа ғана созылады. Су ішіңіз немесе аздап серуендеңіз — ол өтіп кетеді.</item>
+        <item>Тістеріңіз бен тырнақтарыңыз сарғаюды доғарады.</item>
+        <item>Теріге оттегі мен қоректік заттар көбірек жетеді, сондықтан өңіңіз жарқырай түседі.</item>
+        <item>Абстиненция өткен соң ұйқы жақсарады: никотин енді түнде оятпайды.</item>
+        <item>2–12 аптада қан айналымы жақсарып, жаяу жүру мен жүгіру жеңілдейді.</item>
+        <item>Баспалдақпен көтерілу жеңілдейді: күнделікті істер кезіндегі ентігу азаяды.</item>
+        <item>Жақсы қан айналымы — жылы қол мен аяқ.</item>
+        <item>Иіс сезу қайтып келеді, ұмытылған иістерді қайта сезесіз.</item>
+        <item>Қызыл иекке қан жақсы келеді, бұл қызыл иек аурулары мен тіс түсу қаупін азайтады.</item>
+        <item>Иммунитет қалпына келеді: уақыт өте келе суық тию мен бронхитпен сирек ауырасыз.</item>
+        <item>Қан оттегіні көбірек тасымалдағанда жаралар мен көгерген жерлер тезірек жазылады.</item>
+        <item>1–9 айда өкпедегі кірпікшелер қайта өскендіктен жөтел мен ысқырықты тыныс азаяды.</item>
+        <item>3–9 айда өкпе қызметі 10%-ға дейін жақсаруы мүмкін.</item>
+        <item>Тастағаннан кейін 6 аптада-ақ мазасыздық, депрессия және стресс шегуді жалғастырғандармен салыстырғанда азаяды.</item>
+        <item>Темекі стрессті баспайды, ол тек никотинге деген абстиненцияны басады. Никотинсіз күнделікті көңіл күй жақсарады.</item>
+        <item>Темекіні тастау әйелдерде де, ерлерде де ұрпақ көру қабілетін жақсартып, бала көтеру мүмкіндігін арттырады.</item>
+        <item>Ерлерде қан айналымының жақсаруы эректильді дисфункция қаупін азайтады.</item>
+        <item>Жаттығу жеңілірек болады: бұлшықеттерге оттегі көбірек жетеді.</item>
+        <item>1 жылдан кейін инфаркт қаупі темекі шегетін адамға қарағанда екі есе төмен.</item>
+        <item>5–10 жылда ауыз қуысы, жұтқыншақ және көмекей обырының қаупі екі есе азаяды, ал инсульт қаупі төмендейді.</item>
+        <item>10 жылдан кейін өкпе обырынан қайтыс болу қаупі темекі шегетін адамға қарағанда шамамен екі есе төмен.</item>
+        <item>15 жылдан кейін жүректің ишемиялық ауруының қаупі ешқашан темекі шекпеген адамның қаупіне жақын болады.</item>
+        <item>Темекіні тастау 2 типті диабет, остеопороз, көз аурулары мен деменция қаупін азайтады.</item>
+        <item>40 жасқа дейін тастау темекіден болатын қосымша өлім қаупінің шамамен 90%-ынан құтқарады. Ешқашан кеш емес, бірақ неғұрлым ерте болса, соғұрлым жақсы.</item>
+    </string-array>
+    <string name="settings_repeat_minutes">Белгіленбесе, қайталау, мин</string>
+    <string name="early_pill_title">Тым ерте ме?</string>
+    <string name="early_pill_text">Келесі таблетка — %1$s. Таблетканы кестеден жиі қабылдау ұсынылмайды. Бәрібір белгілеу керек пе?</string>
+    <string name="early_pill_confirm">Бәрібір белгілеу</string>
+</resources>

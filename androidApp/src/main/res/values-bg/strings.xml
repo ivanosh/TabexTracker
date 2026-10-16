@@ -197,7 +197,7 @@
     <string name="exact_perm_title">Точни аларми</string>
     <string name="exact_perm_text">За да пристигат напомнянията точно навреме, а не с няколко минути закъснение.</string>
     <string name="dnd_title">Не безпокойте</string>
-    <string name="dnd_text">По желание. Ако използвате „Не безпокойте“, добавете Табекс към разрешените приложения, за да получавате напомнянията: Режими → Не безпокойте → Приложения.</string>
+    <string name="dnd_text">По желание. Ако използвате „Не безпокойте“, добавете Табекс Тракер към разрешените приложения, за да получавате напомнянията: Режими → Не безпокойте → Приложения.</string>
     <string name="status_allowed">Разрешено</string>
     <string name="open_settings">Отвори настройките</string>
     <string name="reminders_not_set_title">Напомнянията може да не пристигат</string>

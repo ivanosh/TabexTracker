@@ -1,0 +1,1 @@
+Nieuwe instelling ‘Bedtijd’: ’s nachts geen tabletten en geen herinneringen. Een tablet die na middernacht wordt ingenomen, telt nu mee voor de vorige dag.

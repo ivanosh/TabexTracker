@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cytisine Tracker</string>
+
+    <string name="channel_doses_name">Tabletherinneringen</string>
+    <string name="channel_doses_description">Herinneringen om cytisine in te nemen</string>
+    <string name="notification_title">Tijd voor je cytisine</string>
+    <string name="notification_text">Dag %1$d · tablet %2$d van %3$d</string>
+    <string name="notification_action_taken">Ingenomen</string>
+
+    <string name="tab_today">Vandaag</string>
+    <string name="tab_course">Kuur</string>
+    <string name="tab_guide">Bijsluiter</string>
+    <string name="settings">Instellingen</string>
+
+    <string name="done">Klaar</string>
+    <string name="cancel">Annuleren</string>
+    <string name="close">Sluiten</string>
+    <string name="more">Meer</string>
+    <string name="error_future_time">Dit tijdstip is nog niet aangebroken</string>
+    <string name="duration_days_hours">%1$d d %2$d u</string>
+    <string name="duration_hours_minutes">%1$d u %2$d min</string>
+    <string name="duration_minutes">%1$d min</string>
+    <plurals name="pills">
+        <item quantity="one">%d tablet</item>
+        <item quantity="other">%d tabletten</item>
+    </plurals>
+
+    <string name="onboarding_subtitle">Je kuurbegeleider: herinnert je aan elke tablet en past het schema aan op het moment dat je ze echt inneemt.</string>
+    <string name="onboarding_summary_title">De kuur in het kort</string>
+    <string name="onboarding_summary_1">• 25 dagen, 100 tabletten</string>
+    <string name="onboarding_summary_2">• Dag 1–3: 6 tabletten per dag, om de 2 uur; daarna minder tabletten met langere pauzes</string>
+    <string name="onboarding_summary_3">• De eerste dagen mag je tussen de tabletten door roken terwijl je minder gaat roken; stop uiterlijk op dag 5</string>
+    <string name="onboarding_question">Hoe begin je?</string>
+    <string name="onboarding_start_today">Ik begin vandaag</string>
+    <string name="onboarding_already_taking">Ik neem het al</string>
+    <string name="onboarding_current_day">Welke kuurdag is het vandaag?</string>
+    <string name="onboarding_day_hint">Dag %1$d: %2$s. Eerdere dagen worden als voltooid gemarkeerd.</string>
+    <string name="onboarding_taken_today">Hoeveel tabletten heb je vandaag al ingenomen?</string>
+    <string name="onboarding_last_pill">Laatste tablet om</string>
+    <string name="onboarding_first_pill_hint">Markeer je eerste tablet in de app zodra je hem inneemt. De volgende worden vanaf dat tijdstip berekend.</string>
+    <string name="onboarding_start">Kuur starten</string>
+    <string name="last_pill_time_title">Tijdstip van de laatste tablet</string>
+
+    <string name="phase_days">Dag %1$d–%2$d</string>
+    <string name="phase_first">6 tabletten per dag, om de 2 uur</string>
+    <string name="phase_second">5 tabletten per dag, om de 2,5 uur</string>
+    <string name="phase_third">4 tabletten per dag, om de 3 uur</string>
+    <string name="phase_fourth">3 tabletten per dag, om de 5 uur</string>
+    <string name="phase_fifth">1–2 tabletten per dag</string>
+    <string name="phase_last_day">Laatste dag: 1 tablet</string>
+    <string name="phase_tip_first">Dag 1–3: de intensiefste fase, 6 tabletten per dag om de 2 uur. Rook geleidelijk minder.</string>
+    <string name="phase_tip_second">Dag 4–12: 5 tabletten per dag om de 2,5 uur. Stop uiterlijk op dag 5 helemaal met roken.</string>
+    <string name="phase_tip_third">Dag 13–16: 4 tabletten per dag om de 3 uur.</string>
+    <string name="phase_tip_fourth">Dag 17–20: 3 tabletten per dag om de 5 uur.</string>
+    <string name="phase_tip_fifth">Dag 21–25: 1–2 tabletten per dag. De laatste loodjes!</string>
+
+    <string name="smoking_reduce_title">Je mag nog roken</string>
+    <string name="smoking_reduce_text">Je mag tussen de tabletten door roken, maar rook elke dag minder: de tablet helpt je de pauzes tussen sigaretten te verlengen. Stop uiterlijk op dag %1$d. Resterende dagen: %2$d.</string>
+    <string name="smoking_tomorrow_title">Morgen is je stopdag</string>
+    <string name="smoking_tomorrow_text">De bijsluiter raadt aan uiterlijk op dag 5 te stoppen. Rook vandaag zo min mogelijk en bereid je voor.</string>
+    <string name="smoking_today_title">Vandaag is de deadline</string>
+    <string name="smoking_today_text">Dag 5: stop volledig met roken. Doe sigaretten, aanstekers en asbakken weg.</string>
+    <string name="smoking_none_title">Niet roken</string>
+    <string name="smoking_none_text">Roken tijdens het gebruik van cytisine versterkt de bijwerkingen van nicotine (misselijkheid, snelle hartslag, hoofdpijn).</string>
+    <string name="still_smoking_title">Rook je nog?</string>
+    <string name="still_smoking_text">Rook je na dag 5 nog, dan raadt de bijsluiter aan de kuur te stoppen en het over 2–3 maanden opnieuw te proberen. Roken tijdens de behandeling is gevaarlijk, omdat de bijwerkingen van nicotine sterker worden.</string>
+    <plurals name="leftover_title">
+        <item quantity="one">Nog %d tablet past vandaag niet meer</item>
+        <item quantity="other">Nog %d tabletten passen vandaag niet meer</item>
+    </plurals>
+    <string name="leftover_text">De resterende tabletten passen niet meer in het schema voor bedtijd. Verkort de tussenpozen niet en neem geen twee tabletten tegelijk: overschrijd nooit de aanbevolen dosis. Ga morgen verder volgens het schema.</string>
+    <string name="important">Belangrijk</string>
+    <string name="disclaimer">De app helpt je het doseringsschema te volgen en vervangt geen medisch advies. Lees de bijsluiter voordat je met de kuur begint.</string>
+
+    <string name="not_started_title">De kuur is nog niet begonnen</string>
+    <string name="not_started_text">Eerste dag: %1$s.</string>
+    <string name="finished_title">Kuur voltooid 🎉</string>
+    <string name="finished_text">Ingenomen: %1$d van %2$d tabletten. Nu is het belangrijkste dat je niet terugvalt op sigaretten.</string>
+    <string name="day_of">Dag %1$d van %2$d</string>
+    <string name="course_progress">Kuur: %1$d van %2$d tabletten</string>
+    <string name="next_pill">Volgende tablet</string>
+    <string name="time_to_take">Tijd voor je tablet</string>
+    <string name="pill_n_of">Tablet %1$d van %2$d</string>
+    <string name="late_by">%1$s te laat</string>
+    <string name="due_in">over %1$s</string>
+    <string name="take_now">Nu ingenomen</string>
+    <string name="take_at_time">Tijd instellen</string>
+    <string name="done_for_today">Dat was het voor vandaag</string>
+    <string name="enough_for_today">Genoeg voor vandaag</string>
+    <string name="tomorrow_first_pill">Morgen, dag %1$d: eerste tablet om %2$s</string>
+    <string name="log_manually">Tablet handmatig registreren</string>
+    <string name="cigarettes_today">Sigaretten vandaag: %1$d</string>
+    <string name="cigarettes_hint">Registreer ze allemaal en zie je roken afnemen</string>
+    <string name="smoke_free_for">Al %1$s rookvrij</string>
+    <string name="cigarette_add">Sigaret gerookt</string>
+    <string name="taken_today">Vandaag ingenomen</string>
+    <string name="nothing_logged">Nog niets geregistreerd</string>
+    <string name="dose_row">Tablet %1$d</string>
+    <string name="dose_row_backfilled">Tablet %1$d · toegevoegd bij de start</string>
+    <string name="edit_time">Tijd wijzigen</string>
+    <string name="delete">Verwijderen</string>
+    <string name="when_taken_title">Wanneer heb je de tablet ingenomen?</string>
+    <string name="edit_dose_title">Innametijd wijzigen</string>
+    <string name="delete_dose_title">Deze inname verwijderen?</string>
+    <string name="delete_dose_text">De tablet van %1$s wordt verwijderd en het schema opnieuw berekend.</string>
+    <string name="allow">Toestaan</string>
+
+    <string name="course_by_day">Per dag · 🚭 uiterste stopdatum</string>
+    <string name="course_pills_of">%1$d van %2$d tabletten</string>
+    <string name="course_days_left">Resterende dagen na vandaag: %1$d</string>
+    <string name="course_dates">Start: %1$s · einde: %2$s</string>
+    <plurals name="course_missed">
+        <item quantity="one">Gemist: %d tablet</item>
+        <item quantity="other">Gemist: %d tabletten</item>
+    </plurals>
+    <string name="course_schedule">Doseringsschema</string>
+
+    <string name="settings_reminders">Herinneringen</string>
+    <string name="settings_first_pill">Eerste tablet van de dag</string>
+    <string name="settings_bedtime">Bedtijd</string>
+    <string name="settings_bedtime_hint">Vanaf dit tijdstip tot de ochtend geen tabletten en geen herinneringen.</string>
+    <plurals name="missed_yesterday_title">
+        <item quantity="one">Gisteren is %d tablet gemist</item>
+        <item quantity="other">Gisteren zijn %d tabletten gemist</item>
+    </plurals>
+    <string name="missed_yesterday_text">Geen probleem. Neem geen extra tabletten om in te halen: volg gewoon het schema van vandaag.</string>
+    <string name="repeat_off">Uit</string>
+    <string name="settings_reset">Kuur resetten en opnieuw beginnen</string>
+    <string name="reset_title">Kuur resetten?</string>
+    <string name="reset_text">De volledige geschiedenis van tabletten en sigaretten wordt verwijderd.</string>
+    <string name="reset">Resetten</string>
+
+    <string name="guide_how_title">Hoe innemen</string>
+    <string-array name="guide_how">
+        <item>In zijn geheel doorslikken met ruim water.</item>
+        <item>De kuur duurt 25 dagen: 100 tabletten van 1,5 mg cytisine.</item>
+        <item>Dag 1–3: 1 tablet om de 2 uur (6 per dag).</item>
+        <item>Dag 4–12: om de 2,5 uur (5 per dag).</item>
+        <item>Dag 13–16: om de 3 uur (4 per dag).</item>
+        <item>Dag 17–20: om de 5 uur (3 per dag).</item>
+        <item>Dag 21–25: 1–2 tabletten per dag.</item>
+        <item>Overschrijd de aanbevolen dosis niet.</item>
+    </string-array>
+    <string name="guide_smoking_title">Roken</string>
+    <string-array name="guide_smoking">
+        <item>De eerste dagen mag je tussen de tabletten door roken terwijl je geleidelijk minder rookt: de tablet helpt de pauzes tussen sigaretten te verlengen.</item>
+        <item>Stop uiterlijk op dag 5 van de behandeling met roken.</item>
+        <item>Roken tijdens de behandeling versterkt de bijwerkingen van nicotine.</item>
+        <item>Lukt het stoppen niet (je rookt na dag 5 nog), stop dan met de kuur en probeer het over 2–3 maanden opnieuw.</item>
+    </string-array>
+    <string name="guide_side_effects_title">Mogelijke bijwerkingen</string>
+    <string-array name="guide_side_effects">
+        <item>Droge mond, misselijkheid, veranderde smaak en eetlust, verstopping of diarree.</item>
+        <item>Hoofdpijn, duizeligheid, prikkelbaarheid, slaapproblemen.</item>
+        <item>Snelle hartslag, lichte stijging van de bloeddruk.</item>
+        <item>Deze klachten zijn meestal mild en gaan vanzelf over. Zijn ze ernstig, raadpleeg dan een arts.</item>
+    </string-array>
+    <string name="guide_overdose_title">Overdosis: ga direct naar een arts</string>
+    <string-array name="guide_overdose">
+        <item>Misselijkheid, braken, verwijde pupillen, algemene zwakte.</item>
+        <item>Snelle hartslag, stuipen, ademhalingsproblemen.</item>
+    </string-array>
+    <string name="guide_contraindications_title">Contra-indicaties</string>
+    <string-array name="guide_contraindications">
+        <item>Acuut hartinfarct, instabiele angina pectoris, recente beroerte.</item>
+        <item>Ernstige atherosclerose, hartritmestoornissen, ernstige hoge bloeddruk.</item>
+        <item>Zwangerschap en borstvoeding.</item>
+        <item>Leeftijd onder 18 of boven 65 jaar.</item>
+        <item>Overgevoeligheid voor een van de bestanddelen.</item>
+    </string-array>
+    <string name="guide_caution_title">Voorzichtig gebruiken</string>
+    <string-array name="guide_caution">
+        <item>Coronaire hartziekte, hartfalen, hoge bloeddruk.</item>
+        <item>Maag- of twaalfvingerdarmzweer, refluxziekte (GERD).</item>
+        <item>Nier- of leverziekte, feochromocytoom, diabetes, schizofrenie.</item>
+        <item>Niet samen met middelen tegen tuberculose innemen.</item>
+    </string-array>
+
+    <string name="next">Volgende</string>
+    <string name="back">Terug</string>
+    <string name="notif_setup_title">Herinneringen instellen</string>
+    <string name="notif_setup_subtitle">Het schema werkt alleen als je geen tabletten overslaat. Geef de app een paar rechten, zodat herinneringen je altijd bereiken.</string>
+    <string name="notif_perm_title">Meldingen</string>
+    <string name="notif_perm_text">Nodig om je aan elke tablet te herinneren.</string>
+    <string name="exact_perm_title">Exacte wekkers</string>
+    <string name="exact_perm_text">Zodat herinneringen precies op tijd komen en niet een paar minuten te laat.</string>
+    <string name="dnd_title">Niet storen</string>
+    <string name="dnd_text">Optioneel. Gebruik je Niet storen, voeg Cytisine Tracker dan toe aan de toegestane apps, zodat herinneringen toch doorkomen: Modi → Niet storen → Apps.</string>
+    <string name="status_allowed">Toegestaan</string>
+    <string name="open_settings">Instellingen openen</string>
+    <string name="reminders_not_set_title">Herinneringen komen mogelijk niet aan</string>
+    <string name="reminders_not_set_text">Er ontbreken enkele rechten. Zonder deze rechten mis je misschien een tablet.</string>
+    <string name="set_up">Instellen</string>
+    <string name="settings_notifications">Meldingen instellen</string>
+    <string name="retry_notification_title">Klaar om cytisine opnieuw te proberen?</string>
+    <string name="retry_notification_text">Er zijn een paar maanden voorbij. Wil je nog steeds stoppen met roken, dan kun je een nieuwe kuur starten.</string>
+
+    <string name="milestone_continue">Doorgaan</string>
+    <string name="milestone_first_title">De reis is begonnen</string>
+    <string name="milestone_first_text">Eerste tablet geregistreerd. Elke volgende brengt je dichter bij een leven zonder sigaretten.</string>
+    <string name="milestone_day_title">Dag %1$d gehaald!</string>
+    <string name="milestone_day_text">Alle tabletten van vandaag zijn ingenomen. Sterke discipline! Resterende dagen: %1$d.</string>
+    <string name="milestone_quit_day_title">Stopdag overwonnen</string>
+    <string name="milestone_quit_day_text">Dag 5 ligt achter je, en dat was het zwaarste deel. Vanaf nu is elke dag zonder sigaretten een overwinning.</string>
+    <string name="milestone_phase_title">Fase voltooid</string>
+    <string name="milestone_phase_text">Vanaf morgen wordt het schema lichter: %1$s.</string>
+    <string name="milestone_half_title">Halverwege</string>
+    <string name="milestone_half_text">50 tabletten liggen achter je. Ga zo door, de tweede helft is makkelijker.</string>
+    <string name="milestone_complete_title">Kuur voltooid!</string>
+    <string name="milestone_complete_text">25 dagen, klaar. Het is je gelukt! Blijf uit de buurt van sigaretten: de zwaarste strijd heb je al gewonnen.</string>
+    <string-array name="motivation">
+        <item>Ga zo door! 💪</item>
+        <item>Top, precies op schema!</item>
+        <item>Weer een stap dichter bij een rookvrij leven.</item>
+        <item>Je doet het geweldig!</item>
+        <item>Elke tablet telt. Goed gedaan!</item>
+        <item>Hou vol, je kunt het!</item>
+        <item>Zo mag je het zien! 🙌</item>
+        <item>Je longen zeggen dankjewel.</item>
+    </string-array>
+
+    <string name="smoking_check_title">Dag %1$d: ben je gestopt met roken?</string>
+    <string name="smoking_check_text">Volgens de bijsluiter moet je uiterlijk op dag 5 stoppen met roken. Een eerlijk antwoord helpt beslissen of je de kuur voortzet.</string>
+    <string name="smoking_check_quit">Ja, ik rook niet</string>
+    <string name="smoking_check_still">Nee, ik rook nog</string>
+    <string name="smoking_check_later">Later vragen</string>
+    <string name="stop_course_title">Overweeg de kuur te pauzeren</string>
+    <string name="stop_course_text">Lukt het niet om te stoppen met roken, dan raadt de bijsluiter aan de behandeling te stoppen en het over 2–3 maanden opnieuw te proberen. Roken tijdens het gebruik van cytisine versterkt de bijwerkingen van nicotine. Wanneer zullen we je herinneren?</string>
+    <string name="stop_course_remind_in">Herinner me over %1$d dagen</string>
+    <string name="stop_course_continue">Kuur toch voortzetten</string>
+    <string name="stop_course_action">Kuur pauzeren</string>
+    <string name="stopped_title">Kuur gepauzeerd</string>
+    <string name="stopped_text">We herinneren je op %1$s aan een nieuwe kuur. Probeer tot dan minder te roken en kom terug wanneer je er klaar voor bent.</string>
+    <string name="stopped_text_no_date">Start een nieuwe kuur wanneer je er klaar voor bent.</string>
+    <string name="start_new_course">Nieuwe kuur starten</string>
+
+    <string name="benefit_title">Waarom het de moeite waard is</string>
+    <string name="benefit_more">Nog een</string>
+    <string-array name="quit_benefits">
+        <item>Elke sigaret die je overslaat verlaagt het koolmonoxide in je bloed, het gas dat je lichaam zuurstof ontneemt.</item>
+        <item>Minderen bespaart al geld. Reken uit wat je per maand aan sigaretten uitgeeft en vermenigvuldig dat met twaalf.</item>
+        <item>Elke sigaret kost 5–7 minuten. Een half pakje per dag is meer dan een uur van je dag.</item>
+        <item>Je familie en vrienden ademen geen meerook meer in, die vooral schadelijk is voor kinderen en huisdieren.</item>
+        <item>Je geeft het goede voorbeeld: kinderen van niet-rokers beginnen minder vaak met roken.</item>
+        <item>Je huis, auto en kleding ruiken niet meer naar rook.</item>
+        <item>Je adem en haar ruiken fris, zonder kauwgom of parfum om het te maskeren.</item>
+        <item>Nooit meer je dag plannen rond rookpauzes of naar buiten in regen en kou.</item>
+        <item>20 minuten na je laatste sigaret beginnen je hartslag en bloeddruk te dalen.</item>
+        <item>Na 8 uur halveert het koolmonoxide in je bloed en normaliseert het zuurstofgehalte.</item>
+        <item>Binnen 24 uur tot enkele dagen daalt het koolmonoxide in je bloed tot normaal en de nicotine tot nul.</item>
+        <item>Na 48 uur beginnen je zenuwuiteinden te herstellen en verbeteren smaak en reuk.</item>
+        <item>Eten smaakt beter: je smaakpapillen herstellen binnen enkele dagen na het stoppen.</item>
+        <item>Na 72 uur ademt het makkelijker doordat de luchtwegen ontspannen, en je krijgt meer energie.</item>
+        <item>Je longen beginnen slijm en teer af te voeren. Tijdelijk hoesten is een teken van schoonmaak, niet van verslechtering.</item>
+        <item>Nicotineontwenning is het sterkst in de eerste dagen en wordt daarna elke dag zwakker. Het zwaarste gaat voorbij.</item>
+        <item>Een rookbehoefte duurt maar een paar minuten. Drink wat water of maak een korte wandeling en het gaat over.</item>
+        <item>Je tanden en nagels worden niet meer geel.</item>
+        <item>Je huid krijgt meer zuurstof en voedingsstoffen, waardoor je teint stralender wordt.</item>
+        <item>Als de ontwenning voorbij is, slaap je beter: nicotine maakt je ’s nachts niet meer wakker.</item>
+        <item>Binnen 2–12 weken verbetert je bloedsomloop, waardoor wandelen en hardlopen makkelijker gaan.</item>
+        <item>Trappen gaan makkelijker: kortademigheid bij dagelijkse bezigheden neemt af.</item>
+        <item>Een betere bloedsomloop betekent warmere handen en voeten.</item>
+        <item>Je reukvermogen komt terug en je ruikt geuren die je vergeten was.</item>
+        <item>Je tandvlees krijgt een betere doorbloeding, wat het risico op tandvleesaandoeningen en tandverlies verlaagt.</item>
+        <item>Je afweer herstelt: na verloop van tijd word je minder vaak verkouden en krijg je minder luchtweginfecties.</item>
+        <item>Wondjes en blauwe plekken genezen sneller als je bloed meer zuurstof vervoert.</item>
+        <item>Binnen 1–9 maanden nemen hoesten en piepende ademhaling af, doordat de trilhaartjes in je longen teruggroeien.</item>
+        <item>Binnen 3–9 maanden kan je longfunctie met wel 10% verbeteren.</item>
+        <item>Al 6 weken na het stoppen nemen angst, depressie en stress af vergeleken met doorroken.</item>
+        <item>Roken verlicht geen stress, alleen nicotineontwenning. Zonder nicotine wordt je dagelijkse stemming beter.</item>
+        <item>Stoppen verbetert de vruchtbaarheid en vergroot de kans op zwangerschap, bij vrouwen en bij mannen.</item>
+        <item>Bij mannen verlaagt een betere doorbloeding het risico op erectieproblemen.</item>
+        <item>Sporten voelt beter: er komt meer zuurstof bij je spieren.</item>
+        <item>Na 1 jaar is je risico op een hartaanval half zo groot als dat van een roker.</item>
+        <item>Binnen 5–10 jaar halveert je risico op mond-, keel- en strottenhoofdkanker en daalt je risico op een beroerte.</item>
+        <item>Na 10 jaar is je risico om aan longkanker te overlijden ongeveer half zo groot als dat van een roker.</item>
+        <item>Na 15 jaar is je risico op coronaire hartziekte bijna gelijk aan dat van iemand die nooit heeft gerookt.</item>
+        <item>Stoppen verlaagt het risico op diabetes type 2, botontkalking, oogziekten en dementie.</item>
+        <item>Wie voor zijn 40e stopt, vermijdt ongeveer 90% van het extra sterfterisico door roken. Het is nooit te laat, maar hoe eerder, hoe beter.</item>
+    </string-array>
+    <string name="settings_repeat_minutes">Herhalen als niet geregistreerd, min</string>
+    <string name="early_pill_title">Te vroeg?</string>
+    <string name="early_pill_text">De volgende tablet staat gepland om %1$s. Vaker tabletten innemen dan volgens het schema wordt afgeraden. Toch registreren?</string>
+    <string name="early_pill_confirm">Toch registreren</string>
+</resources>
