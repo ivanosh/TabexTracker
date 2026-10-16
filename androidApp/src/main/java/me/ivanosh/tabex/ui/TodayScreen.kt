@@ -151,7 +151,8 @@ fun TodayScreen(snapshot: CourseSnapshot, course: TabexCourse, onTakePill: (Inst
                         )
                     }
                 }
-                item { BenefitCard() }
+                // Ключ: карточки выше появляются и исчезают — без него совет сменился бы при каждой отметке.
+                item(key = "benefit") { BenefitCard() }
                 item { CigarettesCard(snapshot, onAdd = course::addCigarette, onRemove = course::removeLastCigarette) }
                 item {
                     Text(
@@ -416,16 +417,21 @@ private fun RemindersBanner(onSetup: () -> Unit) {
 @Composable
 private fun BenefitCard() {
     val all = stringArrayResource(R.array.quit_benefits)
+    if (all.isEmpty()) return
     var shown by rememberSaveable { mutableIntStateOf(Random.nextInt(all.size)) }
     AdviceCard(
         title = stringResource(R.string.benefit_title),
         text = all[shown % all.size],
         level = AdviceLevel.Success,
-        action = {
-            AdviceAction(stringResource(R.string.benefit_more)) {
-                // Следующий — любой другой, не тот же самый.
-                shown = (shown + 1 + Random.nextInt(all.size - 1)) % all.size
+        action = if (all.size > 1) {
+            {
+                AdviceAction(stringResource(R.string.benefit_more)) {
+                    // Следующий — любой другой, не тот же самый.
+                    shown = (shown + 1 + Random.nextInt(all.size - 1)) % all.size
+                }
             }
+        } else {
+            null
         }
     )
 }
