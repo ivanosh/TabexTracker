@@ -252,7 +252,7 @@
     <string name="stopped_text_no_date">Započnite novu terapiju kada god budete spremni.</string>
     <string name="start_new_course">Započni novu terapiju</string>
 
-    <!-- Daily quit-smoking benefits (NHS, American Cancer Society), ordered along the course -->
+    <!-- Quit-smoking benefits (NHS, American Cancer Society), shown in random order -->
     <string name="benefit_title">Zašto se isplati</string>
     <string name="benefit_more">Još jedna</string>
     <string-array name="quit_benefits">

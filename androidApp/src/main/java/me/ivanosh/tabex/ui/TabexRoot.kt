@@ -29,6 +29,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -67,6 +68,7 @@ fun TabexRoot(course: TabexCourse) {
 @Composable
 private fun MainScreen(course: TabexCourse, state: CourseState) {
     var tab by rememberSaveable { mutableStateOf(Tab.Today) }
+    val tabsState = rememberSaveableStateHolder()
     var showSettings by remember { mutableStateOf(false) }
     val now = rememberNow()
     val snapshot = remember(state, now) { CourseCalculator.snapshot(state, now, deviceTimeZone) }
@@ -114,15 +116,18 @@ private fun MainScreen(course: TabexCourse, state: CourseState) {
         }
     ) { padding ->
         Box(Modifier.padding(padding)) {
-            when (tab) {
-                Tab.Today -> TodayScreen(
-                    snapshot = snapshot,
-                    course = course,
-                    onTakePill = onTakePill,
-                    onOpenNotificationSetup = { showNotificationSetup = true }
-                )
-                Tab.Course -> CourseScreen(snapshot)
-                Tab.Guide -> GuideScreen()
+            // Состояние вкладок (например, текущий совет на «Сегодня») не сбрасывается при переключении.
+            tabsState.SaveableStateProvider(tab.name) {
+                when (tab) {
+                    Tab.Today -> TodayScreen(
+                        snapshot = snapshot,
+                        course = course,
+                        onTakePill = onTakePill,
+                        onOpenNotificationSetup = { showNotificationSetup = true }
+                    )
+                    Tab.Course -> CourseScreen(snapshot)
+                    Tab.Guide -> GuideScreen()
+                }
             }
         }
     }
