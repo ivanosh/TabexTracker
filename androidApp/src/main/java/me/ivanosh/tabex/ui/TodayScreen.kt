@@ -39,6 +39,7 @@ import androidx.compose.ui.res.stringArrayResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import kotlin.random.Random
 import kotlin.time.Duration.Companion.minutes
 import kotlinx.datetime.Instant
 import kotlinx.datetime.LocalDate
@@ -47,7 +48,6 @@ import me.ivanosh.tabex.data.TabexCourse
 import me.ivanosh.tabex.domain.AdviceLevel
 import me.ivanosh.tabex.domain.CourseSnapshot
 import me.ivanosh.tabex.domain.CourseStatus
-import me.ivanosh.tabex.domain.DailyBenefits
 import me.ivanosh.tabex.domain.DoseLog
 import me.ivanosh.tabex.domain.NextDose
 import me.ivanosh.tabex.domain.SmokingCheck
@@ -151,7 +151,8 @@ fun TodayScreen(snapshot: CourseSnapshot, course: TabexCourse, onTakePill: (Inst
                         )
                     }
                 }
-                item { BenefitCard(day) }
+                // Ключ: карточки выше появляются и исчезают — без него совет сменился бы при каждой отметке.
+                item(key = "benefit") { BenefitCard() }
                 item { CigarettesCard(snapshot, onAdd = course::addCigarette, onRemove = course::removeLastCigarette) }
                 item {
                     Text(
@@ -412,18 +413,23 @@ private fun RemindersBanner(onSetup: () -> Unit) {
     )
 }
 
-/** Реальная польза отказа от курения: свой набор фактов на каждый день курса, листается кнопкой. */
+/** Реальная польза отказа от курения: случайный факт при каждом запуске, кнопка — следующий случайный. */
 @Composable
-private fun BenefitCard(day: Int) {
+private fun BenefitCard() {
     val all = stringArrayResource(R.array.quit_benefits)
-    val todays = remember(day, all.size) { DailyBenefits.indicesFor(day, all.size).map { all[it] } }
-    var shown by rememberSaveable(day) { mutableIntStateOf(0) }
+    if (all.isEmpty()) return
+    var shown by rememberSaveable { mutableIntStateOf(Random.nextInt(all.size)) }
     AdviceCard(
         title = stringResource(R.string.benefit_title),
-        text = todays[shown % todays.size],
+        text = all[shown % all.size],
         level = AdviceLevel.Success,
-        action = if (todays.size > 1) {
-            { AdviceAction(stringResource(R.string.benefit_more)) { shown++ } }
+        action = if (all.size > 1) {
+            {
+                AdviceAction(stringResource(R.string.benefit_more)) {
+                    // Следующий — любой другой, не тот же самый.
+                    shown = (shown + 1 + Random.nextInt(all.size - 1)) % all.size
+                }
+            }
         } else {
             null
         }

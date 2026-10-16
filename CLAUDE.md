@@ -4,7 +4,7 @@
 Play: `me.ivanosh.tabex` (debug — `me.ivanosh.tabex.debug`), название «Tabex Tracker», личный аккаунт разработчика.
 
 ## Структура
-- `shared/` — KMP-модуль. `commonMain/domain` — чистая логика без строк и платформы (`TabexSchedule`, `CourseCalculator`, `ReminderPlanner`, `Milestones`, `DailyBenefits`, `TabexGuide`); `commonMain/data` — `CourseRepository` / `TabexCourse` поверх `KeyValueStore` (Android — SharedPreferences, iOS — NSUserDefaults).
+- `shared/` — KMP-модуль. `commonMain/domain` — чистая логика без строк и платформы (`TabexSchedule`, `CourseCalculator`, `ReminderPlanner`, `Milestones`, `TabexGuide`); `commonMain/data` — `CourseRepository` / `TabexCourse` поверх `KeyValueStore` (Android — SharedPreferences, iOS — NSUserDefaults).
 - `androidApp/` — Compose UI (`ui/`), напоминания на AlarmManager (`reminders/`), Play-ресурсы в `src/main/play/`.
 - `docs/privacy-policy.md` — текст политики конфиденциальности.
 
