@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Cytisine Tracker</string>
+    <string name="app_name">Cure de cytisine</string>
 
     <string name="channel_doses_name">Rappels de comprimés</string>
     <string name="channel_doses_description">Rappels pour prendre la cytisine</string>
@@ -27,7 +27,7 @@
         <item quantity="other">%d comprimés</item>
     </plurals>
 
-    <string name="onboarding_subtitle">Votre compagnon de cure : il vous rappelle chaque comprimé et adapte le planning à l’heure où vous le prenez réellement.</string>
+    <string name="onboarding_subtitle">Votre rappel personnel et journal des prises : il vous rappelle chaque comprimé et calcule le rappel suivant à partir de l’heure réelle de la prise précédente.</string>
     <string name="onboarding_summary_title">La cure en bref</string>
     <string name="onboarding_summary_1">• 25 jours, 100 comprimés</string>
     <string name="onboarding_summary_2">• Jours 1 à 3 : 6 comprimés par jour, toutes les 2 heures ; ensuite moins de comprimés, avec des pauses plus longues</string>
@@ -57,7 +57,7 @@
     <string name="phase_tip_fifth">Jours 21 à 25 : 1 à 2 comprimés par jour. La dernière ligne droite !</string>
 
     <string name="smoking_reduce_title">Vous pouvez encore fumer</string>
-    <string name="smoking_reduce_text">Vous pouvez fumer entre les comprimés, mais réduisez chaque jour : le comprimé vous aide à espacer les cigarettes. Arrêtez au plus tard le jour %1$d. Jours restants : %2$d.</string>
+    <string name="smoking_reduce_text">Vous pouvez fumer entre les comprimés, mais réduisez chaque jour. Arrêtez au plus tard le jour %1$d. Jours restants : %2$d.</string>
     <string name="smoking_tomorrow_title">Demain, c’est le jour de l’arrêt</string>
     <string name="smoking_tomorrow_text">La notice recommande d’arrêter de fumer au plus tard le 5e jour. Aujourd’hui, réduisez les cigarettes au minimum et préparez-vous.</string>
     <string name="smoking_today_title">C’est aujourd’hui la date limite</string>
@@ -73,7 +73,8 @@
     </plurals>
     <string name="leftover_text">Les comprimés restants ne tiennent plus dans le planning avant le coucher. Ne raccourcissez pas les intervalles et ne prenez pas deux comprimés à la fois : ne dépassez jamais la dose recommandée. Demain, reprenez selon le schéma.</string>
     <string name="important">Important</string>
-    <string name="disclaimer">L’app vous aide à suivre le schéma de prise et ne remplace pas un avis médical. Lisez la notice avant de commencer la cure.</string>
+    <string name="disclaimer">Cette app est un rappel personnel et un journal des prises, pas un dispositif médical. Elle ne prescrit, ne calcule ni ne modifie aucune dose et ne remplace pas un avis médical. Avant de commencer la cure, lisez la notice et demandez conseil à votre médecin ou pharmacien.</string>
+    <string name="onboarding_contraindications">La cytisine ne convient pas à tout le monde. Parmi les contre-indications : infarctus ou AVC récent, angor instable, arythmies, hypertension sévère, grossesse et allaitement, âge inférieur à 18 ans ou supérieur à 65 ans. La liste complète se trouve dans l’onglet « Notice ».</string>
 
     <string name="not_started_title">La cure n’a pas encore commencé</string>
     <string name="not_started_text">Premier jour : %1$s.</string>
@@ -148,7 +149,7 @@
     </string-array>
     <string name="guide_smoking_title">Tabac</string>
     <string-array name="guide_smoking">
-        <item>Les premiers jours, vous pouvez fumer entre les comprimés en réduisant progressivement : le comprimé aide à espacer les cigarettes.</item>
+        <item>Les premiers jours, vous pouvez fumer entre les comprimés en réduisant progressivement.</item>
         <item>Arrêtez de fumer au plus tard le 5e jour du traitement.</item>
         <item>Fumer pendant le traitement renforce les effets indésirables de la nicotine.</item>
         <item>Si vous n’y arrivez pas (vous fumez encore après le 5e jour), arrêtez la cure et réessayez dans 2 à 3 mois.</item>
@@ -184,13 +185,13 @@
     <string name="next">Suivant</string>
     <string name="back">Retour</string>
     <string name="notif_setup_title">Configuration des rappels</string>
-    <string name="notif_setup_subtitle">Le schéma ne fonctionne que si vous ne sautez pas de comprimés. Accordez quelques autorisations à l’app pour que les rappels vous parviennent toujours.</string>
+    <string name="notif_setup_subtitle">Accordez quelques autorisations à l’app pour que les rappels vous parviennent à l’heure.</string>
     <string name="notif_perm_title">Notifications</string>
     <string name="notif_perm_text">Nécessaires pour vous rappeler chaque comprimé.</string>
     <string name="exact_perm_title">Alarmes exactes</string>
     <string name="exact_perm_text">Pour que les rappels arrivent à l’heure et non quelques minutes plus tard.</string>
     <string name="dnd_title">Ne pas déranger</string>
-    <string name="dnd_text">Facultatif. Si vous utilisez Ne pas déranger, ajoutez Cytisine Tracker aux applis autorisées pour que les rappels arrivent quand même : Modes → Ne pas déranger → Applis.</string>
+    <string name="dnd_text">Facultatif. Si vous utilisez Ne pas déranger, ajoutez Cure de cytisine aux applis autorisées pour que les rappels arrivent quand même : Modes → Ne pas déranger → Applis.</string>
     <string name="status_allowed">Autorisé</string>
     <string name="open_settings">Ouvrir les paramètres</string>
     <string name="reminders_not_set_title">Les rappels risquent de ne pas arriver</string>
@@ -202,7 +203,7 @@
 
     <string name="milestone_continue">Continuer</string>
     <string name="milestone_first_title">Le parcours a commencé</string>
-    <string name="milestone_first_text">Premier comprimé noté. Chacun des suivants vous rapproche d’une vie sans cigarette.</string>
+    <string name="milestone_first_text">Premier comprimé noté. Le prochain rappel est calculé à partir de celui-ci.</string>
     <string name="milestone_day_title">Jour %1$d réussi !</string>
     <string name="milestone_day_text">Tous les comprimés du jour sont pris. Belle discipline ! Jours restants : %1$d.</string>
     <string name="milestone_quit_day_title">Jour de l’arrêt surmonté</string>
@@ -216,12 +217,12 @@
     <string-array name="motivation">
         <item>Continuez comme ça ! 💪</item>
         <item>Bravo, pile à l’heure !</item>
-        <item>Un pas de plus vers une vie sans tabac.</item>
+        <item>Encore un comprimé noté.</item>
         <item>Vous vous en sortez très bien !</item>
         <item>Chaque comprimé compte. Bien joué !</item>
         <item>Tenez bon, vous allez y arriver !</item>
         <item>C’est l’esprit ! 🙌</item>
-        <item>Vos poumons vous disent merci.</item>
+        <item>Pas à pas !</item>
     </string-array>
 
     <string name="smoking_check_title">Jour %1$d : avez-vous arrêté de fumer ?</string>

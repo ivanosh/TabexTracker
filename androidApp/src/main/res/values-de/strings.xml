@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Cytisin Tracker</string>
+    <string name="app_name">Cytisin-Kur</string>
 
     <string name="channel_doses_name">Tabletten-Erinnerungen</string>
     <string name="channel_doses_description">Erinnerungen an die Einnahme von Cytisin</string>
@@ -26,7 +26,7 @@
         <item quantity="other">%d Tabletten</item>
     </plurals>
 
-    <string name="onboarding_subtitle">Dein Begleiter für die Kur: erinnert dich an jede Tablette und passt den Plan an die Zeiten an, zu denen du sie tatsächlich nimmst.</string>
+    <string name="onboarding_subtitle">Deine persönliche Erinnerung und dein Einnahmeprotokoll für die Kur: erinnert dich an jede Tablette und berechnet die nächste Erinnerung ab dem Zeitpunkt, zu dem du die vorige tatsächlich genommen hast.</string>
     <string name="onboarding_summary_title">Die Kur im Überblick</string>
     <string name="onboarding_summary_1">• 25 Tage, 100 Tabletten</string>
     <string name="onboarding_summary_2">• Tag 1–3: 6 Tabletten täglich im Abstand von 2 Stunden; danach weniger Tabletten mit längeren Pausen</string>
@@ -56,7 +56,7 @@
     <string name="phase_tip_fifth">Tag 21–25: 1–2 Tabletten täglich. Die Zielgerade!</string>
 
     <string name="smoking_reduce_title">Rauchen ist noch erlaubt</string>
-    <string name="smoking_reduce_text">Du darfst zwischen den Tabletten rauchen, aber reduziere jeden Tag: Die Tablette hilft dir, die Pausen zwischen den Zigaretten zu verlängern. Hör spätestens am %1$d. Tag auf. Verbleibende Tage: %2$d.</string>
+    <string name="smoking_reduce_text">Du darfst zwischen den Tabletten rauchen, aber reduziere jeden Tag. Hör spätestens am %1$d. Tag auf. Verbleibende Tage: %2$d.</string>
     <string name="smoking_tomorrow_title">Morgen ist Rauchstopp</string>
     <string name="smoking_tomorrow_text">Laut Packungsbeilage solltest du spätestens am 5. Tag aufhören. Rauche heute so wenig wie möglich und bereite dich vor.</string>
     <string name="smoking_today_title">Heute ist der letzte Termin</string>
@@ -71,7 +71,8 @@
     </plurals>
     <string name="leftover_text">Die restlichen Tabletten passen vor der Schlafenszeit nicht mehr in den Plan. Verkürze die Abstände nicht und nimm keine zwei Tabletten auf einmal: Überschreite nie die empfohlene Dosis. Mach morgen nach Plan weiter.</string>
     <string name="important">Wichtig</string>
-    <string name="disclaimer">Die App hilft dir, den Einnahmeplan einzuhalten, und ersetzt keine ärztliche Beratung. Lies vor Beginn der Kur die Packungsbeilage.</string>
+    <string name="disclaimer">Diese App ist eine persönliche Erinnerung und ein Einnahmeprotokoll, kein Medizinprodukt. Sie verordnet, berechnet oder ändert keine Dosen und ersetzt keine ärztliche Beratung. Lies vor Beginn der Kur die Packungsbeilage und frag deine Ärztin, deinen Arzt oder in der Apotheke um Rat.</string>
+    <string name="onboarding_contraindications">Cytisin ist nicht für alle geeignet. Zu den Gegenanzeigen gehören ein kürzlich erlittener Herzinfarkt oder Schlaganfall, instabile Angina pectoris, Herzrhythmusstörungen, schwerer Bluthochdruck, Schwangerschaft und Stillzeit sowie ein Alter unter 18 oder über 65 Jahren. Die vollständige Liste findest du im Tab „Info“.</string>
 
     <string name="not_started_title">Die Kur hat noch nicht begonnen</string>
     <string name="not_started_text">Erster Tag: %1$s.</string>
@@ -144,7 +145,7 @@
     </string-array>
     <string name="guide_smoking_title">Rauchen</string>
     <string-array name="guide_smoking">
-        <item>In den ersten Tagen darfst du zwischen den Tabletten rauchen und dabei schrittweise reduzieren: Die Tablette hilft, die Pausen zwischen den Zigaretten zu verlängern.</item>
+        <item>In den ersten Tagen darfst du zwischen den Tabletten rauchen und dabei schrittweise reduzieren.</item>
         <item>Hör spätestens am 5. Behandlungstag mit dem Rauchen auf.</item>
         <item>Rauchen während der Behandlung verstärkt die Nebenwirkungen von Nikotin.</item>
         <item>Wenn der Rauchstopp nicht gelingt (du rauchst nach dem 5. Tag noch), brich die Kur ab und versuche es in 2–3 Monaten erneut.</item>
@@ -180,13 +181,13 @@
     <string name="next">Weiter</string>
     <string name="back">Zurück</string>
     <string name="notif_setup_title">Erinnerungen einrichten</string>
-    <string name="notif_setup_subtitle">Der Plan funktioniert nur, wenn du keine Tablette verpasst. Gib der App ein paar Berechtigungen, damit Erinnerungen dich immer erreichen.</string>
+    <string name="notif_setup_subtitle">Gib der App ein paar Berechtigungen, damit Erinnerungen dich pünktlich erreichen.</string>
     <string name="notif_perm_title">Benachrichtigungen</string>
     <string name="notif_perm_text">Nötig, um dich an jede Tablette zu erinnern.</string>
     <string name="exact_perm_title">Exakte Wecker</string>
     <string name="exact_perm_text">Damit Erinnerungen pünktlich kommen und nicht ein paar Minuten zu spät.</string>
     <string name="dnd_title">Bitte nicht stören</string>
-    <string name="dnd_text">Optional. Wenn du „Bitte nicht stören“ nutzt, füge Cytisin Tracker zu den erlaubten Apps hinzu, damit Erinnerungen trotzdem ankommen: Modi → Bitte nicht stören → Apps.</string>
+    <string name="dnd_text">Optional. Wenn du „Bitte nicht stören“ nutzt, füge Cytisin-Kur zu den erlaubten Apps hinzu, damit Erinnerungen trotzdem ankommen: Modi → Bitte nicht stören → Apps.</string>
     <string name="status_allowed">Erlaubt</string>
     <string name="open_settings">Einstellungen öffnen</string>
     <string name="reminders_not_set_title">Erinnerungen kommen evtl. nicht an</string>
@@ -198,7 +199,7 @@
 
     <string name="milestone_continue">Weiter so</string>
     <string name="milestone_first_title">Der Weg hat begonnen</string>
-    <string name="milestone_first_text">Erste Tablette eingetragen. Jede weitere bringt dich einem Leben ohne Zigaretten näher.</string>
+    <string name="milestone_first_text">Erste Tablette eingetragen. Die nächste Erinnerung wird ab dieser berechnet.</string>
     <string name="milestone_day_title">Tag %1$d geschafft!</string>
     <string name="milestone_day_text">Alle heutigen Tabletten sind genommen. Starke Disziplin! Verbleibende Tage: %1$d.</string>
     <string name="milestone_quit_day_title">Rauchstopp-Tag gemeistert</string>
@@ -212,12 +213,12 @@
     <string-array name="motivation">
         <item>Weiter so! 💪</item>
         <item>Super, genau nach Plan!</item>
-        <item>Einen Schritt näher am rauchfreien Leben.</item>
+        <item>Wieder eine Tablette eingetragen.</item>
         <item>Du machst das großartig!</item>
         <item>Jede Tablette zählt. Gut gemacht!</item>
         <item>Bleib stark, du schaffst das!</item>
         <item>So ist es richtig! 🙌</item>
-        <item>Deine Lunge sagt Danke.</item>
+        <item>Schritt für Schritt!</item>
     </string-array>
 
     <string name="smoking_check_title">Tag %1$d: Hast du mit dem Rauchen aufgehört?</string>

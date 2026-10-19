@@ -1,34 +1,28 @@
-Taking cytisine, such as Cravv, to quit smoking? The 25-day course of cytisine 1.5 mg tablets has a strict schedule: 6 pills a day at first, then fewer pills with longer breaks. Cytisine Tracker keeps you on track so you don't have to count hours yourself.
+Cytisine Course is a personal reminder and intake log for the fixed 25-day schedule printed in the package leaflet of cytisine 1.5 mg tablets. You log each pill when you take it, and the app reminds you when the next one is due under that schedule.
 
-⏰ REMINDERS THAT FOLLOW YOU
-• A reminder for every pill, right on time
-• Took a pill late? The rest of the day is recalculated from when you actually took it
-• Mark a pill straight from the notification
-• Gentle repeats if you forget, and no reminders at night
+⏰ REMINDERS
+• A reminder for every pill of the leaflet's 25-day schedule
+• The next reminder is timed from when you actually took the previous pill
+• Mark a pill as taken straight from the notification
+• Set your bedtime: no reminders at night
+• A gentle repeat if a pill hasn't been logged
 
-📅 THE WHOLE COURSE AT A GLANCE
-• Today's pills, the next dose time and your overall progress out of 100 pills
-• A 25-day calendar showing completed and missed days
-• The dosing schedule by stage: days 1–3, 4–12, 13–16, 17–20 and 21–25
+📅 LOG AND PROGRESS
+• Today's pills, the time of the next reminder and your progress through the course
+• A 25-day calendar with completed and missed days
+• Started before installing? Enter the current day of the course and the pills already taken today
+• Optional cigarette counter
+• Key information from the leaflet: how to take, side effects, overdose signs, contraindications, precautions
 
-🚭 BUILT AROUND QUITTING
-• Clear guidance by day: you may smoke between pills during the first days, and must quit by day 5 at the latest
-• Cigarette counter to watch your smoking go down, plus a smoke-free timer
-• A check-in after day 5: if you're still smoking, the app suggests pausing the course and reminds you to try again in 60, 75 or 90 days, as the leaflet recommends
-• A new real benefit of quitting every day (sources: NHS, American Cancer Society)
-• Encouragement and milestones: first pill, quit day, halfway, course complete
+🔒 PRIVATE
+Works offline. No account, no ads, no data collection: everything stays on your phone.
 
-✅ STARTED BEFORE INSTALLING?
-Just enter the current day of your course and how many pills you've already taken today; the app picks up from there.
+ℹ️ WHAT THIS APP IS NOT
+Cytisine Course is not a medical device and provides no medical services. It does not diagnose, prescribe, calculate or change doses, and it does not sell or supply medicines. It only shows the standard schedule from the leaflet and records what you log.
 
-📖 KEY FACTS FROM THE LEAFLET
-How to take the tablets, possible side effects, overdose signs, contraindications and precautions, always one tap away.
-
-🔒 PRIVATE BY DESIGN
-No account, no ads, no data collection. Everything stays on your phone.
+⚠️ IMPORTANT
+This app does not replace medical advice. Before starting, read your medicine's leaflet, check that it uses the same 25-day schedule and consult your doctor or pharmacist. Cytisine is contraindicated, among other things, in acute myocardial infarction or after a recent stroke, unstable angina, severe atherosclerosis, arrhythmias, severe hypertension, pregnancy and breastfeeding, in people under 18 or over 65, and in hypersensitivity to any of the ingredients. If you feel unwell, see a doctor.
 
 🌍 Languages: English, French, Russian, Ukrainian, Kazakh, Polish, German, Czech, Romanian, Italian, Spanish, Portuguese, Dutch, Serbian, Montenegrin, Bulgarian.
 
-IMPORTANT: This app helps you follow the standard 25-day cytisine 1.5 mg schedule and does not replace medical advice. Check that your product's leaflet uses the same schedule, read it and consult your doctor or pharmacist before starting treatment.
-
-Cravv and all other product names mentioned are trademarks of their respective owners. Cytisine Tracker is an independent app and is not affiliated with, endorsed or sponsored by them.
+Follows the standard schedule of cytisine 1.5 mg products such as Cravv. Cravv and all other product names mentioned are trademarks of their respective owners. This app is not affiliated with or endorsed by them.

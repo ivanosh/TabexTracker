@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Cytisine Tracker</string>
+    <string name="app_name">Cytisine Course</string>
 
     <!-- Notifications -->
     <string name="channel_doses_name">Pill reminders</string>
@@ -30,7 +30,7 @@
     </plurals>
 
     <!-- Onboarding -->
-    <string name="onboarding_subtitle">Your course companion: reminds you about every pill and adjusts the schedule to when you actually take them.</string>
+    <string name="onboarding_subtitle">Your personal course reminder and log: it reminds you about every pill and times the next reminder from when you actually took the previous one.</string>
     <string name="onboarding_summary_title">The course in brief</string>
     <string name="onboarding_summary_1">• 25 days, 100 pills</string>
     <string name="onboarding_summary_2">• Days 1–3: 6 pills a day, 2 hours apart; later fewer pills with longer breaks</string>
@@ -62,7 +62,7 @@
 
     <!-- Smoking -->
     <string name="smoking_reduce_title">You may still smoke</string>
-    <string name="smoking_reduce_text">You may smoke between pills, but cut down every day: the pill helps you stretch the breaks between cigarettes. Quit by day %1$d at the latest. Days left: %2$d.</string>
+    <string name="smoking_reduce_text">You may smoke between pills, but cut down every day. Quit by day %1$d at the latest. Days left: %2$d.</string>
     <string name="smoking_tomorrow_title">Tomorrow is quit day</string>
     <string name="smoking_tomorrow_text">The instructions recommend quitting by day 5 at the latest. Keep cigarettes to a minimum today and get ready.</string>
     <string name="smoking_today_title">Today is the deadline</string>
@@ -77,7 +77,8 @@
     </plurals>
     <string name="leftover_text">The remaining pills don\'t fit into the schedule before bedtime. Don\'t shorten the intervals or take two pills at once: never exceed the recommended dose. Continue with the schedule tomorrow.</string>
     <string name="important">Important</string>
-    <string name="disclaimer">The app helps you follow the dosing schedule and does not replace medical advice. Read the package leaflet before starting the course.</string>
+    <string name="disclaimer">This app is a personal reminder and intake log, not a medical device. It does not prescribe, calculate or change doses and does not replace medical advice. Read the package leaflet and consult your doctor or pharmacist before starting the course.</string>
+    <string name="onboarding_contraindications">Cytisine is not suitable for everyone. Contraindications include a recent heart attack or stroke, unstable angina, arrhythmias, severe hypertension, pregnancy and breastfeeding, and age under 18 or over 65. See the full list in the Guide tab.</string>
 
     <!-- Today -->
     <string name="not_started_title">The course hasn\'t started yet</string>
@@ -140,7 +141,7 @@
     <string name="reset_text">All pill and cigarette history will be deleted.</string>
     <string name="reset">Reset</string>
 
-    <!-- Guide: from the official Tabex (cytisine 1.5 mg) package leaflet -->
+    <!-- Guide: from the cytisine 1.5 mg package leaflet -->
     <string name="guide_how_title">How to take</string>
     <string-array name="guide_how">
         <item>Swallow whole with plenty of water.</item>
@@ -154,7 +155,7 @@
     </string-array>
     <string name="guide_smoking_title">Smoking</string>
     <string-array name="guide_smoking">
-        <item>During the first days you may smoke between pills while gradually cutting down: the pill helps lengthen the breaks between cigarettes.</item>
+        <item>During the first days you may smoke between pills while gradually cutting down.</item>
         <item>Quit smoking no later than day 5 of treatment.</item>
         <item>Smoking during treatment intensifies the side effects of nicotine.</item>
         <item>If you fail to quit (you are still smoking after day 5), stop the course and try again in 2–3 months.</item>
@@ -191,13 +192,13 @@
     <string name="next">Next</string>
     <string name="back">Back</string>
     <string name="notif_setup_title">Reminder setup</string>
-    <string name="notif_setup_subtitle">The schedule only works if you don\'t miss pills. Give the app a few permissions so reminders always reach you.</string>
+    <string name="notif_setup_subtitle">Give the app a few permissions so reminders reach you on time.</string>
     <string name="notif_perm_title">Notifications</string>
     <string name="notif_perm_text">Required to remind you about every pill.</string>
     <string name="exact_perm_title">Exact alarms</string>
     <string name="exact_perm_text">So reminders arrive right on time, not several minutes late.</string>
     <string name="dnd_title">Do Not Disturb</string>
-    <string name="dnd_text">Optional. If you use Do Not Disturb, add Cytisine Tracker to its allowed apps so reminders still come through: Modes → Do Not Disturb → Apps.</string>
+    <string name="dnd_text">Optional. If you use Do Not Disturb, add Cytisine Course to its allowed apps so reminders still come through: Modes → Do Not Disturb → Apps.</string>
     <string name="status_allowed">Allowed</string>
     <string name="open_settings">Open settings</string>
     <string name="reminders_not_set_title">Reminders may not arrive</string>
@@ -210,7 +211,7 @@
     <!-- Motivation -->
     <string name="milestone_continue">Keep going</string>
     <string name="milestone_first_title">The journey has begun</string>
-    <string name="milestone_first_text">First pill logged. Every next one brings you closer to a life without cigarettes.</string>
+    <string name="milestone_first_text">First pill logged. The next reminder is timed from this one.</string>
     <string name="milestone_day_title">Day %1$d done!</string>
     <string name="milestone_day_text">All of today\'s pills are taken. Great discipline! Days left: %1$d.</string>
     <string name="milestone_quit_day_title">Quit day conquered</string>
@@ -224,12 +225,12 @@
     <string-array name="motivation">
         <item>Keep it up! 💪</item>
         <item>Great job, right on schedule!</item>
-        <item>One step closer to smoke-free life.</item>
+        <item>Another pill logged.</item>
         <item>You\'re doing great!</item>
         <item>Every pill counts. Well done!</item>
         <item>Stay strong, you\'ve got this!</item>
         <item>That\'s the spirit! 🙌</item>
-        <item>Your lungs say thank you.</item>
+        <item>Step by step!</item>
     </string-array>
 
     <!-- Smoking check and pausing the course -->
