@@ -1,34 +1,28 @@
-Mit Cytisin wie Asmoken oder Recigar mit dem Rauchen aufhören? Die 25-tägige Kur mit Cytisin-Tabletten 1,5 mg folgt einem strengen Plan: anfangs 6 Tabletten am Tag, danach immer weniger mit längeren Pausen. Cytisin Tracker behält den Plan für dich im Blick, damit du nicht selbst Stunden zählen musst.
+Cytisin-Kur ist eine persönliche Erinnerung und ein Einnahmeprotokoll für den festen 25-Tage-Plan aus der Packungsbeilage von Cytisin-Tabletten 1,5 mg. Du hakst jede Tablette ab, wenn du sie nimmst, und die App erinnert dich, wann laut diesem Plan die nächste fällig ist.
 
-⏰ ERINNERUNGEN, DIE SICH DIR ANPASSEN
-• Eine Erinnerung für jede Tablette, pünktlich auf die Minute
-• Tablette später genommen? Der Rest des Tages wird ab dem tatsächlichen Einnahmezeitpunkt neu berechnet
+⏰ ERINNERUNGEN
+• Eine Erinnerung für jede Tablette des 25-Tage-Plans aus der Packungsbeilage
+• Die nächste Erinnerung richtet sich nach dem tatsächlichen Zeitpunkt der vorigen Einnahme
 • Tablette direkt aus der Benachrichtigung abhaken
-• Sanfte Wiederholungen, falls du es vergisst, und nachts keine Erinnerungen
+• Schlafenszeit einstellbar: nachts keine Erinnerungen
+• Sanfte Wiederholung, wenn eine Tablette nicht eingetragen wurde
 
-📅 DIE GANZE KUR AUF EINEN BLICK
-• Heutige Tabletten, Zeit der nächsten Einnahme und Gesamtfortschritt von 100 Tabletten
-• Ein 25-Tage-Kalender mit erledigten und verpassten Tagen
-• Der Einnahmeplan nach Phasen: Tag 1–3, 4–12, 13–16, 17–20 und 21–25
+📅 PROTOKOLL UND FORTSCHRITT
+• Tabletten für heute, Zeit der nächsten Erinnerung und Fortschritt der Kur
+• 25-Tage-Kalender mit erledigten und verpassten Tagen
+• Schon vor der Installation begonnen? Gib den aktuellen Tag der Kur und die heute bereits genommenen Tabletten ein
+• Optionaler Zigarettenzähler
+• Das Wichtigste aus der Packungsbeilage: Einnahme, Nebenwirkungen, Anzeichen einer Überdosierung, Gegenanzeigen, Vorsichtsmaßnahmen
 
-🚭 GANZ AUF DEN RAUCHSTOPP AUSGERICHTET
-• Klare Hinweise für jeden Tag: In den ersten Tagen darfst du zwischen den Tabletten rauchen, spätestens am 5. Tag hörst du auf
-• Zigarettenzähler, um zu sehen, wie du weniger rauchst, plus Rauchfrei-Timer
-• Check nach Tag 5: Rauchst du noch, schlägt die App vor, die Kur zu pausieren, und erinnert dich nach 60, 75 oder 90 Tagen an einen neuen Versuch, wie es die Packungsbeilage empfiehlt
-• Jeden Tag ein neuer, echter Vorteil des Rauchstopps (Quellen: NHS, American Cancer Society)
-• Motivation und Meilensteine: erste Tablette, Rauchstopp-Tag, Halbzeit, Kur geschafft
+🔒 PRIVAT
+Funktioniert offline. Kein Konto, keine Werbung, keine Datenerhebung: Alles bleibt auf deinem Handy.
 
-✅ SCHON VOR DER INSTALLATION BEGONNEN?
-Gib einfach den aktuellen Kurtag ein und wie viele Tabletten du heute schon genommen hast; die App macht dort weiter.
+ℹ️ WAS DIESE APP NICHT IST
+Cytisin-Kur ist kein Medizinprodukt und erbringt keine medizinischen Leistungen. Die App stellt keine Diagnosen, verordnet, berechnet oder ändert keine Dosen und verkauft oder liefert keine Arzneimittel. Sie zeigt nur den Standardplan aus der Packungsbeilage und speichert, was du einträgst.
 
-📖 DAS WICHTIGSTE AUS DER PACKUNGSBEILAGE
-Einnahme, mögliche Nebenwirkungen, Anzeichen einer Überdosierung, Gegenanzeigen und Vorsichtsmaßnahmen, immer griffbereit.
-
-🔒 PRIVAT VON ANFANG AN
-Kein Konto, keine Werbung, keine Datenerhebung. Alles bleibt auf deinem Handy.
+⚠️ WICHTIG
+Die App ersetzt keine ärztliche Beratung. Lies vor dem Start die Packungsbeilage deines Arzneimittels, prüfe, ob sie denselben 25-Tage-Plan vorsieht, und frag deine Ärztin, deinen Arzt oder in der Apotheke um Rat. Cytisin darf unter anderem nicht angewendet werden bei akutem Herzinfarkt oder kürzlich erlittenem Schlaganfall, instabiler Angina pectoris, schwerer Arteriosklerose, Herzrhythmusstörungen, schwerem Bluthochdruck, in Schwangerschaft und Stillzeit, unter 18 oder über 65 Jahren sowie bei Überempfindlichkeit gegen einen der Bestandteile. Wenn du dich unwohl fühlst, wende dich an einen Arzt.
 
 🌍 Sprachen: Deutsch, Englisch, Polnisch, Tschechisch, Rumänisch, Italienisch, Spanisch, Französisch, Portugiesisch, Niederländisch, Ukrainisch, Russisch, Kasachisch, Serbisch, Montenegrinisch, Bulgarisch.
 
-WICHTIG: Die App hilft dir, den üblichen 25-Tage-Einnahmeplan für Cytisin 1,5 mg einzuhalten, und ersetzt keine ärztliche Beratung. Prüfe, ob die Packungsbeilage deines Präparats denselben Plan vorsieht, lies sie und sprich vor Beginn der Behandlung mit deinem Arzt oder Apotheker.
-
-Asmoken, Recigar und alle anderen genannten Produktnamen sind Marken ihrer jeweiligen Inhaber. Cytisin Tracker ist eine unabhängige App und steht in keiner Verbindung zu ihnen; sie wird von ihnen weder unterstützt noch gesponsert.
+Die App folgt dem Standardplan von Cytisin-Präparaten 1,5 mg wie Asmoken oder Recigar. Diese und alle anderen genannten Produktnamen sind Marken ihrer jeweiligen Inhaber; die App steht in keiner Verbindung zu ihnen und wird nicht von ihnen unterstützt.

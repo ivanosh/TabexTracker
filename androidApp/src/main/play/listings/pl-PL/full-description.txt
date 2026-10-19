@@ -1,34 +1,28 @@
-Rzucasz palenie z cytyzyną: Tabex®, Desmoxan albo Recigar? 25-dniowa kuracja tabletkami cytyzyny 1,5 mg ma ścisły schemat: najpierw 6 tabletek dziennie, potem coraz mniej i z dłuższymi przerwami. Tabex Tracker pilnuje harmonogramu, żebyś nie musiał sam liczyć godzin.
+Kurs cytyzyny to osobiste przypomnienia i dziennik przyjmowania dla stałego, 25-dniowego schematu wydrukowanego w ulotce tabletek cytyzyny 1,5 mg. Zaznaczasz każdą tabletkę, gdy ją przyjmujesz, a aplikacja przypomina, kiedy według tego schematu przypada kolejna.
 
-⏰ PRZYPOMNIENIA DOPASOWANE DO CIEBIE
-• Przypomnienie o każdej tabletce, dokładnie na czas
-• Tabletka przyjęta później? Reszta dnia przelicza się od faktycznej godziny przyjęcia
-• Zaznaczaj tabletkę prosto z powiadomienia
-• Delikatne powtórki, jeśli zapomnisz, i żadnych przypomnień w nocy
+⏰ PRZYPOMNIENIA
+• Przypomnienie o każdej tabletce z 25-dniowego schematu z ulotki
+• Kolejne przypomnienie liczy się od faktycznej godziny przyjęcia poprzedniej tabletki
+• Zaznaczanie tabletki prosto z powiadomienia
+• Pora snu: w nocy żadnych przypomnień
+• Delikatne powtórzenie, jeśli tabletka nie została zaznaczona
 
-📅 CAŁA KURACJA NA JEDNYM EKRANIE
-• Dzisiejsze tabletki, godzina następnej dawki i ogólny postęp ze 100 tabletek
-• 25-dniowy kalendarz z dniami ukończonymi i pominiętymi
-• Schemat dawkowania według etapów: dni 1–3, 4–12, 13–16, 17–20 i 21–25
+📅 DZIENNIK I POSTĘPY
+• Tabletki na dziś, godzina kolejnego przypomnienia i postęp kuracji
+• Kalendarz 25 dni z dniami zaliczonymi i pominiętymi
+• Kuracja rozpoczęta przed instalacją? Podaj bieżący dzień kuracji i liczbę tabletek przyjętych dziś
+• Opcjonalny licznik papierosów
+• Najważniejsze informacje z ulotki: sposób przyjmowania, działania niepożądane, objawy przedawkowania, przeciwwskazania, środki ostrożności
 
-🚭 WSZYSTKO PO TO, BY RZUCIĆ PALENIE
-• Jasne wskazówki na każdy dzień: w pierwszych dniach możesz palić między tabletkami, a rzucić musisz najpóźniej 5. dnia
-• Licznik papierosów, by widzieć, jak palisz coraz mniej, oraz licznik czasu bez papierosa
-• Sprawdzenie po 5. dniu: jeśli nadal palisz, aplikacja zaproponuje przerwanie kuracji i przypomni o ponownej próbie za 60, 75 lub 90 dni, zgodnie z ulotką
-• Codziennie nowa, realna korzyść z rzucenia palenia (źródła: NHS, American Cancer Society)
-• Wsparcie i kamienie milowe: pierwsza tabletka, dzień rzucenia, półmetek, kuracja ukończona
+🔒 PRYWATNIE
+Działa offline. Bez konta, bez reklam, bez zbierania danych: wszystko zostaje w telefonie.
 
-✅ ZACZĄŁEŚ PRZED INSTALACJĄ?
-Wpisz bieżący dzień kuracji i liczbę tabletek przyjętych dzisiaj, a aplikacja przejmie od tego miejsca.
+ℹ️ CZYM APLIKACJA NIE JEST
+Kurs cytyzyny nie jest wyrobem medycznym i nie świadczy usług medycznych. Nie stawia diagnoz, nie przepisuje, nie oblicza ani nie zmienia dawek, nie sprzedaje ani nie dostarcza leków. Pokazuje jedynie standardowy schemat z ulotki i zapisuje to, co zaznaczysz.
 
-📖 NAJWAŻNIEJSZE Z ULOTKI
-Sposób przyjmowania, możliwe działania niepożądane, objawy przedawkowania, przeciwwskazania i środki ostrożności, zawsze pod ręką.
-
-🔒 PRYWATNOŚĆ PRZEDE WSZYSTKIM
-Bez konta, bez reklam, bez zbierania danych. Wszystko zostaje na Twoim telefonie.
+⚠️ WAŻNE
+Aplikacja nie zastępuje porady lekarza. Przed rozpoczęciem przeczytaj ulotkę swojego leku, sprawdź, czy podaje ten sam 25-dniowy schemat, i skonsultuj się z lekarzem lub farmaceutą. Przeciwwskazania do stosowania cytyzyny to m.in. ostry zawał mięśnia sercowego lub niedawno przebyty udar, niestabilna dławica piersiowa, zaawansowana miażdżyca, zaburzenia rytmu serca, ciężkie nadciśnienie tętnicze, ciąża i karmienie piersią, wiek poniżej 18 lub powyżej 65 lat oraz nadwrażliwość na którykolwiek ze składników. Jeśli źle się poczujesz, zgłoś się do lekarza.
 
 🌍 Języki: polski, angielski, ukraiński, rosyjski, kazachski, niemiecki, czeski, rumuński, włoski, hiszpański, francuski, portugalski, niderlandzki, serbski, czarnogórski, bułgarski.
 
-WAŻNE: aplikacja pomaga przestrzegać standardowego 25-dniowego schematu dawkowania cytyzyny 1,5 mg i nie zastępuje porady lekarza. Sprawdź, czy ulotka Twojego leku podaje ten sam schemat, przeczytaj ją i skonsultuj się z lekarzem przed rozpoczęciem leczenia.
-
-Tabex® jest zarejestrowanym znakiem towarowym Sopharma AD. Desmoxan, Recigar i inne wymienione nazwy produktów są znakami towarowymi ich właścicieli. Aplikacja jest niezależnym narzędziem i nie jest powiązana z żadnym z nich ani przez nich zatwierdzona czy sponsorowana.
+Aplikacja odpowiada standardowemu schematowi produktów z cytyzyną 1,5 mg, takich jak Tabex®, Desmoxan czy Recigar. Tabex® jest zarejestrowanym znakiem towarowym Sopharma AD; te i inne wymienione nazwy produktów są znakami towarowymi ich właścicieli. Aplikacja nie jest z nimi powiązana ani przez nich zatwierdzona.

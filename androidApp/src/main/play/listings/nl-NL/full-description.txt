@@ -1,34 +1,28 @@
-Stop je met roken met cytisine, zoals Decigatan? De kuur van 25 dagen met cytisine-tabletten van 1,5 mg heeft een strikt schema: eerst 6 tabletten per dag, daarna steeds minder met langere pauzes. Cytisine Tracker houdt het schema voor je bij, zodat je zelf geen uren hoeft te tellen.
+Cytisinekuur is een persoonlijke herinnering en een innamelogboek voor het vaste schema van 25 dagen uit de bijsluiter van cytisine-tabletten van 1,5 mg. Je vinkt elke tablet af wanneer je hem inneemt, en de app herinnert je eraan wanneer volgens dat schema de volgende aan de beurt is.
 
-⏰ HERINNERINGEN DIE MET JE MEEGAAN
-• Een herinnering voor elke tablet, precies op tijd
-• Tablet later ingenomen? De rest van de dag wordt herberekend vanaf het echte innamemoment
+⏰ HERINNERINGEN
+• Een herinnering voor elke tablet van het 25-dagenschema uit de bijsluiter
+• De volgende herinnering wordt berekend vanaf het echte tijdstip van de vorige inname
 • Vink een tablet direct af vanuit de melding
-• Zachte herhalingen als je het vergeet, en 's nachts geen herinneringen
+• Bedtijd instellen: 's nachts geen herinneringen
+• Een zachte herhaling als een tablet niet is afgevinkt
 
-📅 DE HELE KUUR IN ÉÉN OOGOPSLAG
-• De tabletten van vandaag, het tijdstip van de volgende dosis en je totale voortgang van 100 tabletten
+📅 LOGBOEK EN VOORTGANG
+• De tabletten van vandaag, het tijdstip van de volgende herinnering en de voortgang van de kuur
 • Een kalender van 25 dagen met voltooide en gemiste dagen
-• Het doseringsschema per fase: dag 1–3, 4–12, 13–16, 17–20 en 21–25
+• Al begonnen vóór de installatie? Vul de huidige dag van de kuur in en hoeveel tabletten je vandaag al hebt ingenomen
+• Optionele sigarettenteller
+• Het belangrijkste uit de bijsluiter: inname, bijwerkingen, tekenen van overdosering, contra-indicaties, voorzorgsmaatregelen
 
-🚭 HELEMAAL GERICHT OP STOPPEN
-• Duidelijke tips per dag: de eerste dagen mag je tussen de tabletten door roken, en uiterlijk op dag 5 moet je stoppen
-• Sigarettenteller om je roken te zien afnemen, plus een rookvrij-timer
-• Controle na dag 5: rook je nog, dan stelt de app voor de kuur te pauzeren en herinnert je eraan het na 60, 75 of 90 dagen opnieuw te proberen, zoals de bijsluiter aanraadt
-• Elke dag een nieuw, echt voordeel van stoppen met roken (bronnen: NHS, American Cancer Society)
-• Aanmoediging en mijlpalen: eerste tablet, stopdag, halverwege, kuur voltooid
+🔒 PRIVÉ
+Werkt offline. Geen account, geen advertenties, geen gegevensverzameling: alles blijft op je telefoon.
 
-✅ AL BEGONNEN VOOR DE INSTALLATIE?
-Vul gewoon de huidige kuurdag in en hoeveel tabletten je vandaag al hebt ingenomen; de app gaat vanaf daar verder.
+ℹ️ WAT DEZE APP NIET IS
+Cytisinekuur is geen medisch hulpmiddel en biedt geen medische diensten. De app stelt geen diagnoses, schrijft geen doses voor, berekent of wijzigt ze niet en verkoopt of levert geen geneesmiddelen. Hij toont alleen het standaardschema uit de bijsluiter en bewaart wat je invult.
 
-📖 HET BELANGRIJKSTE UIT DE BIJSLUITER
-Hoe in te nemen, mogelijke bijwerkingen, tekenen van overdosis, contra-indicaties en voorzorgen, altijd bij de hand.
-
-🔒 PRIVACY VOOROP
-Geen account, geen advertenties, geen gegevensverzameling. Alles blijft op je telefoon.
+⚠️ BELANGRIJK
+De app vervangt geen medisch advies. Lees vóór de start de bijsluiter van je geneesmiddel, controleer of daarin hetzelfde schema van 25 dagen staat en overleg met je arts of apotheker. Cytisine is onder meer gecontra-indiceerd bij een acuut hartinfarct of recente beroerte, instabiele angina pectoris, ernstige atherosclerose, hartritmestoornissen, ernstige hoge bloeddruk, zwangerschap en borstvoeding, een leeftijd onder 18 of boven 65 jaar en overgevoeligheid voor een van de bestanddelen. Voel je je niet goed, raadpleeg dan een arts.
 
 🌍 Talen: Nederlands, Engels, Frans, Duits, Italiaans, Spaans, Portugees, Pools, Tsjechisch, Roemeens, Oekraïens, Russisch, Kazachs, Servisch, Montenegrijns, Bulgaars.
 
-BELANGRIJK: de app helpt je het standaardschema van 25 dagen voor cytisine 1,5 mg te volgen en vervangt geen medisch advies. Controleer of de bijsluiter van jouw middel hetzelfde schema aangeeft, lees hem en overleg met je arts voordat je met de behandeling begint.
-
-Decigatan en alle andere genoemde productnamen zijn merken van hun respectieve eigenaren. Cytisine Tracker is een onafhankelijke app en is niet verbonden aan, goedgekeurd of gesponsord door hen.
+De app volgt het standaardschema van cytisineproducten van 1,5 mg zoals Decigatan. Decigatan en alle andere genoemde productnamen zijn merken van hun respectieve eigenaren; deze app is niet aan hen verbonden en wordt niet door hen goedgekeurd.

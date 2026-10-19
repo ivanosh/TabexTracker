@@ -139,6 +139,11 @@ fun OnboardingScreen(onStart: (currentDay: Int, takenToday: Int, lastTakenAt: In
             }
 
             Text(
+                stringResource(R.string.onboarding_contraindications),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+            Text(
                 stringResource(R.string.disclaimer),
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant

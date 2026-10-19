@@ -1,34 +1,28 @@
-Přestáváte kouřit s cytisinem, například s přípravkem Defumoxan nebo Heavis? 25denní kúra tabletami cytisinu 1,5 mg má přísný rozpis: zpočátku 6 tablet denně, pak stále méně a s delšími přestávkami. Cytisin Tracker hlídá rozpis za vás, abyste nemuseli sami počítat hodiny.
+Cytisinová kúra je osobní připomínka a záznam užívání pro pevný 25denní rozpis uvedený v příbalovém letáku tablet cytisinu 1,5 mg. Každou tabletu si označíte, když ji užijete, a aplikace vám připomene, kdy je podle tohoto rozpisu na řadě další.
 
-⏰ PŘIPOMÍNKY PODLE VÁS
-• Připomínka každé tablety přesně na čas
-• Vzali jste tabletu později? Zbytek dne se přepočítá podle skutečného času užití
-• Tabletu označíte přímo z oznámení
-• Jemné opakování, když zapomenete, a v noci žádné připomínky
+⏰ PŘIPOMÍNKY
+• Připomínka každé tablety 25denního rozpisu z příbalového letáku
+• Další připomínka se počítá od skutečného času předchozího užití
+• Označení tablety přímo z oznámení
+• Nastavitelná doba spánku: v noci žádné připomínky
+• Jemné opakování, když tableta není označena
 
-📅 CELÁ KÚRA NA JEDNÉ OBRAZOVCE
-• Dnešní tablety, čas další dávky a celkový postup ze 100 tablet
-• Kalendář na 25 dní s dokončenými a vynechanými dny
-• Dávkovací rozpis po fázích: dny 1–3, 4–12, 13–16, 17–20 a 21–25
+📅 ZÁZNAM A POSTUP
+• Dnešní tablety, čas další připomínky a postup kúrou
+• 25denní kalendář se splněnými a vynechanými dny
+• Začali jste před instalací? Zadejte aktuální den kúry a počet tablet užitých dnes
+• Volitelné počítadlo cigaret
+• To hlavní z příbalového letáku: způsob užívání, nežádoucí účinky, známky předávkování, kontraindikace, upozornění
 
-🚭 VŠE PRO ODVYKÁNÍ KOUŘENÍ
-• Jasné pokyny na každý den: v prvních dnech můžete mezi tabletami kouřit, nejpozději 5. den musíte přestat
-• Počítadlo cigaret, abyste viděli, jak kouříte méně, a časovač bez cigarety
-• Kontrola po 5. dni: pokud stále kouříte, aplikace navrhne kúru přerušit a připomene nový pokus za 60, 75 nebo 90 dní, jak doporučuje příbalový leták
-• Každý den nový skutečný přínos přestání kouření (zdroje: NHS, American Cancer Society)
-• Povzbuzení a milníky: první tableta, den bez cigaret, polovina cesty, dokončená kúra
+🔒 SOUKROMÍ
+Funguje offline. Bez účtu, bez reklam, bez sběru dat: vše zůstává ve vašem telefonu.
 
-✅ ZAČALI JSTE PŘED INSTALACÍ?
-Stačí zadat aktuální den kúry a kolik tablet jste dnes už užili; aplikace naváže.
+ℹ️ CO APLIKACE NENÍ
+Cytisinová kúra není zdravotnický prostředek a neposkytuje zdravotní služby. Nestanovuje diagnózy, nepředepisuje, nevypočítává ani nemění dávky a neprodává ani nedodává léky. Pouze zobrazuje standardní rozpis z příbalového letáku a ukládá, co zaznamenáte.
 
-📖 TO NEJDŮLEŽITĚJŠÍ Z PŘÍBALOVÉHO LETÁKU
-Způsob užívání, možné nežádoucí účinky, příznaky předávkování, kontraindikace a opatření, vždy po ruce.
-
-🔒 SOUKROMÍ PŘEDEVŠÍM
-Bez účtu, bez reklam, bez sběru dat. Vše zůstává ve vašem telefonu.
+⚠️ DŮLEŽITÉ
+Aplikace nenahrazuje radu lékaře. Před zahájením si přečtěte příbalový leták svého přípravku, ověřte, že uvádí stejný 25denní rozpis, a poraďte se s lékařem nebo lékárníkem. Cytisin je kontraindikován mimo jiné při akutním infarktu myokardu nebo nedávno prodělané cévní mozkové příhodě, nestabilní angině pectoris, těžké ateroskleróze, arytmiích, těžké hypertenzi, v těhotenství a při kojení, ve věku pod 18 nebo nad 65 let a při přecitlivělosti na kteroukoli složku přípravku. Pokud se necítíte dobře, obraťte se na lékaře.
 
 🌍 Jazyky: čeština, angličtina, polština, němčina, rumunština, italština, španělština, francouzština, portugalština, nizozemština, ukrajinština, ruština, kazaština, srbština, černohorština, bulharština.
 
-DŮLEŽITÉ: Aplikace pomáhá dodržovat standardní 25denní rozpis užívání cytisinu 1,5 mg a nenahrazuje radu lékaře. Ověřte si, že příbalový leták vašeho přípravku uvádí stejný rozpis, přečtěte si ho a před zahájením léčby se poraďte s lékařem.
-
-Defumoxan, Heavis a všechny další uvedené názvy přípravků jsou ochranné známky příslušných vlastníků. Cytisin Tracker je nezávislá aplikace a není s nimi nijak spojena, ani jimi schválena či sponzorována.
+Aplikace odpovídá standardnímu rozpisu přípravků s cytisinem 1,5 mg, jako jsou Defumoxan nebo Heavis. Tyto a další uvedené názvy přípravků jsou ochranné známky příslušných vlastníků; aplikace s nimi není nijak spojena ani jimi schválena.

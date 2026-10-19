@@ -1,34 +1,28 @@
-Está a deixar de fumar com citisina, como Dextazin ou Xistab? O tratamento de 25 dias com comprimidos de citisina 1,5 mg segue um esquema rigoroso: ao início 6 comprimidos por dia, depois cada vez menos, com pausas mais longas. O Citisina Tracker acompanha o horário por si, para que não tenha de contar as horas.
+O Ciclo de citisina é um lembrete pessoal e um registo de tomas para o esquema fixo de 25 dias impresso no folheto informativo dos comprimidos de citisina 1,5 mg. Marca cada comprimido quando o toma e a app lembra-o quando, segundo esse esquema, chega a hora do seguinte.
 
-⏰ LEMBRETES QUE SE ADAPTAM A SI
-• Um lembrete para cada comprimido, mesmo a horas
-• Tomou o comprimido mais tarde? O resto do dia é recalculado a partir da hora real da toma
+⏰ LEMBRETES
+• Um lembrete para cada comprimido do esquema de 25 dias do folheto
+• O lembrete seguinte é calculado a partir da hora real da toma anterior
 • Marque o comprimido diretamente a partir da notificação
-• Repetições discretas se se esquecer, e nenhum lembrete durante a noite
+• Hora de deitar: sem lembretes à noite
+• Uma repetição discreta se um comprimido não tiver sido marcado
 
-📅 TODO O TRATAMENTO NUM RELANCE
-• Os comprimidos de hoje, a hora da próxima toma e o progresso total em 100 comprimidos
-• Um calendário de 25 dias com os dias concluídos e os falhados
-• O esquema posológico por fases: dias 1–3, 4–12, 13–16, 17–20 e 21–25
+📅 REGISTO E PROGRESSO
+• Os comprimidos de hoje, a hora do próximo lembrete e o progresso do tratamento
+• Calendário de 25 dias com os dias concluídos e falhados
+• Começou antes de instalar? Indique o dia atual do tratamento e quantos comprimidos já tomou hoje
+• Contador opcional de cigarros
+• O essencial do folheto: como tomar, efeitos indesejáveis, sinais de sobredosagem, contraindicações, precauções
 
-🚭 PENSADA PARA DEIXAR DE FUMAR
-• Indicações claras para cada dia: nos primeiros dias pode fumar entre comprimidos e, o mais tardar no 5.º dia, tem de deixar
-• Contador de cigarros para ver o consumo a descer, e um temporizador sem fumo
-• Verificação após o 5.º dia: se ainda fumar, a app sugere pausar o tratamento e lembra-o de tentar de novo daqui a 60, 75 ou 90 dias, como recomenda o folheto
-• Todos os dias, um novo benefício real de deixar de fumar (fontes: NHS, American Cancer Society)
-• Incentivo e marcos: primeiro comprimido, dia de deixar, meio do caminho, tratamento concluído
+🔒 PRIVADA
+Funciona offline. Sem conta, sem anúncios, sem recolha de dados: tudo fica no seu telemóvel.
 
-✅ COMEÇOU ANTES DE INSTALAR?
-Indique o dia atual do tratamento e quantos comprimidos já tomou hoje; a app continua a partir daí.
+ℹ️ O QUE ESTA APP NÃO É
+O Ciclo de citisina não é um dispositivo médico nem presta serviços médicos. Não faz diagnósticos, não prescreve, não calcula nem altera doses e não vende nem fornece medicamentos. Apenas mostra o esquema padrão do folheto e guarda o que regista.
 
-📖 O ESSENCIAL DO FOLHETO
-Como tomar, possíveis efeitos indesejáveis, sinais de sobredosagem, contraindicações e precauções, sempre à mão.
-
-🔒 PRIVACIDADE EM PRIMEIRO LUGAR
-Sem conta, sem anúncios, sem recolha de dados. Tudo fica no seu telemóvel.
+⚠️ IMPORTANTE
+A app não substitui o aconselhamento médico. Antes de começar, leia o folheto do seu medicamento, confirme que indica o mesmo esquema de 25 dias e consulte o seu médico ou farmacêutico. A citisina está contraindicada, entre outros casos, em enfarte agudo do miocárdio ou AVC recente, angina instável, aterosclerose grave, arritmias, hipertensão grave, gravidez e amamentação, idade inferior a 18 ou superior a 65 anos e hipersensibilidade a qualquer um dos componentes. Se não se sentir bem, consulte um médico.
 
 🌍 Idiomas: português, inglês, espanhol, francês, italiano, alemão, neerlandês, polaco, checo, romeno, ucraniano, russo, cazaque, sérvio, montenegrino, búlgaro.
 
-IMPORTANTE: a app ajuda a seguir o esquema padrão de 25 dias da citisina 1,5 mg e não substitui o aconselhamento médico. Confirme que o folheto do seu medicamento indica o mesmo esquema, leia-o e consulte o seu médico antes de começar o tratamento.
-
-Dextazin, Xistab e todos os outros nomes de produtos mencionados são marcas dos respetivos titulares. O Citisina Tracker é uma app independente e não está associado a nenhum deles, nem é aprovado ou patrocinado por eles.
+A app segue o esquema padrão dos produtos de citisina 1,5 mg, como Dextazin ou Xistab. Estes e todos os outros nomes de produtos mencionados são marcas dos respetivos titulares; a app não está associada a eles nem é aprovada por eles.
