@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Табекс Трекер</string>
+    <string name="app_name">Цитизин курсы</string>
 
     <string name="channel_doses_name">Таблетка қабылдау</string>
-    <string name="channel_doses_description">Табексті қабылдау туралы еске салғыштар</string>
-    <string name="notification_title">Табексті қабылдау уақыты</string>
+    <string name="channel_doses_description">Цитизинді қабылдау туралы еске салғыштар</string>
+    <string name="notification_title">Цитизинді қабылдау уақыты</string>
     <string name="notification_text">%1$d-күн · таблетка %2$d / %3$d</string>
     <string name="notification_action_taken">Қабылдадым</string>
 
@@ -26,7 +26,7 @@
         <item quantity="other">%d таблетка</item>
     </plurals>
 
-    <string name="onboarding_subtitle">Курс көмекшісі: әр таблетканы еске салады және кестені нақты қабылдау уақытына қарай бейімдейді.</string>
+    <string name="onboarding_subtitle">Жеке еске салғыш және қабылдау журналы: әр таблетканы еске салады және келесі еске салуды алдыңғы таблетканы нақты қабылдаған уақыттан бастап есептейді.</string>
     <string name="onboarding_summary_title">Курс қысқаша</string>
     <string name="onboarding_summary_1">• 25 күн, 100 таблетка</string>
     <string name="onboarding_summary_2">• 1–3-күндер: күніне 6 таблетка, 2 сағат аралықпен; кейін таблетка азаяды, үзілістер ұзарады</string>
@@ -56,13 +56,13 @@
     <string name="phase_tip_fifth">21–25-күндер: күніне 1–2 таблетка. Мәреге аз қалды!</string>
 
     <string name="smoking_reduce_title">Әзірге шегуге болады</string>
-    <string name="smoking_reduce_text">Таблеткалар арасында шегуге болады, бірақ күн сайын темекі санын азайтыңыз: таблетка олардың арасындағы үзілісті ұзартуға көмектеседі. %1$d-күннен кешіктірмей тастау керек. Қалған күндер: %2$d.</string>
+    <string name="smoking_reduce_text">Таблеткалар арасында шегуге болады, бірақ күн сайын темекі санын азайтыңыз. %1$d-күннен кешіктірмей тастау керек. Қалған күндер: %2$d.</string>
     <string name="smoking_tomorrow_title">Ертең — темекіден бас тарту күні</string>
     <string name="smoking_tomorrow_text">Нұсқаулық темекіні 5-күннен кешіктірмей тастауды ұсынады. Бүгін темекіні барынша азайтып, дайындалыңыз.</string>
     <string name="smoking_today_title">Бүгін — соңғы мерзім</string>
     <string name="smoking_today_text">5-күн: темекі шегуді толық тоқтатыңыз. Темекі, оттық пен күлсалғыштарды алып тастаңыз.</string>
     <string name="smoking_none_title">Темекі шекпеңіз</string>
-    <string name="smoking_none_text">Табексті қабылдау кезінде темекі шегу никотиннің жанама әсерлерін күшейтеді (жүрек айну, жүрек соғуының жиілеуі, бас ауруы).</string>
+    <string name="smoking_none_text">Цитизинді қабылдау кезінде темекі шегу никотиннің жанама әсерлерін күшейтеді (жүрек айну, жүрек соғуының жиілеуі, бас ауруы).</string>
     <string name="still_smoking_title">Әлі шегесіз бе?</string>
     <string name="still_smoking_text">Егер 5-күннен кейін де шегіп жүрсеңіз, нұсқаулық курсты тоқтатып, оны 2–3 айдан кейін қайталауға кеңес береді. Препаратты қабылдау кезінде шегу қауіпті — никотиннің жанама әсерлері күшейеді.</string>
     <plurals name="leftover_title">
@@ -71,7 +71,8 @@
     </plurals>
     <string name="leftover_text">Қалған таблеткалар ұйқы уақытына дейінгі кестеге сыймайды. Аралықтарды қысқартпаңыз және екі таблетканы бірден ішпеңіз: ұсынылған дозадан асыруға болмайды. Ертең кесте бойынша жалғастырыңыз.</string>
     <string name="important">Маңызды</string>
-    <string name="disclaimer">Қолданба қабылдау кестесін сақтауға көмектеседі және дәрігер кеңесін алмастырмайды. Курсты бастамас бұрын препараттың нұсқаулығын оқыңыз.</string>
+    <string name="disclaimer">Бұл қолданба — жеке еске салғыш және қабылдау журналы, медициналық бұйым емес. Ол дозаны тағайындамайды, есептемейді және өзгертпейді, дәрігер кеңесін алмастырмайды. Курсты бастамас бұрын препараттың нұсқаулығын оқып, дәрігермен немесе фармацевтпен кеңесіңіз.</string>
+    <string name="onboarding_contraindications">Цитизин барлығына бірдей жарамайды. Қарсы көрсетілімдердің ішінде: жақында болған инфаркт немесе инсульт, тұрақсыз стенокардия, аритмиялар, ауыр артериялық гипертензия, жүктілік және бала емізу кезеңі, 18 жасқа дейінгі немесе 65 жастан жоғары жас. Толық тізім — «Нұсқаулық» қойындысында.</string>
 
     <string name="not_started_title">Курс әлі басталған жоқ</string>
     <string name="not_started_text">Бірінші күн — %1$s.</string>
@@ -144,7 +145,7 @@
     </string-array>
     <string name="guide_smoking_title">Темекі шегу</string>
     <string-array name="guide_smoking">
-        <item>Алғашқы күндері темекіні біртіндеп азайта отырып, таблеткалар арасында шегуге болады: таблетка темекілер арасындағы үзілісті ұзартуға көмектеседі.</item>
+        <item>Алғашқы күндері темекіні біртіндеп азайта отырып, таблеткалар арасында шегуге болады.</item>
         <item>Темекіні емделудің 5-күнінен кешіктірмей тастаңыз.</item>
         <item>Емделу кезінде темекі шегу никотиннің жанама әсерлерін күшейтеді.</item>
         <item>Егер тастай алмасаңыз (5-күннен кейін де шегіп жүрсеңіз), курсты тоқтатып, 2–3 айдан кейін қайта көріңіз.</item>
@@ -180,25 +181,25 @@
     <string name="next">Келесі</string>
     <string name="back">Артқа</string>
     <string name="notif_setup_title">Еске салғыштарды баптау</string>
-    <string name="notif_setup_subtitle">Кесте таблеткаларды өткізіп алмағанда ғана жұмыс істейді. Еске салғыштар әрдайым жетуі үшін қолданбаға бірнеше рұқсат беріңіз.</string>
+    <string name="notif_setup_subtitle">Еске салғыштар уақытында келуі үшін қолданбаға бірнеше рұқсат беріңіз.</string>
     <string name="notif_perm_title">Хабарландырулар</string>
     <string name="notif_perm_text">Әр таблетканы еске салу үшін қажет.</string>
     <string name="exact_perm_title">Дәл оятқыштар</string>
     <string name="exact_perm_text">Еске салғыштар бірнеше минут кешікпей, дәл уақытында келуі үшін.</string>
     <string name="dnd_title">Мазаламау</string>
-    <string name="dnd_text">Міндетті емес. Егер «Мазаламау» режимін қолдансаңыз, еске салғыштар бәрібір келуі үшін Табекс Трекерді рұқсат етілген қолданбаларға қосыңыз: Режимдер → Мазаламау → Қолданбалар.</string>
+    <string name="dnd_text">Міндетті емес. Егер «Мазаламау» режимін қолдансаңыз, еске салғыштар бәрібір келуі үшін «Цитизин курсы» қолданбасын рұқсат етілген қолданбаларға қосыңыз: Режимдер → Мазаламау → Қолданбалар.</string>
     <string name="status_allowed">Рұқсат етілген</string>
     <string name="open_settings">Баптауларды ашу</string>
     <string name="reminders_not_set_title">Еске салғыштар келмеуі мүмкін</string>
     <string name="reminders_not_set_text">Кейбір рұқсаттар жоқ. Оларсыз таблетканы өткізіп алуыңыз мүмкін.</string>
     <string name="set_up">Баптау</string>
     <string name="settings_notifications">Хабарландыруларды баптау</string>
-    <string name="retry_notification_title">Табексті қайта көруге дайынсыз ба?</string>
+    <string name="retry_notification_title">Цитизинді қайта көруге дайынсыз ба?</string>
     <string name="retry_notification_text">Бірнеше ай өтті. Егер әлі де темекіні тастағыңыз келсе, жаңа курс бастай аласыз.</string>
 
     <string name="milestone_continue">Жалғастыру</string>
     <string name="milestone_first_title">Жол басталды</string>
-    <string name="milestone_first_text">Бірінші таблетка белгіленді. Әр келесісі сізді темекісіз өмірге жақындатады.</string>
+    <string name="milestone_first_text">Бірінші таблетка белгіленді. Келесі еске салу осы уақыттан бастап есептеледі.</string>
     <string name="milestone_day_title">%1$d-күн аяқталды!</string>
     <string name="milestone_day_text">Бүгінгі таблеткалардың бәрі қабылданды. Керемет тәртіп! Қалған күндер: %1$d.</string>
     <string name="milestone_quit_day_title">Бас тарту күні жеңілді</string>
@@ -212,12 +213,12 @@
     <string-array name="motivation">
         <item>Осылай жалғастырыңыз! 💪</item>
         <item>Керемет, дәл кесте бойынша!</item>
-        <item>Түтінсіз өмірге тағы бір қадам жақын.</item>
+        <item>Журналға тағы бір таблетка қосылды.</item>
         <item>Сізде бәрі жақсы шығып жатыр!</item>
         <item>Әр таблетка маңызды. Жарайсыз!</item>
         <item>Берік болыңыз, сіз мұны істей аласыз!</item>
         <item>Міне, осындай рух! 🙌</item>
-        <item>Өкпеңіз сізге рахмет айтады.</item>
+        <item>Қадам сайын алға!</item>
     </string-array>
 
     <string name="smoking_check_title">%1$d-күн: темекіні тастадыңыз ба?</string>
@@ -226,7 +227,7 @@
     <string name="smoking_check_still">Жоқ, әлі шегемін</string>
     <string name="smoking_check_later">Кейінірек сұрау</string>
     <string name="stop_course_title">Курсты тоқтата тұрған жөн</string>
-    <string name="stop_course_text">Егер темекіні тастай алмасаңыз, нұсқаулық емделуді тоқтатып, оны 2–3 айдан кейін қайталауды ұсынады. Табексті қабылдау кезінде темекі шегу никотиннің жанама әсерлерін күшейтеді. Сізге қашан еске салайық?</string>
+    <string name="stop_course_text">Егер темекіні тастай алмасаңыз, нұсқаулық емделуді тоқтатып, оны 2–3 айдан кейін қайталауды ұсынады. Цитизинді қабылдау кезінде темекі шегу никотиннің жанама әсерлерін күшейтеді. Сізге қашан еске салайық?</string>
     <string name="stop_course_remind_in">%1$d күннен кейін еске салу</string>
     <string name="stop_course_continue">Курсты бәрібір жалғастыру</string>
     <string name="stop_course_action">Курсты тоқтата тұру</string>

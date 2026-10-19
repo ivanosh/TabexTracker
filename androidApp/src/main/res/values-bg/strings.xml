@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Табекс Тракер</string>
+    <string name="app_name">Курс с цитизин</string>
 
     <!-- Notifications -->
     <string name="channel_doses_name">Напомняния за таблетки</string>
-    <string name="channel_doses_description">Напомняния за прием на Табекс</string>
-    <string name="notification_title">Време е за Табекс</string>
+    <string name="channel_doses_description">Напомняния за прием на цитизин</string>
+    <string name="notification_title">Време е за цитизин</string>
     <string name="notification_text">Ден %1$d · таблетка %2$d от %3$d</string>
     <string name="notification_action_taken">Взета</string>
 
@@ -30,7 +30,7 @@
     </plurals>
 
     <!-- Onboarding -->
-    <string name="onboarding_subtitle">Вашият помощник по време на курса: напомня за всяка таблетка и нагласява графика според реалното време на прием.</string>
+    <string name="onboarding_subtitle">Лични напомняния и дневник на приема: напомня за всяка таблетка и отчита следващото напомняне от реалното време на предишния прием.</string>
     <string name="onboarding_summary_title">Курсът накратко</string>
     <string name="onboarding_summary_1">• 25 дни, 100 таблетки</string>
     <string name="onboarding_summary_2">• Дни 1–3: 6 таблетки дневно през 2 часа; след това по-малко таблетки с по-дълги паузи</string>
@@ -62,13 +62,13 @@
 
     <!-- Smoking -->
     <string name="smoking_reduce_title">Все още може да пушите</string>
-    <string name="smoking_reduce_text">Може да пушите между таблетките, но намалявайте всеки ден: таблетката помага да удължите паузите между цигарите. Спрете най-късно до ден %1$d. Оставащи дни: %2$d.</string>
+    <string name="smoking_reduce_text">Може да пушите между таблетките, но намалявайте всеки ден. Спрете най-късно до ден %1$d. Оставащи дни: %2$d.</string>
     <string name="smoking_tomorrow_title">Утре е денят за спиране</string>
     <string name="smoking_tomorrow_text">Листовката препоръчва да спрете най-късно до 5-ия ден. Днес сведете цигарите до минимум и се подгответе.</string>
     <string name="smoking_today_title">Днес е крайният срок</string>
     <string name="smoking_today_text">Ден 5: спрете напълно пушенето. Изхвърлете цигарите, запалките и пепелниците.</string>
     <string name="smoking_none_title">Не пушете</string>
-    <string name="smoking_none_text">Пушенето по време на лечението с Табекс засилва нежеланите ефекти на никотина (гадене, ускорен пулс, главоболие).</string>
+    <string name="smoking_none_text">Пушенето по време на лечението с цитизин засилва нежеланите ефекти на никотина (гадене, ускорен пулс, главоболие).</string>
     <string name="still_smoking_title">Още пушите?</string>
     <string name="still_smoking_text">Ако все още пушите след 5-ия ден, листовката съветва да прекратите курса и да започнете отново след 2–3 месеца. Пушенето по време на приема е опасно, защото нежеланите ефекти на никотина се засилват.</string>
     <plurals name="leftover_title">
@@ -77,7 +77,8 @@
     </plurals>
     <string name="leftover_text">Оставащите таблетки не се побират в графика преди лягане. Не съкращавайте интервалите и не вземайте две таблетки наведнъж: никога не превишавайте препоръчаната доза. Продължете по графика утре.</string>
     <string name="important">Важно</string>
-    <string name="disclaimer">Приложението помага да следвате схемата на прием и не замества съвета на лекар. Прочетете листовката преди да започнете курса.</string>
+    <string name="disclaimer">Приложението е лични напомняния и дневник на приема, а не медицинско изделие. То не предписва, не изчислява и не променя дозите и не замества съвета на лекар. Преди да започнете курса, прочетете листовката и се консултирайте с лекар или фармацевт.</string>
+    <string name="onboarding_contraindications">Цитизинът не е подходящ за всеки. Противопоказанията включват скорошен инфаркт или мозъчен инсулт, нестабилна стенокардия, аритмии, тежка хипертония, бременност и кърмене, възраст под 18 или над 65 години. Пълният списък е в раздела „Справка“.</string>
 
     <!-- Today -->
     <string name="not_started_title">Курсът още не е започнал</string>
@@ -140,7 +141,7 @@
     <string name="reset_text">Цялата история на таблетките и цигарите ще бъде изтрита.</string>
     <string name="reset">Нулирай</string>
 
-    <!-- Guide: from the official Tabex (cytisine 1.5 mg) package leaflet -->
+    <!-- Guide: from the cytisine 1.5 mg package leaflet -->
     <string name="guide_how_title">Начин на приложение</string>
     <string-array name="guide_how">
         <item>Таблетките се поглъщат цели с достатъчно количество вода.</item>
@@ -154,7 +155,7 @@
     </string-array>
     <string name="guide_smoking_title">Тютюнопушене</string>
     <string-array name="guide_smoking">
-        <item>През първите дни може да пушите между таблетките, като постепенно намалявате цигарите: таблетката помага да удължите паузите между тях.</item>
+        <item>През първите дни може да пушите между таблетките, като постепенно намалявате цигарите.</item>
         <item>Спрете тютюнопушенето не по-късно от 5-ия ден от лечението.</item>
         <item>Пушенето по време на лечението засилва нежеланите ефекти на никотина.</item>
         <item>Ако не успеете да спрете (все още пушите след 5-ия ден), прекратете курса и опитайте отново след 2–3 месеца.</item>
@@ -191,26 +192,26 @@
     <string name="next">Напред</string>
     <string name="back">Назад</string>
     <string name="notif_setup_title">Настройка на напомнянията</string>
-    <string name="notif_setup_subtitle">Схемата работи само ако не пропускате таблетки. Дайте на приложението няколко разрешения, за да получавате напомнянията винаги.</string>
+    <string name="notif_setup_subtitle">Дайте на приложението няколко разрешения, за да получавате напомнянията навреме.</string>
     <string name="notif_perm_title">Известия</string>
     <string name="notif_perm_text">Нужни са, за да ви напомняме за всяка таблетка.</string>
     <string name="exact_perm_title">Точни аларми</string>
     <string name="exact_perm_text">За да пристигат напомнянията точно навреме, а не с няколко минути закъснение.</string>
     <string name="dnd_title">Не безпокойте</string>
-    <string name="dnd_text">По желание. Ако използвате „Не безпокойте“, добавете Табекс Тракер към разрешените приложения, за да получавате напомнянията: Режими → Не безпокойте → Приложения.</string>
+    <string name="dnd_text">По желание. Ако използвате „Не безпокойте“, добавете „Курс с цитизин“ към разрешените приложения, за да получавате напомнянията: Режими → Не безпокойте → Приложения.</string>
     <string name="status_allowed">Разрешено</string>
     <string name="open_settings">Отвори настройките</string>
     <string name="reminders_not_set_title">Напомнянията може да не пристигат</string>
     <string name="reminders_not_set_text">Липсват някои разрешения. Без тях може да пропуснете таблетка.</string>
     <string name="set_up">Настрой</string>
     <string name="settings_notifications">Настройка на известията</string>
-    <string name="retry_notification_title">Готови ли сте да опитате пак с Табекс?</string>
+    <string name="retry_notification_title">Готови ли сте да опитате пак с цитизин?</string>
     <string name="retry_notification_text">Минаха няколко месеца. Ако все още искате да спрете цигарите, можете да започнете нов курс.</string>
 
     <!-- Motivation -->
     <string name="milestone_continue">Продължавам</string>
     <string name="milestone_first_title">Пътят започна</string>
-    <string name="milestone_first_text">Първата таблетка е отбелязана. Всяка следваща ви приближава до живот без цигари.</string>
+    <string name="milestone_first_text">Първата таблетка е отбелязана. Следващото напомняне се отчита от нея.</string>
     <string name="milestone_day_title">Ден %1$d е завършен!</string>
     <string name="milestone_day_text">Всички таблетки за днес са взети. Страхотна дисциплина! Оставащи дни: %1$d.</string>
     <string name="milestone_quit_day_title">Денят за спиране е покорен</string>
@@ -224,12 +225,12 @@
     <string-array name="motivation">
         <item>Продължавайте така! 💪</item>
         <item>Браво, точно по график!</item>
-        <item>Още една крачка към живот без цигари.</item>
+        <item>Още една таблетка в дневника.</item>
         <item>Справяте се чудесно!</item>
         <item>Всяка таблетка е важна. Браво!</item>
         <item>Дръжте се, ще успеете!</item>
         <item>Така се прави! 🙌</item>
-        <item>Белите ви дробове ви благодарят.</item>
+        <item>Стъпка по стъпка!</item>
     </string-array>
 
     <!-- Smoking check and pausing the course -->
@@ -239,7 +240,7 @@
     <string name="smoking_check_still">Не, още пуша</string>
     <string name="smoking_check_later">Попитай ме по-късно</string>
     <string name="stop_course_title">Помислете за прекъсване на курса</string>
-    <string name="stop_course_text">Ако не успявате да спрете цигарите, листовката препоръчва да прекратите лечението и да опитате отново след 2–3 месеца. Пушенето по време на приема на Табекс засилва нежеланите ефекти на никотина. Кога да ви напомним?</string>
+    <string name="stop_course_text">Ако не успявате да спрете цигарите, листовката препоръчва да прекратите лечението и да опитате отново след 2–3 месеца. Пушенето по време на приема на цитизин засилва нежеланите ефекти на никотина. Кога да ви напомним?</string>
     <string name="stop_course_remind_in">Напомни ми след %1$d дни</string>
     <string name="stop_course_continue">Продължи курса въпреки това</string>
     <string name="stop_course_action">Прекъсни курса</string>

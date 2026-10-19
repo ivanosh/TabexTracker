@@ -1,34 +1,28 @@
-Stai smettendo di fumare con la citisina, ad esempio Defucitan? Il ciclo di 25 giorni con compresse di citisina da 1,5 mg ha uno schema rigoroso: all’inizio 6 compresse al giorno, poi sempre meno e con pause più lunghe. Citisina Tracker tiene d’occhio lo schema al posto tuo, così non devi contare le ore.
+Ciclo di citisina è un promemoria personale e un diario delle assunzioni per lo schema fisso di 25 giorni riportato nel foglietto illustrativo delle compresse di citisina da 1,5 mg. Segni ogni compressa quando la prendi e l’app ti ricorda quando, secondo quello schema, tocca alla successiva.
 
-⏰ PROMEMORIA CHE SI ADATTANO A TE
-• Un promemoria per ogni compressa, puntuale al minuto
-• Presa in ritardo? Il resto della giornata viene ricalcolato dall’ora effettiva di assunzione
+⏰ PROMEMORIA
+• Un promemoria per ogni compressa dello schema di 25 giorni del foglietto
+• Il promemoria successivo si calcola dall’ora effettiva dell’assunzione precedente
 • Segna la compressa direttamente dalla notifica
-• Ripetizioni discrete se te ne dimentichi, e niente promemoria di notte
+• Ora di andare a letto: nessun promemoria di notte
+• Una ripetizione discreta se una compressa non è stata segnata
 
-📅 TUTTO IL CICLO A COLPO D’OCCHIO
-• Le compresse di oggi, l’ora della prossima dose e il progresso complessivo su 100 compresse
-• Un calendario di 25 giorni con i giorni completati e quelli saltati
-• Lo schema di assunzione per fasi: giorni 1–3, 4–12, 13–16, 17–20 e 21–25
+📅 DIARIO E PROGRESSI
+• Le compresse di oggi, l’ora del prossimo promemoria e i progressi del ciclo
+• Calendario di 25 giorni con giorni completati e saltati
+• Hai iniziato prima di installare l’app? Inserisci il giorno attuale del ciclo e quante compresse hai già preso oggi
+• Contatore facoltativo delle sigarette
+• L’essenziale dal foglietto: come assumere, effetti indesiderati, segni di sovradosaggio, controindicazioni, precauzioni
 
-🚭 PENSATA PER SMETTERE DI FUMARE
-• Indicazioni chiare giorno per giorno: nei primi giorni puoi fumare tra una compressa e l’altra, ma devi smettere al più tardi entro il 5° giorno
-• Contatore di sigarette per vedere il fumo diminuire, più un timer senza fumo
-• Verifica dopo il 5° giorno: se fumi ancora, l’app propone di sospendere il ciclo e ti ricorda di riprovare tra 60, 75 o 90 giorni, come raccomanda il foglietto illustrativo
-• Ogni giorno un nuovo beneficio reale dello smettere di fumare (fonti: NHS, American Cancer Society)
-• Incoraggiamento e traguardi: prima compressa, giorno dello stop, metà strada, ciclo completato
+🔒 PRIVATA
+Funziona offline. Nessun account, nessuna pubblicità, nessuna raccolta di dati: tutto resta sul tuo telefono.
 
-✅ HAI INIZIATO PRIMA DI INSTALLARE L’APP?
-Inserisci il giorno attuale del ciclo e quante compresse hai già preso oggi: l’app riparte da lì.
+ℹ️ COSA NON È QUESTA APP
+Ciclo di citisina non è un dispositivo medico e non fornisce servizi medici. Non fa diagnosi, non prescrive, non calcola e non modifica le dosi, non vende né fornisce medicinali. Mostra solo lo schema standard del foglietto e registra ciò che segni.
 
-📖 L’ESSENZIALE DEL FOGLIETTO ILLUSTRATIVO
-Come assumere le compresse, possibili effetti indesiderati, segni di sovradosaggio, controindicazioni e precauzioni, sempre a portata di mano.
-
-🔒 PRIVACY PRIMA DI TUTTO
-Nessun account, nessuna pubblicità, nessuna raccolta di dati. Tutto resta sul tuo telefono.
+⚠️ IMPORTANTE
+L’app non sostituisce il parere del medico. Prima di iniziare leggi il foglietto del tuo medicinale, verifica che riporti lo stesso schema di 25 giorni e consulta il medico o il farmacista. La citisina è controindicata, tra l’altro, in caso di infarto miocardico acuto o ictus recente, angina instabile, aterosclerosi grave, aritmie, ipertensione grave, in gravidanza e allattamento, sotto i 18 o sopra i 65 anni e in caso di ipersensibilità a uno qualsiasi dei componenti. Se non ti senti bene, rivolgiti a un medico.
 
 🌍 Lingue: italiano, inglese, spagnolo, francese, portoghese, tedesco, olandese, polacco, ceco, rumeno, ucraino, russo, kazako, serbo, montenegrino, bulgaro.
 
-IMPORTANTE: l’app ti aiuta a seguire lo schema standard di 25 giorni per la citisina 1,5 mg e non sostituisce il parere del medico. Verifica che il foglietto illustrativo del tuo medicinale riporti lo stesso schema, leggilo e consulta il medico prima di iniziare il trattamento.
-
-Defucitan e tutti gli altri nomi di prodotti citati sono marchi dei rispettivi titolari. Citisina Tracker è un’app indipendente e non è affiliata, approvata o sponsorizzata da nessuno di essi.
+L’app segue lo schema standard dei prodotti a base di citisina 1,5 mg come Defucitan. Defucitan e tutti gli altri nomi di prodotti citati sono marchi dei rispettivi titolari; l’app non è affiliata a essi né approvata da essi.

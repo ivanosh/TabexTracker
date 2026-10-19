@@ -20,7 +20,7 @@ import androidx.compose.ui.unit.dp
 import me.ivanosh.tabex.R
 import me.ivanosh.tabex.domain.AdviceLevel
 
-/** Разделы по официальной инструкции к Табексу; тексты — в строковых ресурсах. */
+/** Разделы по инструкции к цитизину 1,5 мг; тексты — в строковых ресурсах. */
 private val sections = listOf(
     R.string.guide_how_title to R.array.guide_how,
     R.string.guide_smoking_title to R.array.guide_smoking,
