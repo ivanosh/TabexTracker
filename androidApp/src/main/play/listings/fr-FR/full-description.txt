@@ -1,34 +1,28 @@
-Vous arrêtez de fumer avec la cytisine, par exemple Decigatan ? La cure de 25 jours de comprimés de cytisine 1,5 mg suit un schéma strict : 6 comprimés par jour au début, puis de moins en moins, avec des pauses plus longues. Cytisine Tracker surveille le planning à votre place, pour que vous n’ayez pas à compter les heures.
+Cure de cytisine est un rappel personnel et un journal des prises pour le schéma fixe de 25 jours imprimé dans la notice des comprimés de cytisine 1,5 mg. Vous notez chaque comprimé quand vous le prenez, et l’app vous rappelle quand le suivant est prévu selon ce schéma.
 
-⏰ DES RAPPELS QUI S’ADAPTENT À VOUS
-• Un rappel pour chaque comprimé, à l’heure pile
-• Comprimé pris en retard ? Le reste de la journée est recalculé à partir de l’heure réelle de prise
+⏰ RAPPELS
+• Un rappel pour chaque comprimé du schéma de 25 jours de la notice
+• Le rappel suivant est calculé à partir de l’heure réelle de la prise précédente
 • Notez le comprimé directement depuis la notification
-• Des relances discrètes en cas d’oubli, et aucun rappel la nuit
+• Heure du coucher : aucun rappel la nuit
+• Un rappel discret si un comprimé n’a pas été noté
 
-📅 TOUTE LA CURE EN UN COUP D’ŒIL
-• Les comprimés du jour, l’heure de la prochaine prise et votre progression sur 100 comprimés
-• Un calendrier de 25 jours avec les jours terminés et oubliés
-• Le schéma de prise par étapes : jours 1–3, 4–12, 13–16, 17–20 et 21–25
+📅 JOURNAL ET PROGRESSION
+• Les comprimés du jour, l’heure du prochain rappel et la progression de la cure
+• Un calendrier de 25 jours avec les jours terminés et manqués
+• Commencé avant d’installer l’app ? Indiquez le jour actuel de la cure et le nombre de comprimés déjà pris aujourd’hui
+• Compteur de cigarettes facultatif
+• L’essentiel de la notice : mode de prise, effets indésirables, signes de surdosage, contre-indications, précautions
 
-🚭 CONÇUE POUR ARRÊTER DE FUMER
-• Des conseils clairs jour après jour : les premiers jours, vous pouvez fumer entre les comprimés, et vous devez arrêter au plus tard le 5e jour
-• Un compteur de cigarettes pour voir votre consommation baisser, et un chrono sans tabac
-• Un bilan après le 5e jour : si vous fumez encore, l’app propose de suspendre la cure et vous rappelle de réessayer dans 60, 75 ou 90 jours, comme le recommande la notice
-• Chaque jour, un nouveau bénéfice réel de l’arrêt du tabac (sources : NHS, American Cancer Society)
-• Encouragements et étapes : premier comprimé, jour de l’arrêt, mi-parcours, cure terminée
+🔒 CONFIDENTIEL
+Fonctionne hors ligne. Pas de compte, pas de publicité, aucune collecte de données : tout reste sur votre téléphone.
 
-✅ COMMENCÉ AVANT L’INSTALLATION ?
-Indiquez simplement le jour de cure en cours et le nombre de comprimés déjà pris aujourd’hui ; l’app reprend à partir de là.
+ℹ️ CE QUE CETTE APP N’EST PAS
+Cure de cytisine n’est pas un dispositif médical et ne fournit aucun service médical. Elle ne pose aucun diagnostic, ne prescrit, ne calcule ni ne modifie aucune dose, et ne vend ni ne fournit de médicaments. Elle affiche seulement le schéma standard de la notice et enregistre ce que vous notez.
 
-📖 L’ESSENTIEL DE LA NOTICE
-Mode d’emploi, effets indésirables possibles, signes de surdosage, contre-indications et précautions, toujours à portée de main.
-
-🔒 CONFIDENTIALITÉ AVANT TOUT
-Pas de compte, pas de publicité, aucune collecte de données. Tout reste sur votre téléphone.
+⚠️ IMPORTANT
+Cette app ne remplace pas un avis médical. Avant de commencer, lisez la notice de votre médicament, vérifiez qu’elle indique le même schéma de 25 jours et demandez conseil à votre médecin ou pharmacien. La cytisine est contre-indiquée, entre autres, en cas d’infarctus aigu du myocarde ou d’AVC récent, d’angor instable, d’athérosclérose sévère, d’arythmies, d’hypertension sévère, pendant la grossesse et l’allaitement, avant 18 ans ou après 65 ans et en cas d’hypersensibilité à l’un des composants. Si vous ne vous sentez pas bien, consultez un médecin.
 
 🌍 Langues : français, anglais, néerlandais, allemand, italien, espagnol, portugais, polonais, tchèque, roumain, ukrainien, russe, kazakh, serbe, monténégrin, bulgare.
 
-IMPORTANT : l’app vous aide à suivre le schéma standard de 25 jours de la cytisine 1,5 mg et ne remplace pas un avis médical. Vérifiez que la notice de votre médicament indique le même schéma, lisez-la et consultez votre médecin avant de commencer le traitement.
-
-Decigatan et tous les autres noms de produits cités sont des marques de leurs propriétaires respectifs. Cytisine Tracker est une app indépendante, qui n’est ni affiliée à eux, ni approuvée, ni sponsorisée par eux.
+L’app suit le schéma standard des produits à base de cytisine 1,5 mg comme Decigatan. Decigatan et tous les autres noms de produits cités sont des marques de leurs propriétaires respectifs ; cette app n’est ni affiliée à eux ni approuvée par eux.

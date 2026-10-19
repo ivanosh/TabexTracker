@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Citisina Tracker</string>
+    <string name="app_name">Ciclo di citisina</string>
 
     <string name="channel_doses_name">Promemoria compresse</string>
     <string name="channel_doses_description">Promemoria per prendere la citisina</string>
@@ -27,7 +27,7 @@
         <item quantity="other">%d compresse</item>
     </plurals>
 
-    <string name="onboarding_subtitle">Il tuo compagno per il ciclo: ti ricorda ogni compressa e adatta lo schema a quando la prendi davvero.</string>
+    <string name="onboarding_subtitle">Il tuo promemoria personale e diario delle assunzioni: ti ricorda ogni compressa e calcola il promemoria successivo dall’ora in cui hai davvero preso la precedente.</string>
     <string name="onboarding_summary_title">Il ciclo in breve</string>
     <string name="onboarding_summary_1">• 25 giorni, 100 compresse</string>
     <string name="onboarding_summary_2">• Giorni 1–3: 6 compresse al giorno, a 2 ore di distanza; poi meno compresse con pause più lunghe</string>
@@ -57,7 +57,7 @@
     <string name="phase_tip_fifth">Giorni 21–25: 1–2 compresse al giorno. Il rettilineo finale!</string>
 
     <string name="smoking_reduce_title">Puoi ancora fumare</string>
-    <string name="smoking_reduce_text">Puoi fumare tra una compressa e l’altra, ma riduci ogni giorno: la compressa ti aiuta ad allungare le pause tra le sigarette. Smetti al più tardi entro il giorno %1$d. Giorni rimasti: %2$d.</string>
+    <string name="smoking_reduce_text">Puoi fumare tra una compressa e l’altra, ma riduci ogni giorno. Smetti al più tardi entro il giorno %1$d. Giorni rimasti: %2$d.</string>
     <string name="smoking_tomorrow_title">Domani è il giorno in cui smetti</string>
     <string name="smoking_tomorrow_text">Il foglietto illustrativo consiglia di smettere al più tardi entro il 5° giorno. Oggi riduci le sigarette al minimo e preparati.</string>
     <string name="smoking_today_title">Oggi è la scadenza</string>
@@ -73,7 +73,8 @@
     </plurals>
     <string name="leftover_text">Le compresse rimanenti non rientrano nello schema prima dell’ora di dormire. Non accorciare gli intervalli e non prendere due compresse insieme: non superare mai la dose raccomandata. Domani continua secondo lo schema.</string>
     <string name="important">Importante</string>
-    <string name="disclaimer">L’app ti aiuta a seguire lo schema di assunzione e non sostituisce il parere del medico. Leggi il foglietto illustrativo prima di iniziare il ciclo.</string>
+    <string name="disclaimer">Questa app è un promemoria personale e un diario delle assunzioni, non un dispositivo medico. Non prescrive, non calcola e non modifica le dosi e non sostituisce il parere del medico. Prima di iniziare il ciclo leggi il foglietto illustrativo e consulta il medico o il farmacista.</string>
+    <string name="onboarding_contraindications">La citisina non è adatta a tutti. Tra le controindicazioni: infarto o ictus recente, angina instabile, aritmie, ipertensione grave, gravidanza e allattamento, età inferiore a 18 o superiore a 65 anni. L’elenco completo è nella scheda “Guida”.</string>
 
     <string name="not_started_title">Il ciclo non è ancora iniziato</string>
     <string name="not_started_text">Primo giorno: %1$s.</string>
@@ -148,7 +149,7 @@
     </string-array>
     <string name="guide_smoking_title">Fumo</string>
     <string-array name="guide_smoking">
-        <item>Nei primi giorni puoi fumare tra una compressa e l’altra riducendo gradualmente: la compressa aiuta ad allungare le pause tra le sigarette.</item>
+        <item>Nei primi giorni puoi fumare tra una compressa e l’altra riducendo gradualmente.</item>
         <item>Smetti di fumare al più tardi entro il 5° giorno di trattamento.</item>
         <item>Fumare durante il trattamento intensifica gli effetti indesiderati della nicotina.</item>
         <item>Se non riesci a smettere (fumi ancora dopo il 5° giorno), interrompi il ciclo e riprova tra 2–3 mesi.</item>
@@ -184,13 +185,13 @@
     <string name="next">Avanti</string>
     <string name="back">Indietro</string>
     <string name="notif_setup_title">Configura i promemoria</string>
-    <string name="notif_setup_subtitle">Lo schema funziona solo se non salti compresse. Concedi all’app alcuni permessi perché i promemoria ti raggiungano sempre.</string>
+    <string name="notif_setup_subtitle">Concedi all’app alcuni permessi perché i promemoria ti raggiungano in orario.</string>
     <string name="notif_perm_title">Notifiche</string>
     <string name="notif_perm_text">Servono per ricordarti ogni compressa.</string>
     <string name="exact_perm_title">Sveglie esatte</string>
     <string name="exact_perm_text">Così i promemoria arrivano puntuali e non con qualche minuto di ritardo.</string>
     <string name="dnd_title">Non disturbare</string>
-    <string name="dnd_text">Facoltativo. Se usi Non disturbare, aggiungi Citisina Tracker alle app consentite perché i promemoria arrivino comunque: Modalità → Non disturbare → App.</string>
+    <string name="dnd_text">Facoltativo. Se usi Non disturbare, aggiungi Ciclo di citisina alle app consentite perché i promemoria arrivino comunque: Modalità → Non disturbare → App.</string>
     <string name="status_allowed">Consentito</string>
     <string name="open_settings">Apri impostazioni</string>
     <string name="reminders_not_set_title">I promemoria potrebbero non arrivare</string>
@@ -202,7 +203,7 @@
 
     <string name="milestone_continue">Continua</string>
     <string name="milestone_first_title">Il viaggio è iniziato</string>
-    <string name="milestone_first_text">Prima compressa registrata. Ognuna delle prossime ti avvicina a una vita senza sigarette.</string>
+    <string name="milestone_first_text">Prima compressa registrata. Il prossimo promemoria si calcola da questa.</string>
     <string name="milestone_day_title">Giorno %1$d completato!</string>
     <string name="milestone_day_text">Tutte le compresse di oggi sono state prese. Ottima disciplina! Giorni rimasti: %1$d.</string>
     <string name="milestone_quit_day_title">Giorno dello stop superato</string>
@@ -216,12 +217,12 @@
     <string-array name="motivation">
         <item>Continua così! 💪</item>
         <item>Ottimo, perfettamente in orario!</item>
-        <item>Un passo più vicino a una vita senza fumo.</item>
+        <item>Un’altra compressa registrata.</item>
         <item>Stai andando alla grande!</item>
         <item>Ogni compressa conta. Bravo!</item>
         <item>Tieni duro, ce la puoi fare!</item>
         <item>Questo è lo spirito giusto! 🙌</item>
-        <item>I tuoi polmoni ti ringraziano.</item>
+        <item>Passo dopo passo!</item>
     </string-array>
 
     <string name="smoking_check_title">Giorno %1$d: hai smesso di fumare?</string>

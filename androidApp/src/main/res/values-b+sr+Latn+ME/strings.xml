@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Tabex Tracker</string>
+    <string name="app_name">Kurs citizina</string>
 
     <!-- Notifications -->
     <string name="channel_doses_name">Podsjetnici za tablete</string>
-    <string name="channel_doses_description">Podsjetnici za uzimanje Tabexa</string>
-    <string name="notification_title">Vrijeme je za Tabex</string>
+    <string name="channel_doses_description">Podsjetnici za uzimanje citizina</string>
+    <string name="notification_title">Vrijeme je za citizin</string>
     <string name="notification_text">Dan %1$d · tableta %2$d od %3$d</string>
     <string name="notification_action_taken">Uzeta</string>
 
@@ -31,7 +31,7 @@
     </plurals>
 
     <!-- Onboarding -->
-    <string name="onboarding_subtitle">Vaš saputnik kroz terapiju: podsjeća vas na svaku tabletu i prilagođava raspored stvarnom vremenu uzimanja.</string>
+    <string name="onboarding_subtitle">Lični podsjetnik i dnevnik uzimanja: podsjeća vas na svaku tabletu i računa sljedeći podsjetnik od stvarnog vremena uzimanja prethodne.</string>
     <string name="onboarding_summary_title">Terapija ukratko</string>
     <string name="onboarding_summary_1">• 25 dana, 100 tableta</string>
     <string name="onboarding_summary_2">• Dani 1–3: 6 tableta dnevno, u razmaku od 2 sata; kasnije manje tableta s dužim pauzama</string>
@@ -63,13 +63,13 @@
 
     <!-- Smoking -->
     <string name="smoking_reduce_title">Još smijete pušiti</string>
-    <string name="smoking_reduce_text">Smijete pušiti između tableta, ali svakog dana sve manje: tableta vam pomaže da produžite pauze između cigareta. Prestanite najkasnije do %1$d. dana. Preostalo dana: %2$d.</string>
+    <string name="smoking_reduce_text">Smijete pušiti između tableta, ali svakog dana sve manje. Prestanite najkasnije do %1$d. dana. Preostalo dana: %2$d.</string>
     <string name="smoking_tomorrow_title">Sjutra prestajete da pušite</string>
     <string name="smoking_tomorrow_text">Uputstvo preporučuje prestanak najkasnije do 5. dana. Danas svedite cigarete na minimum i pripremite se.</string>
     <string name="smoking_today_title">Danas je krajnji rok</string>
     <string name="smoking_today_text">5. dan: potpuno prestanite da pušite. Riješite se cigareta, upaljača i pepeljara.</string>
     <string name="smoking_none_title">Ne pušite</string>
-    <string name="smoking_none_text">Pušenje tokom uzimanja Tabexa pojačava neželjena dejstva nikotina (mučnina, ubrzan rad srca, glavobolja).</string>
+    <string name="smoking_none_text">Pušenje tokom uzimanja citizina pojačava neželjena dejstva nikotina (mučnina, ubrzan rad srca, glavobolja).</string>
     <string name="still_smoking_title">I dalje pušite?</string>
     <string name="still_smoking_text">Ako i poslije 5. dana i dalje pušite, uputstvo savjetuje prekid terapije i novi početak za 2–3 mjeseca. Pušenje tokom uzimanja lijeka je opasno jer neželjena dejstva nikotina postaju jača.</string>
     <plurals name="leftover_title">
@@ -79,7 +79,8 @@
     </plurals>
     <string name="leftover_text">Preostale tablete ne staju u raspored prije spavanja. Ne skraćujte razmake i ne uzimajte dvije tablete odjednom: nikada ne prekoračujte preporučenu dozu. Nastavite po rasporedu sjutra.</string>
     <string name="important">Važno</string>
-    <string name="disclaimer">Aplikacija vam pomaže da pratite raspored doziranja i ne zamjenjuje savjet ljekara. Prije početka terapije pročitajte uputstvo za lijek.</string>
+    <string name="disclaimer">Aplikacija je lični podsjetnik i dnevnik uzimanja, a ne medicinsko sredstvo. Ne propisuje, ne izračunava i ne mijenja doze i ne zamjenjuje savjet ljekara. Prije početka terapije pročitajte uputstvo za lijek i posavjetujte se sa ljekarom ili farmaceutom.</string>
+    <string name="onboarding_contraindications">Citizin nije za svakoga. Kontraindikacije su, između ostalog, nedavni infarkt ili moždani udar, nestabilna angina pektoris, aritmije, teška hipertenzija, trudnoća i dojenje, uzrast ispod 18 ili preko 65 godina. Cijeli spisak je na kartici „Uputstvo“.</string>
 
     <!-- Today -->
     <string name="not_started_title">Terapija još nije počela</string>
@@ -144,7 +145,7 @@
     <string name="reset_text">Cijela istorija tableta i cigareta biće obrisana.</string>
     <string name="reset">Poništi</string>
 
-    <!-- Guide: from the official Tabex (cytisine 1.5 mg) package leaflet -->
+    <!-- Guide: from the cytisine 1.5 mg package leaflet -->
     <string name="guide_how_title">Kako uzimati</string>
     <string-array name="guide_how">
         <item>Progutati cijelu, uz dosta vode.</item>
@@ -158,7 +159,7 @@
     </string-array>
     <string name="guide_smoking_title">Pušenje</string>
     <string-array name="guide_smoking">
-        <item>Prvih dana smijete pušiti između tableta, uz postepeno smanjivanje: tableta pomaže da se produže pauze između cigareta.</item>
+        <item>Prvih dana smijete pušiti između tableta, uz postepeno smanjivanje.</item>
         <item>Prestanite da pušite najkasnije 5. dana terapije.</item>
         <item>Pušenje tokom terapije pojačava neželjena dejstva nikotina.</item>
         <item>Ako ne uspijete da prestanete (i poslije 5. dana i dalje pušite), prekinite terapiju i pokušajte ponovo za 2–3 mjeseca.</item>
@@ -195,26 +196,26 @@
     <string name="next">Dalje</string>
     <string name="back">Nazad</string>
     <string name="notif_setup_title">Podešavanje podsjetnika</string>
-    <string name="notif_setup_subtitle">Raspored funkcioniše samo ako ne propuštate tablete. Dajte aplikaciji nekoliko dozvola kako bi vas podsjetnici uvijek stigli.</string>
+    <string name="notif_setup_subtitle">Dajte aplikaciji nekoliko dozvola kako bi podsjetnici stizali na vrijeme.</string>
     <string name="notif_perm_title">Obavještenja</string>
     <string name="notif_perm_text">Potrebna su da vas podsjete na svaku tabletu.</string>
     <string name="exact_perm_title">Precizni alarmi</string>
     <string name="exact_perm_text">Da podsjetnici stižu tačno na vrijeme, a ne nekoliko minuta kasnije.</string>
     <string name="dnd_title">Ne uznemiravaj</string>
-    <string name="dnd_text">Opciono. Ako koristite režim Ne uznemiravaj, dodajte Tabex Tracker među dozvoljene aplikacije kako bi podsjetnici ipak stizali: Režimi → Ne uznemiravaj → Aplikacije.</string>
+    <string name="dnd_text">Opciono. Ako koristite režim Ne uznemiravaj, dodajte „Kurs citizina“ među dozvoljene aplikacije kako bi podsjetnici ipak stizali: Režimi → Ne uznemiravaj → Aplikacije.</string>
     <string name="status_allowed">Dozvoljeno</string>
     <string name="open_settings">Otvori podešavanja</string>
     <string name="reminders_not_set_title">Podsjetnici možda neće stići</string>
     <string name="reminders_not_set_text">Nedostaju neke dozvole. Bez njih možete propustiti tabletu.</string>
     <string name="set_up">Podesi</string>
     <string name="settings_notifications">Podešavanje obavještenja</string>
-    <string name="retry_notification_title">Spremni da ponovo probate Tabex?</string>
+    <string name="retry_notification_title">Spremni da ponovo probate citizin?</string>
     <string name="retry_notification_text">Prošlo je nekoliko mjeseci. Ako i dalje želite da prestanete da pušite, možete započeti novu terapiju.</string>
 
     <!-- Motivation -->
     <string name="milestone_continue">Nastavi</string>
     <string name="milestone_first_title">Put je počeo</string>
-    <string name="milestone_first_text">Prva tableta je unesena. Svaka sljedeća vas približava životu bez cigareta.</string>
+    <string name="milestone_first_text">Prva tableta je unesena. Sljedeći podsjetnik se računa od nje.</string>
     <string name="milestone_day_title">%1$d. dan završen!</string>
     <string name="milestone_day_text">Sve današnje tablete su uzete. Odlična disciplina! Preostalo dana: %1$d.</string>
     <string name="milestone_quit_day_title">Dan prestanka savladan</string>
@@ -228,12 +229,12 @@
     <string-array name="motivation">
         <item>Samo tako! 💪</item>
         <item>Odlično, tačno po rasporedu!</item>
-        <item>Korak bliže životu bez dima.</item>
+        <item>Još jedna tableta u dnevniku.</item>
         <item>Sjajno vam ide!</item>
         <item>Svaka tableta se računa. Bravo!</item>
         <item>Budite jaki, možete vi to!</item>
         <item>Tako treba! 🙌</item>
-        <item>Pluća vam zahvaljuju.</item>
+        <item>Korak po korak!</item>
     </string-array>
 
     <!-- Smoking check and pausing the course -->
@@ -243,7 +244,7 @@
     <string name="smoking_check_still">Ne, još pušim</string>
     <string name="smoking_check_later">Pitaj me kasnije</string>
     <string name="stop_course_title">Razmislite o pauziranju terapije</string>
-    <string name="stop_course_text">Ako ne možete da prestanete da pušite, uputstvo preporučuje prekid terapije i novi pokušaj za 2–3 mjeseca. Pušenje tokom uzimanja Tabexa pojačava neželjena dejstva nikotina. Kada da vas podsjetimo?</string>
+    <string name="stop_course_text">Ako ne možete da prestanete da pušite, uputstvo preporučuje prekid terapije i novi pokušaj za 2–3 mjeseca. Pušenje tokom uzimanja citizina pojačava neželjena dejstva nikotina. Kada da vas podsjetimo?</string>
     <string name="stop_course_remind_in">Podsjeti me za %1$d dana</string>
     <string name="stop_course_continue">Ipak nastavi terapiju</string>
     <string name="stop_course_action">Pauziraj terapiju</string>

@@ -6,6 +6,7 @@ Locales: same string/plural/array names, same array item counts, same
 format placeholders per string (and per plural item), no unescaped
 apostrophes. Listings: title <= 30, short description <= 80, full
 description <= 4000 characters; every listing has release notes (<= 500).
+No drug brand (Tabex) in app strings or in listing titles/short descriptions.
 
 Usage: python3 scripts/check_translations.py
 """
@@ -19,6 +20,9 @@ RES = ROOT / "androidApp/src/main/res"
 PLAY = ROOT / "androidApp/src/main/play"
 PLACEHOLDER = re.compile(r"%(?:\d+\$)?[-#+ 0,(]*\d*(?:\.\d+)?[a-zA-Z%]")
 LIMITS = {"title.txt": 30, "short-description.txt": 80, "full-description.txt": 4000}
+# Brand names must not appear in the app or in the listing name/short description
+# (Play "Inaccurate Health Apps Declaration"); only the full description may name them.
+BRAND = re.compile(r"tabex|табекс", re.IGNORECASE)
 # Play store listing language codes verified against Google's list
 # (support.google.com/googleplay/android-developer/answer/9844778).
 # Play is strict: e.g. it rejects bg-BG and needs bg.
@@ -75,6 +79,8 @@ def check_locales():
             for n in sorted(set(loc) - set(base)):
                 err(f"extra {kind} {n}")
         for n, text in s.items():
+            if BRAND.search(text):
+                err(f"drug brand in string {n}")
             if n in base_s and placeholders(text) != placeholders(base_s[n]):
                 err(f"placeholders differ in {n}: {placeholders(text)} vs {placeholders(base_s[n])}")
             if unescaped_apostrophe(text):
@@ -119,7 +125,10 @@ def check_listings():
             if not f.exists():
                 errors.append(f"[listing {d.name}] missing {name}")
                 continue
-            n = len(f.read_text(encoding="utf-8").rstrip("\n"))
+            text = f.read_text(encoding="utf-8").rstrip("\n")
+            n = len(text)
+            if name != "full-description.txt" and BRAND.search(text):
+                errors.append(f"[listing {d.name}] drug brand in {name}")
             print(f"  {d.name:6} {name:22} {n:5}/{limit}")
             if n > limit:
                 errors.append(f"[listing {d.name}] {name} is {n} chars, limit {limit}")

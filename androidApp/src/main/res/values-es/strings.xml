@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Citisina Tracker</string>
+    <string name="app_name">Ciclo de citisina</string>
 
     <string name="channel_doses_name">Recordatorios de comprimidos</string>
     <string name="channel_doses_description">Recordatorios para tomar la citisina</string>
@@ -27,7 +27,7 @@
         <item quantity="other">%d comprimidos</item>
     </plurals>
 
-    <string name="onboarding_subtitle">Tu compañero de tratamiento: te recuerda cada comprimido y ajusta el horario a cuándo lo tomas realmente.</string>
+    <string name="onboarding_subtitle">Tu recordatorio personal y registro de tomas: te avisa de cada comprimido y calcula el siguiente aviso a partir de la hora real de la toma anterior.</string>
     <string name="onboarding_summary_title">El tratamiento en resumen</string>
     <string name="onboarding_summary_1">• 25 días, 100 comprimidos</string>
     <string name="onboarding_summary_2">• Días 1–3: 6 comprimidos al día, cada 2 horas; después menos comprimidos con pausas más largas</string>
@@ -57,7 +57,7 @@
     <string name="phase_tip_fifth">Días 21–25: 1–2 comprimidos al día. ¡La recta final!</string>
 
     <string name="smoking_reduce_title">Todavía puedes fumar</string>
-    <string name="smoking_reduce_text">Puedes fumar entre comprimidos, pero reduce cada día: el comprimido te ayuda a alargar las pausas entre cigarrillos. Déjalo como muy tarde el día %1$d. Días restantes: %2$d.</string>
+    <string name="smoking_reduce_text">Puedes fumar entre comprimidos, pero reduce cada día. Déjalo como muy tarde el día %1$d. Días restantes: %2$d.</string>
     <string name="smoking_tomorrow_title">Mañana es el día de dejarlo</string>
     <string name="smoking_tomorrow_text">El prospecto recomienda dejar de fumar como muy tarde el día 5. Hoy reduce los cigarrillos al mínimo y prepárate.</string>
     <string name="smoking_today_title">Hoy es el último día</string>
@@ -73,7 +73,8 @@
     </plurals>
     <string name="leftover_text">Los comprimidos restantes no caben en el horario antes de la hora de dormir. No acortes los intervalos ni tomes dos comprimidos a la vez: nunca superes la dosis recomendada. Mañana sigue con la pauta.</string>
     <string name="important">Importante</string>
-    <string name="disclaimer">La app te ayuda a seguir la pauta de dosificación y no sustituye el consejo médico. Lee el prospecto antes de empezar el tratamiento.</string>
+    <string name="disclaimer">Esta app es un recordatorio personal y un registro de tomas, no un producto sanitario. No prescribe, no calcula ni modifica dosis y no sustituye el consejo médico. Antes de empezar el tratamiento, lee el prospecto y consulta a tu médico o farmacéutico.</string>
+    <string name="onboarding_contraindications">La citisina no es adecuada para todo el mundo. Entre sus contraindicaciones están un infarto o ictus reciente, la angina inestable, las arritmias, la hipertensión grave, el embarazo y la lactancia, y tener menos de 18 o más de 65 años. La lista completa está en la pestaña «Guía».</string>
 
     <string name="not_started_title">El tratamiento aún no ha empezado</string>
     <string name="not_started_text">Primer día: %1$s.</string>
@@ -148,7 +149,7 @@
     </string-array>
     <string name="guide_smoking_title">Tabaco</string>
     <string-array name="guide_smoking">
-        <item>Los primeros días puedes fumar entre comprimidos mientras reduces poco a poco: el comprimido ayuda a alargar las pausas entre cigarrillos.</item>
+        <item>Los primeros días puedes fumar entre comprimidos mientras reduces poco a poco.</item>
         <item>Deja de fumar como muy tarde el día 5 de tratamiento.</item>
         <item>Fumar durante el tratamiento intensifica los efectos adversos de la nicotina.</item>
         <item>Si no consigues dejarlo (sigues fumando después del día 5), interrumpe el tratamiento y vuelve a intentarlo dentro de 2–3 meses.</item>
@@ -184,13 +185,13 @@
     <string name="next">Siguiente</string>
     <string name="back">Atrás</string>
     <string name="notif_setup_title">Configurar recordatorios</string>
-    <string name="notif_setup_subtitle">La pauta solo funciona si no te saltas comprimidos. Concede a la app algunos permisos para que los recordatorios siempre te lleguen.</string>
+    <string name="notif_setup_subtitle">Concede a la app algunos permisos para que los recordatorios te lleguen a tiempo.</string>
     <string name="notif_perm_title">Notificaciones</string>
     <string name="notif_perm_text">Necesarias para recordarte cada comprimido.</string>
     <string name="exact_perm_title">Alarmas exactas</string>
     <string name="exact_perm_text">Para que los recordatorios lleguen puntuales y no unos minutos tarde.</string>
     <string name="dnd_title">No molestar</string>
-    <string name="dnd_text">Opcional. Si usas No molestar, añade Citisina Tracker a las apps permitidas para que los recordatorios sigan llegando: Modos → No molestar → Aplicaciones.</string>
+    <string name="dnd_text">Opcional. Si usas No molestar, añade Ciclo de citisina a las apps permitidas para que los recordatorios sigan llegando: Modos → No molestar → Aplicaciones.</string>
     <string name="status_allowed">Permitido</string>
     <string name="open_settings">Abrir ajustes</string>
     <string name="reminders_not_set_title">Puede que no lleguen los recordatorios</string>
@@ -202,7 +203,7 @@
 
     <string name="milestone_continue">Seguir</string>
     <string name="milestone_first_title">El camino ha empezado</string>
-    <string name="milestone_first_text">Primer comprimido registrado. Cada uno de los siguientes te acerca a una vida sin cigarrillos.</string>
+    <string name="milestone_first_text">Primer comprimido registrado. El siguiente aviso se calcula a partir de este.</string>
     <string name="milestone_day_title">¡Día %1$d superado!</string>
     <string name="milestone_day_text">Todos los comprimidos de hoy están tomados. ¡Gran disciplina! Días restantes: %1$d.</string>
     <string name="milestone_quit_day_title">Día de dejarlo superado</string>
@@ -216,12 +217,12 @@
     <string-array name="motivation">
         <item>¡Sigue así! 💪</item>
         <item>¡Genial, justo a tiempo!</item>
-        <item>Un paso más cerca de una vida sin humo.</item>
+        <item>Otro comprimido registrado.</item>
         <item>¡Lo estás haciendo genial!</item>
         <item>Cada comprimido cuenta. ¡Bien hecho!</item>
         <item>Aguanta, ¡tú puedes!</item>
         <item>¡Así se hace! 🙌</item>
-        <item>Tus pulmones te dan las gracias.</item>
+        <item>¡Paso a paso!</item>
     </string-array>
 
     <string name="smoking_check_title">Día %1$d: ¿has dejado de fumar?</string>
