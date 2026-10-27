@@ -48,14 +48,6 @@ jobs:
           RELEASE_KEY_PASSWORD: ${{ secrets.RELEASE_KEY_PASSWORD }}
         run: ./gradlew :androidApp:publishBundle :androidApp:publishListing
 
-      - name: Upload AAB artifact
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: release-aab
-          path: androidApp/build/outputs/bundle/release/*.aab
-          if-no-files-found: ignore
-
       - name: Clean up credentials
         if: always()
         run: rm -f androidApp/play-service-account.json release-key.keystore
