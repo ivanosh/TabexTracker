@@ -298,4 +298,16 @@
     <string name="early_pill_title">Твърде рано?</string>
     <string name="early_pill_text">Следващата таблетка е в %1$s. Не се препоръчва да приемате таблетки по-често от графика. Да се отбележи ли все пак?</string>
     <string name="early_pill_confirm">Отбележи все пак</string>
+    <string name="update_title">Има обновление</string>
+    <string name="update_text">Налична е версия %1$s.</string>
+    <string name="update_install">Обнови</string>
+    <string name="update_later">По-късно</string>
+    <string name="update_downloading">Изтегляне на обновлението…</string>
+    <string name="update_permission">За да инсталирате обновлението, разрешете на това приложение да инсталира приложения в настройките и се върнете.</string>
+    <string name="update_failed">Обновяването не бе успешно. Проверете интернет връзката и опитайте отново.</string>
+    <string name="update_up_to_date">Имате най-новата версия.</string>
+    <string name="update_checking">Проверка за обновления…</string>
+    <string name="settings_auto_update">Автоматична проверка за обновления</string>
+    <string name="settings_check_now">Провери за обновления</string>
+    <string name="settings_version">Версия %1$s</string>
 </resources>

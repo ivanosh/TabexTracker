@@ -292,4 +292,16 @@
     <string name="early_pill_title">Za wcześnie?</string>
     <string name="early_pill_text">Następna tabletka przypada o %1$s. Nie zaleca się przyjmowania tabletek częściej niż według harmonogramu. Zapisać mimo to?</string>
     <string name="early_pill_confirm">Zapisz mimo to</string>
+    <string name="update_title">Dostępna aktualizacja</string>
+    <string name="update_text">Dostępna jest wersja %1$s.</string>
+    <string name="update_install">Aktualizuj</string>
+    <string name="update_later">Później</string>
+    <string name="update_downloading">Pobieranie aktualizacji…</string>
+    <string name="update_permission">Aby zainstalować aktualizację, zezwól tej aplikacji na instalowanie aplikacji w ustawieniach i wróć.</string>
+    <string name="update_failed">Nie udało się zaktualizować. Sprawdź połączenie z internetem i spróbuj ponownie.</string>
+    <string name="update_up_to_date">Masz najnowszą wersję.</string>
+    <string name="update_checking">Sprawdzanie aktualizacji…</string>
+    <string name="settings_auto_update">Sprawdzaj aktualizacje automatycznie</string>
+    <string name="settings_check_now">Sprawdź aktualizacje</string>
+    <string name="settings_version">Wersja %1$s</string>
 </resources>

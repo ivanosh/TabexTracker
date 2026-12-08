@@ -1,1 +1,1 @@
-New name: Cytisine Course. Now available in 17 languages. A new random fact about the benefits of not smoking every time you open the app.
+Now distributed on GitHub and via Obtainium: the GitHub version can check for updates and install them itself (can be turned off in Settings). The start screen no longer breaks with large system fonts.

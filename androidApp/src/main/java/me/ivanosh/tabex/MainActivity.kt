@@ -12,9 +12,10 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         val course = tabexCourse
+        val updater = appUpdater
         setContent {
             TabexTheme {
-                TabexRoot(course)
+                TabexRoot(course, updater)
             }
         }
     }

@@ -1,1 +1,1 @@
-Neuer Name: Cytisin-Kur. Jetzt in 17 Sprachen verfügbar. Bei jedem Öffnen ein neuer zufälliger Fakt über die Vorteile des Nichtrauchens.
+Jetzt über GitHub und Obtainium erhältlich: Die GitHub-Version sucht und installiert Updates selbst (in den Einstellungen abschaltbar). Der Startbildschirm funktioniert jetzt auch mit großer Systemschrift.

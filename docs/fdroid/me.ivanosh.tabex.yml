@@ -1,0 +1,29 @@
+# Черновик для merge request в https://gitlab.com/fdroid/fdroiddata (metadata/me.ivanosh.tabex.yml).
+# Подавать после того, как репозиторий станет публичным и появится тег 1.3.
+# Описание, скриншоты и changelog F-Droid берёт из androidApp/src/main/play (формат Triple-T).
+Categories:
+  - Sports & Health
+License: GPL-3.0-or-later
+AuthorName: ivanosh
+AuthorEmail: ivanoshh@proton.me
+SourceCode: https://github.com/ivanosh/TabexTracker
+IssueTracker: https://github.com/ivanosh/TabexTracker/issues
+Changelog: https://github.com/ivanosh/TabexTracker/releases
+
+AutoName: Cytisine Course
+
+RepoType: git
+Repo: https://github.com/ivanosh/TabexTracker.git
+
+Builds:
+  - versionName: '1.3'
+    versionCode: 4
+    commit: '1.3'
+    subdir: androidApp
+    gradle:
+      - fdroid
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags ^\d+\.\d+(\.\d+)?$
+CurrentVersion: '1.3'
+CurrentVersionCode: 4

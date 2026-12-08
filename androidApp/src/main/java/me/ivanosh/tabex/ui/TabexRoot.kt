@@ -46,6 +46,7 @@ import me.ivanosh.tabex.data.TabexCourse
 import me.ivanosh.tabex.domain.CourseCalculator
 import me.ivanosh.tabex.domain.CourseState
 import me.ivanosh.tabex.domain.Milestone
+import me.ivanosh.tabex.update.AppUpdater
 
 private enum class Tab(@StringRes val title: Int, val icon: ImageVector) {
     Today(R.string.tab_today, Icons.Default.Home),
@@ -54,19 +55,23 @@ private enum class Tab(@StringRes val title: Int, val icon: ImageVector) {
 }
 
 @Composable
-fun TabexRoot(course: TabexCourse) {
+fun TabexRoot(course: TabexCourse, updater: AppUpdater?) {
     val state by course.repository.state.collectAsStateWithLifecycle()
     val current = state
     if (current == null) {
         OnboardingScreen(onStart = course::start)
     } else {
-        MainScreen(course, current)
+        MainScreen(course, current, updater)
+    }
+    if (updater != null) {
+        LaunchedEffect(updater) { updater.checkIfDue() }
+        UpdateDialogs(updater)
     }
 }
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun MainScreen(course: TabexCourse, state: CourseState) {
+private fun MainScreen(course: TabexCourse, state: CourseState, updater: AppUpdater?) {
     var tab by rememberSaveable { mutableStateOf(Tab.Today) }
     val tabsState = rememberSaveableStateHolder()
     var showSettings by remember { mutableStateOf(false) }
@@ -141,6 +146,7 @@ private fun MainScreen(course: TabexCourse, state: CourseState) {
                 showNotificationSetup = true
             },
             onReset = course::reset,
+            updater = updater,
             onDismiss = { showSettings = false }
         )
     }

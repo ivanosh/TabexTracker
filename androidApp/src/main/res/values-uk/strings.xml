@@ -292,4 +292,16 @@
     <string name="early_pill_title">Зарано?</string>
     <string name="early_pill_text">Наступна таблетка — о %1$s. Приймати таблетки частіше, ніж за графіком, не рекомендується. Усе одно позначити?</string>
     <string name="early_pill_confirm">Усе одно позначити</string>
+    <string name="update_title">Доступне оновлення</string>
+    <string name="update_text">Доступна версія %1$s.</string>
+    <string name="update_install">Оновити</string>
+    <string name="update_later">Пізніше</string>
+    <string name="update_downloading">Завантаження оновлення…</string>
+    <string name="update_permission">Щоб установити оновлення, дозвольте цьому застосунку встановлювати застосунки в налаштуваннях і поверніться.</string>
+    <string name="update_failed">Не вдалося оновити. Перевірте підключення до інтернету та спробуйте ще раз.</string>
+    <string name="update_up_to_date">У вас остання версія.</string>
+    <string name="update_checking">Перевірка оновлень…</string>
+    <string name="settings_auto_update">Перевіряти оновлення автоматично</string>
+    <string name="settings_check_now">Перевірити оновлення</string>
+    <string name="settings_version">Версія %1$s</string>
 </resources>

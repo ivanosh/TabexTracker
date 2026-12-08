@@ -1,1 +1,1 @@
-Novo nome: Ciclo de citisina. Agora disponível em 17 idiomas. Sempre que abrir a app, um novo facto aleatório sobre os benefícios de deixar de fumar.
+Agora distribuída no GitHub e através do Obtainium: a versão do GitHub procura e instala as atualizações sozinha (pode desativar nas definições). O ecrã inicial já não fica desformatado com letra de sistema grande.

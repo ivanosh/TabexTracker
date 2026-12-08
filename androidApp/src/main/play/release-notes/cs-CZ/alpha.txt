@@ -1,1 +1,1 @@
-Nový název: Cytisinová kúra. Aplikace je nyní dostupná v 17 jazycích. Při každém spuštění nový náhodný fakt o přínosech nekouření.
+Aplikace se nyní šíří přes GitHub a Obtainium: verze z GitHubu sama hledá a instaluje aktualizace (lze vypnout v nastavení). Úvodní obrazovka se už nerozbíjí s velkým systémovým písmem.

@@ -7,15 +7,15 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.SegmentedButton
-import androidx.compose.material3.SegmentedButtonDefaults
-import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -27,6 +27,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import kotlinx.datetime.Clock
 import kotlinx.datetime.Instant
@@ -99,17 +100,21 @@ fun OnboardingScreen(onStart: (currentDay: Int, takenToday: Int, lastTakenAt: In
             }
 
             Text(stringResource(R.string.onboarding_question), style = MaterialTheme.typography.titleMedium)
-            SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
-                SegmentedButton(
-                    selected = !alreadyTaking,
-                    onClick = { alreadyTaking = false },
-                    shape = SegmentedButtonDefaults.itemShape(0, 2)
-                ) { Text(stringResource(R.string.onboarding_start_today)) }
-                SegmentedButton(
-                    selected = alreadyTaking,
-                    onClick = { alreadyTaking = true },
-                    shape = SegmentedButtonDefaults.itemShape(1, 2)
-                ) { Text(stringResource(R.string.onboarding_already_taking)) }
+            // Радиокнопки столбиком, а не сегменты в ряд: при крупном системном шрифте подписи
+            // в сегментах ломались и вылезали за кнопку.
+            Column(Modifier.fillMaxWidth().selectableGroup()) {
+                listOf(false to R.string.onboarding_start_today, true to R.string.onboarding_already_taking).forEach { (value, label) ->
+                    Row(
+                        Modifier
+                            .fillMaxWidth()
+                            .selectable(selected = alreadyTaking == value, onClick = { alreadyTaking = value }, role = Role.RadioButton)
+                            .padding(vertical = 4.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        RadioButton(selected = alreadyTaking == value, onClick = null)
+                        Text(stringResource(label), Modifier.padding(start = 12.dp), style = MaterialTheme.typography.bodyLarge)
+                    }
+                }
             }
 
             if (alreadyTaking) {

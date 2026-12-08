@@ -13,10 +13,14 @@ kotlin {
     }
 
     // iOS пока не собираем в приложение, но вся логика живёт в commonMain и готова к нему.
-    listOf(iosX64(), iosArm64(), iosSimulatorArm64()).forEach {
-        it.binaries.framework {
-            baseName = "Shared"
-            isStatic = true
+    // iOS-таргеты — только на macOS: на Linux (CI, билд-сервер F-Droid) их всё равно не собрать,
+    // а без них Gradle не тянет тулчейн Kotlin/Native.
+    if (System.getProperty("os.name").startsWith("Mac")) {
+        listOf(iosX64(), iosArm64(), iosSimulatorArm64()).forEach {
+            it.binaries.framework {
+                baseName = "Shared"
+                isStatic = true
+            }
         }
     }
 

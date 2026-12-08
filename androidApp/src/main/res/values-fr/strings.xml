@@ -288,4 +288,16 @@
     <string name="early_pill_title">Trop tôt ?</string>
     <string name="early_pill_text">Le prochain comprimé est prévu à %1$s. Il est déconseillé de prendre les comprimés plus souvent que prévu. Le noter quand même ?</string>
     <string name="early_pill_confirm">Noter quand même</string>
+    <string name="update_title">Mise à jour disponible</string>
+    <string name="update_text">La version %1$s est disponible.</string>
+    <string name="update_install">Mettre à jour</string>
+    <string name="update_later">Plus tard</string>
+    <string name="update_downloading">Téléchargement de la mise à jour…</string>
+    <string name="update_permission">Pour installer la mise à jour, autorisez cette application à installer des applications dans les paramètres, puis revenez.</string>
+    <string name="update_failed">La mise à jour a échoué. Vérifiez votre connexion Internet et réessayez.</string>
+    <string name="update_up_to_date">Vous avez la dernière version.</string>
+    <string name="update_checking">Recherche de mises à jour…</string>
+    <string name="settings_auto_update">Rechercher les mises à jour automatiquement</string>
+    <string name="settings_check_now">Rechercher des mises à jour</string>
+    <string name="settings_version">Version %1$s</string>
 </resources>

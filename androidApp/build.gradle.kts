@@ -1,10 +1,7 @@
-import com.github.triplet.gradle.androidpublisher.ReleaseStatus
-
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
-    alias(libs.plugins.play.publisher)
     alias(libs.plugins.ktlint)
 }
 
@@ -16,20 +13,37 @@ android {
         applicationId = "me.ivanosh.tabex"
         minSdk = libs.versions.minSdk.get().toInt()
         targetSdk = libs.versions.targetSdk.get().toInt()
-        versionCode = 3
-        versionName = "1.2"
+        versionCode = 4
+        versionName = "1.3"
     }
 
-    signingConfigs {
-        // Upload-ключ разработчика хранится вне репозитория: локально — путь из окружения,
-        // в CI — раскодированный секрет. Пароли — RELEASE_* (CI); локально допускаются
-        // общие переменные разработчика BILLKEEPER_* — ключ у приложений один.
-        create("release") {
+    // Ключ разработчика хранится вне репозитория: локально — путь из окружения,
+    // в CI — раскодированный секрет. Пароли — RELEASE_* (CI); локально допускаются
+    // общие переменные разработчика BILLKEEPER_* — ключ у приложений один.
+    // Нет ключа (F-Droid, форки, CI без секретов) — release собирается неподписанным.
+    val releaseKeystore = rootProject.file(System.getenv("TABEX_KEYSTORE_PATH") ?: "release-key.keystore")
+    val releaseSigning = if (releaseKeystore.exists()) {
+        signingConfigs.create("release") {
             fun env(name: String, fallback: String) = System.getenv(name) ?: System.getenv(fallback)
-            storeFile = rootProject.file(System.getenv("TABEX_KEYSTORE_PATH") ?: "release-key.keystore")
+            storeFile = releaseKeystore
             storePassword = env("RELEASE_STORE_PASSWORD", "BILLKEEPER_STORE_PASSWORD")
             keyAlias = env("RELEASE_KEY_ALIAS", "BILLKEEPER_ALIAS")
             keyPassword = env("RELEASE_KEY_PASSWORD", "BILLKEEPER_KEY_PASSWORD")
+        }
+    } else {
+        null
+    }
+
+    // github — APK для GitHub Releases / Obtainium со встроенным апдейтером (единственный сетевой код);
+    // fdroid — без сети и апдейтера, обновляется через F-Droid.
+    flavorDimensions += "distribution"
+    productFlavors {
+        create("github") {
+            dimension = "distribution"
+            buildConfigField("String", "UPDATE_REPO", "\"ivanosh/TabexTracker\"")
+        }
+        create("fdroid") {
+            dimension = "distribution"
         }
     }
 
@@ -42,7 +56,7 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            signingConfig = signingConfigs.getByName("release")
+            signingConfig = releaseSigning
         }
     }
     compileOptions {
@@ -51,6 +65,12 @@ android {
     }
     buildFeatures {
         compose = true
+        buildConfig = true
+    }
+    dependenciesInfo {
+        // Блок зависимостей, зашифрованный ключом Google, F-Droid не принимает.
+        includeInApk = false
+        includeInBundle = false
     }
     androidResources {
         // Выбор языка приложения в системных настройках (Android 13+).
@@ -62,13 +82,6 @@ kotlin {
     compilerOptions {
         jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
     }
-}
-
-play {
-    serviceAccountCredentials.set(file("play-service-account.json"))
-    track.set("alpha")
-    releaseStatus.set(ReleaseStatus.COMPLETED)
-    defaultToAppBundles.set(true)
 }
 
 dependencies {

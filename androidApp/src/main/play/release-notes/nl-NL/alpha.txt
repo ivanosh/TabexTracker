@@ -1,1 +1,1 @@
-Nieuwe naam: Cytisinekuur. Nu beschikbaar in 17 talen. Bij elke start een nieuw willekeurig feit over de voordelen van stoppen met roken.
+Nu verkrijgbaar via GitHub en Obtainium: de GitHub-versie zoekt en installeert zelf updates (uit te zetten in de instellingen). Het startscherm wordt nu goed weergegeven met een grote systeemletter.
