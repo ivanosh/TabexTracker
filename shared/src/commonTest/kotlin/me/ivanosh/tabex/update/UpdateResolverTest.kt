@@ -71,4 +71,11 @@ class UpdateResolverTest {
         assertFalse(UpdateResolver.isCheckDue(day, day + 1000))
         assertTrue(UpdateResolver.isCheckDue(day * 5, day))
     }
+
+    @Test
+    fun releaseNotesDropTechnicalFooter() {
+        val body = "New name: Cytisine Tracker.\r\n\r\n---\r\n**Install:** download the APK.\r\nAPK SHA-256: `abc`"
+        assertEquals("New name: Cytisine Tracker.", UpdateResolver.releaseNotes(body))
+        assertEquals("Fixes", UpdateResolver.releaseNotes("Fixes"))
+    }
 }

@@ -1,1 +1,1 @@
-Wartungsversion ohne sichtbare Änderungen. Wenn die App Ihnen dieses Update selbst angeboten hat, funktionieren automatische Updates von GitHub.
+Die Suche nach Updates wurde repariert: Die Versionen 1.3 und 1.3.1 konnten GitHub nicht erreichen. Das Update-Fenster zeigt jetzt nur noch die Neuerungen.
