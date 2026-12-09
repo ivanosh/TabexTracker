@@ -1,1 +1,1 @@
-Fixed checking for updates: versions 1.3 and 1.3.1 couldn't reach GitHub. The update window now shows only what's new.
+Maintenance release: no visible changes. If the app offered you this update, automatic updates from GitHub work.

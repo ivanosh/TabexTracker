@@ -1,1 +1,1 @@
-Corrigida a procura de atualizações: as versões 1.3 e 1.3.1 não conseguiam ligar-se ao GitHub. A janela de atualização mostra agora apenas as novidades.
+Versão de manutenção sem alterações visíveis. Se a app lhe propôs esta atualização sozinha, as atualizações automáticas a partir do GitHub funcionam.
