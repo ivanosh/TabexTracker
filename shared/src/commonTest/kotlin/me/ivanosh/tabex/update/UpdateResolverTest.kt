@@ -55,7 +55,7 @@ class UpdateResolverTest {
         val body = """
             [{"tag_name":"1.3","body":"Fixes","draft":false,"prerelease":false,"html_url":"https://x/1.3","id":1,
               "assets":[{"name":"checksums.txt","browser_download_url":"https://x/c","size":1},
-                        {"name":"CytisineCourse-1.3.apk","browser_download_url":"https://x/a.apk","size":42,
+                        {"name":"CytisineTracker-1.3.apk","browser_download_url":"https://x/a.apk","size":42,
                          "digest":"sha256:ABCDEF","uploader":{}}]}]
         """.trimIndent()
         val update = UpdateResolver.pick("1.2", UpdateResolver.parseReleases(body))

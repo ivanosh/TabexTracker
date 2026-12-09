@@ -1,8 +1,8 @@
-# Privacy Policy — Cytisine Course
+# Privacy Policy — Cytisine Tracker
 
 _Last updated: 8 December 2026_
 
-Cytisine Course ("the app", package `me.ivanosh.tabex`) is an independent personal reminder and intake log for the fixed 25-day schedule printed in the package leaflet of cytisine 1.5 mg tablets. This policy explains what happens with your data.
+Cytisine Tracker ("the app", package `me.ivanosh.tabex`) is an independent personal reminder and intake log for the fixed 25-day schedule printed in the package leaflet of cytisine 1.5 mg tablets. This policy explains what happens with your data.
 
 ## Data we collect
 **None.** The app does not collect, transmit, sell or share any personal or sensitive data.

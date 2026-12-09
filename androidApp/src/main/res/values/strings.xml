@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Cytisine Course</string>
+    <string name="app_name">Cytisine Tracker</string>
 
     <!-- Notifications -->
     <string name="channel_doses_name">Pill reminders</string>
@@ -198,7 +198,7 @@
     <string name="exact_perm_title">Exact alarms</string>
     <string name="exact_perm_text">So reminders arrive right on time, not several minutes late.</string>
     <string name="dnd_title">Do Not Disturb</string>
-    <string name="dnd_text">Optional. If you use Do Not Disturb, add Cytisine Course to its allowed apps so reminders still come through: Modes → Do Not Disturb → Apps.</string>
+    <string name="dnd_text">Optional. If you use Do Not Disturb, add Cytisine Tracker to its allowed apps so reminders still come through: Modes → Do Not Disturb → Apps.</string>
     <string name="status_allowed">Allowed</string>
     <string name="open_settings">Open settings</string>
     <string name="reminders_not_set_title">Reminders may not arrive</string>

@@ -60,7 +60,7 @@ jobs:
       - name: Prepare assets and notes
         run: |
           mkdir -p dist
-          APK="dist/CytisineCourse-${GITHUB_REF_NAME}.apk"
+          APK="dist/CytisineTracker-${GITHUB_REF_NAME}.apk"
           cp androidApp/build/outputs/apk/github/release/androidApp-github-release.apk "$APK"
           (cd dist && sha256sum "$(basename "$APK")" > SHA256SUMS.txt)
           APKSIGNER=$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)apksigner

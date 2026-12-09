@@ -316,10 +316,13 @@ private fun NextDoseCard(snapshot: CourseSnapshot, onTakeNow: () -> Unit, onTake
                     fontWeight = FontWeight.Bold
                 )
                 // Первая таблетка дня привязана к условному времени подъёма — опоздание от него не считаем.
+                // Меньше минуты не показываем: «опоздание 0 мин» / «через 0 мин» выглядит как ошибка.
+                val gap = if (overdue) snapshot.now - dose.at else dose.at - snapshot.now
                 val timing = when {
                     overdue && dose.index == 1 -> null
-                    overdue -> stringResource(R.string.late_by, (snapshot.now - dose.at).humanize())
-                    else -> stringResource(R.string.due_in, (dose.at - snapshot.now).humanize())
+                    gap < 1.minutes -> null
+                    overdue -> stringResource(R.string.late_by, gap.humanize())
+                    else -> stringResource(R.string.due_in, gap.humanize())
                 }
                 Text(
                     listOfNotNull(stringResource(R.string.pill_n_of, dose.index, dose.pillsInDay), timing)

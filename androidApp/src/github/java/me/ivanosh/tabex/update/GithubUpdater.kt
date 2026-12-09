@@ -240,7 +240,7 @@ class GithubUpdater(private val app: Application) : AppUpdater {
         connection.connectTimeout = 15_000
         connection.readTimeout = 30_000
         connection.instanceFollowRedirects = true
-        connection.setRequestProperty("User-Agent", "CytisineCourse/${BuildConfig.VERSION_NAME} (Android)")
+        connection.setRequestProperty("User-Agent", "CytisineTracker/${BuildConfig.VERSION_NAME} (Android)")
         val code = connection.responseCode
         if (code != HttpURLConnection.HTTP_OK) {
             connection.disconnect()

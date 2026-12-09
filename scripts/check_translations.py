@@ -6,7 +6,8 @@ Locales: same string/plural/array names, same array item counts, same
 format placeholders per string (and per plural item), no unescaped
 apostrophes. Listings: title <= 30, short description <= 80, full
 description <= 4000 characters; every listing has release notes (<= 500).
-No drug brand (Tabex) in app strings or in listing titles/short descriptions.
+No drug brand (Tabex) in app strings: the app itself stays brand-free; listings
+(F-Droid name/summary/description) may name it nominatively ("for Tabex®").
 
 Usage: python3 scripts/check_translations.py
 """
@@ -127,8 +128,6 @@ def check_listings():
                 continue
             text = f.read_text(encoding="utf-8").rstrip("\n")
             n = len(text)
-            if name != "full-description.txt" and BRAND.search(text):
-                errors.append(f"[listing {d.name}] drug brand in {name}")
             print(f"  {d.name:6} {name:22} {n:5}/{limit}")
             if n > limit:
                 errors.append(f"[listing {d.name}] {name} is {n} chars, limit {limit}")
