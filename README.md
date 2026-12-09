@@ -66,6 +66,31 @@ The standard schedule from the leaflet of cytisine 1.5 mg tablets such as Tabex�
 | 17–20 | 3 | every 5 hours |
 | 21–25 | 1–2 | |
 
+## Works with
+
+Any cytisine (cytisinicline) **1.5 mg** product with the standard 25-day leaflet schedule above. Known brands:
+
+| Medicine | Where it's sold |
+| --- | --- |
+| **Tabex®** | Bulgaria, Russia, Ukraine, Kazakhstan, Poland, Romania, Serbia and more |
+| **Desmoxan** | Poland |
+| **Recigar** (Рецигар) | Poland, Russia, Ukraine |
+| **Asmoken** | Germany, Austria, Sweden |
+| **Decigatan** | Netherlands, Belgium |
+| **Defumoxan** | Romania, Czechia |
+| **Heavis** | Czechia |
+| **Todacitan**, **Jablerdiz**, **Zandraqet** | Spain |
+| **Defucitan** | Italy |
+| **Dextazin**, **Xistab** | Portugal |
+| **Citidaron**, **Tuxerdiv**, **Cytisinicline Adamed Pharma** | Ireland |
+| **Belnifrem**, generic *Cytisinicline 1.5 mg tablets* | United Kingdom |
+| **Cravv** | Canada |
+| **Табенова**, **Табакетте**, **Никуриллы**, **Десигартен**, **Никозам**, **Цитизин** | Russia |
+
+Brands differ in form (tablets or capsules), not in the course. Always check that *your* leaflet uses the same 25-day schedule.
+
+**Not supported:** the US investigational *cytisinicline* regimen (3 mg three times a day for 6–12 weeks). It's a different schedule.
+
 ## Why it's not on Google Play
 
 It was supposed to be. Closed testing passed with enough testers, and then it hit a wall:
@@ -101,6 +126,8 @@ Cytisine is contraindicated, among other things, in acute myocardial infarction 
 ## По-русски
 
 **Cytisine Tracker** — бесплатное приложение с открытым кодом для 25-дневного курса **Табекс®** (цитизин). Оно напоминает о каждой таблетке, считая время от фактического приёма предыдущей, и учитывает отбой. Отметить приём можно прямо из уведомления. Есть календарь курса, счётчик сигарет и правило из инструкции: бросить курить не позднее 5-го дня. Работает без интернета, без рекламы и регистрации, интерфейс полностью на русском.
+
+Подходит для любого цитизина 1,5 мг с той же 25-дневной схемой: **Табекс®**, **Рецигар**, **Табенова**, **Табакетте**, **Никуриллы**, **Десигартен**, **Никозам**, **Цитизин**, а также **Desmoxan**, **Asmoken** и других (полный список выше). Проверьте, что схема в инструкции к вашему препарату совпадает.
 
 [Скачать APK](https://github.com/ivanosh/TabexTracker/releases/latest) · [Сайт на русском](https://ivanosh.github.io/TabexTracker/ru/) · [Obtainium](https://apps.obtainium.imranr.dev/redirect?r=obtainium://add/https://github.com/ivanosh/TabexTracker)
 
@@ -140,4 +167,4 @@ Issues and PRs are welcome, especially **translations** and **iOS**. Strings liv
 
 [GPL-3.0-or-later](LICENSE).
 
-Cytisine Tracker follows the standard schedule of cytisine 1.5 mg products such as Tabex®, Belnifrem, Cytisinicline Adamed and Citidaron. Tabex® is a registered trademark of Sopharma AD; these and all other product names mentioned are trademarks of their respective owners. This project is not affiliated with or endorsed by them.
+Tabex® is a registered trademark of Sopharma AD. Desmoxan, Recigar, Asmoken, Decigatan, Defumoxan and all other product names mentioned are trademarks of their respective owners. This project is not affiliated with or endorsed by them.

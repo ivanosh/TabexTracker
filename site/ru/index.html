@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cytisine Tracker: бесплатное приложение-напоминалка для курса Табекс® (цитизин) · Android</title>
-  <meta name="description" content="Бесплатное приложение с открытым кодом для 25-дневного курса Табекс® / цитизина: напоминание о каждой таблетке от времени фактического приёма предыдущей. Без интернета, рекламы и слежки.">
+  <meta name="description" content="Бесплатное приложение с открытым кодом для 25-дневного курса Табекс® / цитизина: напоминание о каждой таблетке от времени фактического приёма предыдущей. Подходит для Рецигара, Табеновы, Табакетте и других препаратов цитизина 1,5 мг. Без интернета, рекламы и слежки.">
   <link rel="canonical" href="https://ivanosh.github.io/TabexTracker/ru/">
   <link rel="alternate" hreflang="en" href="https://ivanosh.github.io/TabexTracker/">
   <link rel="alternate" hreflang="ru" href="https://ivanosh.github.io/TabexTracker/ru/">
@@ -32,6 +32,7 @@
     "license": "https://www.gnu.org/licenses/gpl-3.0.html",
     "downloadUrl": "https://github.com/ivanosh/TabexTracker/releases/latest",
     "image": "https://ivanosh.github.io/TabexTracker/images/banner.png",
+    "keywords": "Табекс, цитизин, Рецигар, Ресигар, Табенова, Табакетте, Никуриллы, Десигартен, Никозам, Desmoxan, Asmoken, бросить курить, напоминание о таблетках, схема приёма табекса",
     "inLanguage": "ru"
   }
   </script>
@@ -45,6 +46,7 @@
     <nav>
       <a class="hide-sm" href="#features">Возможности</a>
       <a class="hide-sm" href="#schedule">Схема</a>
+      <a class="hide-sm" href="#brands">Препараты</a>
       <a class="hide-sm" href="#faq">Вопросы</a>
       <a href="https://github.com/ivanosh/TabexTracker">GitHub</a>
       <a class="lang" href="../" hreflang="en" lang="en">EN</a>
@@ -121,7 +123,36 @@
   </div>
 </section>
 
-<section class="soft" id="play">
+<section class="soft" id="brands">
+  <div class="wrap">
+    <h2>Подходит для Табекса® и других препаратов цитизина 1,5 мг</h2>
+    <p class="sub">Цитизин 1,5 мг продаётся под разными названиями. Если в инструкции та же 25-дневная схема, что выше, — приложение подходит. Таблетки это или капсулы — не важно.</p>
+    <div class="brands">
+      <div class="brand"><b>Табекс® (Tabex®)</b><span>Россия, Украина, Казахстан, Болгария, Польша, Румыния, Сербия</span></div>
+      <div class="brand"><b>Рецигар (Recigar)</b><span>Россия, Украина, Польша</span></div>
+      <div class="brand"><b>Табенова</b><span>Россия</span></div>
+      <div class="brand"><b>Табакетте</b><span>Россия</span></div>
+      <div class="brand"><b>Никуриллы</b><span>Россия</span></div>
+      <div class="brand"><b>Десигартен</b><span>Россия</span></div>
+      <div class="brand"><b>Никозам</b><span>Россия</span></div>
+      <div class="brand"><b>Цитизин</b><span>Россия</span></div>
+      <div class="brand"><b>Desmoxan</b><span>Польша</span></div>
+      <div class="brand"><b>Asmoken</b><span>Германия, Австрия, Швеция</span></div>
+      <div class="brand"><b>Decigatan</b><span>Нидерланды, Бельгия</span></div>
+      <div class="brand"><b>Defumoxan</b><span>Румыния, Чехия</span></div>
+      <div class="brand"><b>Heavis</b><span>Чехия</span></div>
+      <div class="brand"><b>Todacitan · Jablerdiz · Zandraqet</b><span>Испания</span></div>
+      <div class="brand"><b>Defucitan</b><span>Италия</span></div>
+      <div class="brand"><b>Dextazin · Xistab</b><span>Португалия</span></div>
+      <div class="brand"><b>Citidaron · Tuxerdiv</b><span>Ирландия</span></div>
+      <div class="brand"><b>Belnifrem</b><span>Великобритания</span></div>
+      <div class="brand"><b>Cravv</b><span>Канада</span></div>
+    </div>
+    <p class="note">Не подходит: американская экспериментальная схема цитизиниклина (3 мг три раза в день 6–12 недель) — она другая.</p>
+  </div>
+</section>
+
+<section id="play">
   <div class="wrap"><div class="story">
     <h2>Почему его нет в Google Play</h2>
     <p>Должно было быть. Закрытое тестирование пройдено, тестеров хватает, а дальше:</p>
@@ -135,19 +166,19 @@
 </div>
 </section>
 
-<section id="faq">
+<section class="soft" id="faq">
   <div class="wrap">
     <h2>Вопросы</h2>
     <details><summary>Это правда бесплатно?</summary><p>Да. Без рекламы, покупок и регистрации. Исходный код открыт на GitHub под лицензией GPL-3.0.</p></details>
     <details><summary>Приложение собирает данные?</summary><p>Нет. Всё, что вы вводите, остаётся на телефоне. Версия с GitHub делает единственный сетевой запрос — раз в сутки проверяет новую версию на GitHub, и это можно выключить. У версии из F-Droid доступа в интернет нет вовсе. <a href="https://github.com/ivanosh/TabexTracker/blob/main/docs/privacy-policy.md">Политика конфиденциальности</a>.</p></details>
-    <details><summary>Подходит для других препаратов цитизина, не только Табекса®?</summary><p>Приложение следует стандартной 25-дневной схеме цитизина 1,5 мг. Если в инструкции к вашему препарату та же схема — подходит.</p></details>
+    <details><summary>Подходит для других препаратов цитизина, не только Табекса®?</summary><p>Да: Рецигар, Табенова, Табакетте, Никуриллы, Десигартен, Никозам, Цитизин, Desmoxan, Asmoken и другие препараты цитизина 1,5 мг из <a href="#brands">списка выше</a> принимаются по той же 25-дневной схеме. Проверьте инструкцию к своему.</p></details>
     <details><summary>Я уже начал курс. Можно подключиться?</summary><p>Да. Выберите «Уже принимаю», укажите текущий день и сколько таблеток выпили сегодня.</p></details>
     <details><summary>Как установить APK?</summary><p>Нажмите «Скачать APK» на телефоне, откройте файл и разрешите браузеру установку приложений, когда Android спросит. Через <a href="https://github.com/ImranR98/Obtainium">Obtainium</a> обновления будут приходить сами.</p></details>
     <details><summary>Это медицинское изделие?</summary><p>Нет. Оно не ставит диагнозов, не назначает, не рассчитывает и не меняет дозы. Только показывает схему из инструкции и записывает то, что вы отметили.</p></details>
   </div>
 </section>
 
-<section class="soft">
+<section>
   <div class="wrap">
     <div class="warn">
       <h2>⚠️ Сначала посоветуйтесь с врачом или фармацевтом</h2>

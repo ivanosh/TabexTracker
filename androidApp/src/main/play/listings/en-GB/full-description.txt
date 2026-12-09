@@ -25,4 +25,4 @@ This app does not replace medical advice. Before starting, read your medicine's 
 
 🌍 Languages: English, Russian, Ukrainian, Kazakh, Polish, German, Czech, Romanian, Italian, Spanish, French, Portuguese, Dutch, Serbian, Montenegrin, Bulgarian.
 
-Follows the standard schedule of cytisine 1.5 mg products such as Tabex®, Belnifrem, Cytisinicline Adamed and Citidaron. Tabex® is a registered trademark of Sopharma AD; these and all other product names mentioned are trademarks of their respective owners. This app is not affiliated with or endorsed by them.
+Follows the standard 25-day schedule of cytisine 1.5 mg products such as Tabex®, Desmoxan, Recigar, Asmoken, Decigatan, Defumoxan, Heavis, Todacitan, Defucitan, Dextazin, Xistab, Citidaron, Tuxerdiv, Cytisinicline Adamed Pharma, Belnifrem and Cravv. Tabex® is a registered trademark of Sopharma AD; these and all other product names mentioned are trademarks of their respective owners. This app is not affiliated with or endorsed by them.

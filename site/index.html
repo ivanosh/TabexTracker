@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cytisine Tracker: free pill reminder app for the Tabex® (cytisine) course · Android</title>
-  <meta name="description" content="Free, open-source Android app for the 25-day Tabex® / cytisine quit-smoking course: a reminder for every pill, timed from when you actually took the last one. Offline, no ads, no tracking.">
+  <meta name="description" content="Free, open-source Android app for the 25-day Tabex® / cytisine quit-smoking course: a reminder for every pill, timed from when you actually took the last one. Works with Desmoxan, Recigar, Asmoken and other cytisine 1.5 mg brands. Offline, no ads, no tracking.">
   <link rel="canonical" href="https://ivanosh.github.io/TabexTracker/">
   <link rel="alternate" hreflang="en" href="https://ivanosh.github.io/TabexTracker/">
   <link rel="alternate" hreflang="ru" href="https://ivanosh.github.io/TabexTracker/ru/">
@@ -31,6 +31,7 @@
     "license": "https://www.gnu.org/licenses/gpl-3.0.html",
     "downloadUrl": "https://github.com/ivanosh/TabexTracker/releases/latest",
     "image": "https://ivanosh.github.io/TabexTracker/images/banner.png",
+    "keywords": "Tabex, cytisine, cytisinicline, Desmoxan, Recigar, Asmoken, Decigatan, Defumoxan, Heavis, Todacitan, Defucitan, Dextazin, Xistab, Citidaron, Tuxerdiv, Belnifrem, Cravv, quit smoking, pill reminder",
     "inLanguage": ["en", "ru", "uk", "kk", "pl", "bg", "sr", "de", "cs", "ro", "it", "es", "fr", "pt", "nl"]
   }
   </script>
@@ -44,6 +45,7 @@
     <nav>
       <a class="hide-sm" href="#features">Features</a>
       <a class="hide-sm" href="#schedule">Schedule</a>
+      <a class="hide-sm" href="#brands">Brands</a>
       <a class="hide-sm" href="#faq">FAQ</a>
       <a href="https://github.com/ivanosh/TabexTracker">GitHub</a>
       <a class="lang" href="ru/" hreflang="ru" lang="ru">RU</a>
@@ -121,7 +123,31 @@
   </div>
 </section>
 
-<section class="soft" id="play">
+<section class="soft" id="brands">
+  <div class="wrap">
+    <h2>Works with Tabex® and other cytisine 1.5 mg brands</h2>
+    <p class="sub">Cytisine (cytisinicline) 1.5 mg is sold under many names. If your leaflet has the 25-day schedule above, the app fits. Tablets or capsules, it doesn't matter.</p>
+    <div class="brands">
+      <div class="brand"><b>Tabex®</b><span>Bulgaria, Russia, Ukraine, Kazakhstan, Poland, Romania, Serbia</span></div>
+      <div class="brand"><b>Desmoxan</b><span>Poland</span></div>
+      <div class="brand"><b>Recigar</b><span>Poland, Russia, Ukraine</span></div>
+      <div class="brand"><b>Asmoken</b><span>Germany, Austria, Sweden</span></div>
+      <div class="brand"><b>Decigatan</b><span>Netherlands, Belgium</span></div>
+      <div class="brand"><b>Defumoxan</b><span>Romania, Czechia</span></div>
+      <div class="brand"><b>Heavis</b><span>Czechia</span></div>
+      <div class="brand"><b>Todacitan · Jablerdiz · Zandraqet</b><span>Spain</span></div>
+      <div class="brand"><b>Defucitan</b><span>Italy</span></div>
+      <div class="brand"><b>Dextazin · Xistab</b><span>Portugal</span></div>
+      <div class="brand"><b>Citidaron · Tuxerdiv · Cytisinicline Adamed Pharma</b><span>Ireland</span></div>
+      <div class="brand"><b>Belnifrem · Cytisinicline 1.5 mg</b><span>United Kingdom</span></div>
+      <div class="brand"><b>Cravv</b><span>Canada</span></div>
+      <div class="brand"><b>Tabenova · Tabakette · Nikurilly · Desigarten · Nikozam</b><span>Russia</span></div>
+    </div>
+    <p class="note">Not supported: the US investigational cytisinicline regimen (3 mg three times a day for 6–12 weeks), which uses a different schedule.</p>
+  </div>
+</section>
+
+<section id="play">
   <div class="wrap"><div class="story">
     <h2>Why it's not on Google Play</h2>
     <p>It was supposed to be. Closed testing passed with enough testers, and then:</p>
@@ -135,19 +161,19 @@
 </div>
 </section>
 
-<section id="faq">
+<section class="soft" id="faq">
   <div class="wrap">
     <h2>FAQ</h2>
     <details><summary>Is it really free?</summary><p>Yes. No ads, no in-app purchases, no account. The source code is on GitHub under GPL-3.0.</p></details>
     <details><summary>Does it collect any data?</summary><p>No. Everything you enter stays on your phone. The GitHub build makes one kind of network request: a check for a newer version on GitHub, at most once a day, and you can turn it off. The F-Droid build has no internet permission at all. See the <a href="https://github.com/ivanosh/TabexTracker/blob/main/docs/privacy-policy.md">privacy policy</a>.</p></details>
-    <details><summary>Does it work with other cytisine brands, not just Tabex®?</summary><p>It follows the standard 25-day schedule of cytisine 1.5 mg tablets. Other products with the same schedule work the same way. Check your leaflet.</p></details>
+    <details><summary>Does it work with other cytisine brands, not just Tabex®?</summary><p>Yes: Desmoxan, Recigar, Asmoken, Decigatan, Defumoxan, Todacitan, Dextazin, Citidaron, Cravv and the other cytisine 1.5 mg brands in the <a href="#brands">list above</a> use the same 25-day schedule. Check your leaflet.</p></details>
     <details><summary>I already started the course. Can I still use it?</summary><p>Yes. Choose <i>Already taking</i>, enter the current day and the pills you've taken today.</p></details>
     <details><summary>How do I install an APK?</summary><p>Tap <b>Download APK</b> on your phone, open the file and allow your browser to install apps when Android asks. With <a href="https://github.com/ImranR98/Obtainium">Obtainium</a> you get automatic updates instead.</p></details>
     <details><summary>Is this a medical device?</summary><p>No. It doesn't diagnose, prescribe, or calculate or change doses. It shows the leaflet's schedule and records what you log.</p></details>
   </div>
 </section>
 
-<section class="soft">
+<section>
   <div class="wrap">
     <div class="warn">
       <h2>⚠️ Talk to your doctor or pharmacist first</h2>
