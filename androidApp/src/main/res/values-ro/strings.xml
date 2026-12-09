@@ -288,4 +288,16 @@
     <string name="early_pill_title">Prea devreme?</string>
     <string name="early_pill_text">Următorul comprimat este programat la %1$s. Nu se recomandă să luați comprimate mai des decât prevede programul. Îl înregistrați totuși?</string>
     <string name="early_pill_confirm">Înregistrează totuși</string>
+    <string name="update_title">Actualizare disponibilă</string>
+    <string name="update_text">Versiunea %1$s este disponibilă.</string>
+    <string name="update_install">Actualizează</string>
+    <string name="update_later">Mai târziu</string>
+    <string name="update_downloading">Se descarcă actualizarea…</string>
+    <string name="update_permission">Pentru a instala actualizarea, permite acestei aplicații să instaleze aplicații din setări, apoi revino.</string>
+    <string name="update_failed">Actualizarea nu a reușit. Verifică conexiunea la internet și încearcă din nou.</string>
+    <string name="update_up_to_date">Ai cea mai nouă versiune.</string>
+    <string name="update_checking">Se caută actualizări…</string>
+    <string name="settings_auto_update">Caută automat actualizări</string>
+    <string name="settings_check_now">Caută actualizări</string>
+    <string name="settings_version">Versiunea %1$s</string>
 </resources>

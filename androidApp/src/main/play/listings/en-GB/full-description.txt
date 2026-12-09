@@ -1,4 +1,4 @@
-Cytisine Course is a personal reminder and intake log for the fixed 25-day schedule printed in the package leaflet of cytisine 1.5 mg tablets. You log each pill when you take it, and the app reminds you when the next one is due under that schedule.
+Cytisine Tracker is a personal reminder and intake log for the fixed 25-day schedule printed in the package leaflet of cytisine 1.5 mg tablets, such as Tabex®. You log each pill when you take it, and the app reminds you when the next one is due under that schedule.
 
 ⏰ REMINDERS
 • A reminder for every pill of the leaflet's 25-day schedule
@@ -18,11 +18,11 @@ Cytisine Course is a personal reminder and intake log for the fixed 25-day sched
 Works offline. No account, no ads, no data collection: everything stays on your phone.
 
 ℹ️ WHAT THIS APP IS NOT
-Cytisine Course is not a medical device and provides no medical services. It does not diagnose, prescribe, calculate or change doses, and it does not sell or supply medicines. It only shows the standard schedule from the leaflet and records what you log.
+Cytisine Tracker is not a medical device and provides no medical services. It does not diagnose, prescribe, calculate or change doses, and it does not sell or supply medicines. It only shows the standard schedule from the leaflet and records what you log.
 
 ⚠️ IMPORTANT
 This app does not replace medical advice. Before starting, read your medicine's leaflet, check that it uses the same 25-day schedule and consult your doctor or pharmacist. Cytisine is contraindicated, among other things, in acute myocardial infarction or after a recent stroke, unstable angina, severe atherosclerosis, arrhythmias, severe hypertension, pregnancy and breastfeeding, in people under 18 or over 65, and in hypersensitivity to any of the ingredients. If you feel unwell, see a doctor.
 
 🌍 Languages: English, Russian, Ukrainian, Kazakh, Polish, German, Czech, Romanian, Italian, Spanish, French, Portuguese, Dutch, Serbian, Montenegrin, Bulgarian.
 
-Follows the standard schedule of cytisine 1.5 mg products such as Tabex®, Belnifrem, Cytisinicline Adamed and Citidaron. Tabex® is a registered trademark of Sopharma AD; these and all other product names mentioned are trademarks of their respective owners. This app is not affiliated with or endorsed by them.
+Follows the standard 25-day schedule of cytisine 1.5 mg products such as Tabex®, Desmoxan, Recigar, Asmoken, Decigatan, Defumoxan, Heavis, Todacitan, Defucitan, Dextazin, Xistab, Citidaron, Tuxerdiv, Cytisinicline Adamed Pharma, Belnifrem and Cravv. Tabex® is a registered trademark of Sopharma AD; these and all other product names mentioned are trademarks of their respective owners. This app is not affiliated with or endorsed by them.

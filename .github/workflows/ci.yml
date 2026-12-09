@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+
+      - name: Translations and listings
+        run: python3 scripts/check_translations.py
+
+      - name: Ktlint and unit tests
+        run: ./gradlew ktlintCheck :shared:testDebugUnitTest
+
+      # Без секретов release собирается неподписанным — так же, как его соберёт F-Droid.
+      - name: Build both flavors
+        run: ./gradlew :androidApp:assembleGithubDebug :androidApp:assembleFdroidRelease :androidApp:assembleGithubRelease
+
+      - name: F-Droid build has no network access
+        run: |
+          AAPT=$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)aapt2
+          PERMS=$("$AAPT" dump permissions androidApp/build/outputs/apk/fdroid/release/*.apk)
+          echo "$PERMS"
+          if echo "$PERMS" | grep -E "INTERNET|REQUEST_INSTALL_PACKAGES"; then
+            echo "::error::fdroid flavor must not request network or install permissions"
+            exit 1
+          fi
+
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: debug-apk
+          path: androidApp/build/outputs/apk/github/debug/*.apk
+          retention-days: 14

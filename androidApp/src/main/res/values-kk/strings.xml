@@ -284,4 +284,16 @@
     <string name="early_pill_title">Тым ерте ме?</string>
     <string name="early_pill_text">Келесі таблетка — %1$s. Таблетканы кестеден жиі қабылдау ұсынылмайды. Бәрібір белгілеу керек пе?</string>
     <string name="early_pill_confirm">Бәрібір белгілеу</string>
+    <string name="update_title">Жаңарту бар</string>
+    <string name="update_text">%1$s нұсқасы қолжетімді.</string>
+    <string name="update_install">Жаңарту</string>
+    <string name="update_later">Кейінірек</string>
+    <string name="update_downloading">Жаңарту жүктелуде…</string>
+    <string name="update_permission">Жаңартуды орнату үшін баптауларда осы қолданбаға қолданбаларды орнатуға рұқсат беріп, қайта оралыңыз.</string>
+    <string name="update_failed">Жаңарту мүмкін болмады. Интернет байланысын тексеріп, қайталап көріңіз.</string>
+    <string name="update_up_to_date">Сізде соңғы нұсқа.</string>
+    <string name="update_checking">Жаңартулар тексерілуде…</string>
+    <string name="settings_auto_update">Жаңартуларды автоматты түрде тексеру</string>
+    <string name="settings_check_now">Жаңартуларды тексеру</string>
+    <string name="settings_version">Нұсқа %1$s</string>
 </resources>

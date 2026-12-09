@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Cytisine Course</string>
+    <string name="app_name">Cytisine Tracker</string>
 
     <!-- Notifications -->
     <string name="channel_doses_name">Pill reminders</string>
@@ -198,7 +198,7 @@
     <string name="exact_perm_title">Exact alarms</string>
     <string name="exact_perm_text">So reminders arrive right on time, not several minutes late.</string>
     <string name="dnd_title">Do Not Disturb</string>
-    <string name="dnd_text">Optional. If you use Do Not Disturb, add Cytisine Course to its allowed apps so reminders still come through: Modes → Do Not Disturb → Apps.</string>
+    <string name="dnd_text">Optional. If you use Do Not Disturb, add Cytisine Tracker to its allowed apps so reminders still come through: Modes → Do Not Disturb → Apps.</string>
     <string name="status_allowed">Allowed</string>
     <string name="open_settings">Open settings</string>
     <string name="reminders_not_set_title">Reminders may not arrive</string>
@@ -298,4 +298,16 @@
     <string name="early_pill_title">Too early?</string>
     <string name="early_pill_text">The next pill is due at %1$s. Taking pills more often than the schedule is not recommended. Log it anyway?</string>
     <string name="early_pill_confirm">Log anyway</string>
+    <string name="update_title">Update available</string>
+    <string name="update_text">Version %1$s is available.</string>
+    <string name="update_install">Update</string>
+    <string name="update_later">Later</string>
+    <string name="update_downloading">Downloading the update…</string>
+    <string name="update_permission">To install the update, allow this app to install apps in the settings, then come back.</string>
+    <string name="update_failed">Couldn\'t update. Check your internet connection and try again.</string>
+    <string name="update_up_to_date">You have the latest version.</string>
+    <string name="update_checking">Checking for updates…</string>
+    <string name="settings_auto_update">Check for updates automatically</string>
+    <string name="settings_check_now">Check for updates</string>
+    <string name="settings_version">Version %1$s</string>
 </resources>

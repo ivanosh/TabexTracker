@@ -284,4 +284,16 @@
     <string name="early_pill_title">Te vroeg?</string>
     <string name="early_pill_text">De volgende tablet staat gepland om %1$s. Vaker tabletten innemen dan volgens het schema wordt afgeraden. Toch registreren?</string>
     <string name="early_pill_confirm">Toch registreren</string>
+    <string name="update_title">Update beschikbaar</string>
+    <string name="update_text">Versie %1$s is beschikbaar.</string>
+    <string name="update_install">Bijwerken</string>
+    <string name="update_later">Later</string>
+    <string name="update_downloading">Update downloaden…</string>
+    <string name="update_permission">Sta deze app in de instellingen toe om apps te installeren en kom dan terug om de update te installeren.</string>
+    <string name="update_failed">Bijwerken is mislukt. Controleer je internetverbinding en probeer het opnieuw.</string>
+    <string name="update_up_to_date">Je hebt de nieuwste versie.</string>
+    <string name="update_checking">Zoeken naar updates…</string>
+    <string name="settings_auto_update">Automatisch naar updates zoeken</string>
+    <string name="settings_check_now">Naar updates zoeken</string>
+    <string name="settings_version">Versie %1$s</string>
 </resources>

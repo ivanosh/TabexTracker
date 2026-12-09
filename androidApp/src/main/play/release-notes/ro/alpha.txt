@@ -1,1 +1,1 @@
-Nume nou: Cura de citizină. Aplicația este disponibilă acum în 17 limbi. La fiecare deschidere, un nou fapt aleatoriu despre beneficiile renunțării la fumat.
+Aplicația se distribuie acum prin GitHub și Obtainium: versiunea de pe GitHub caută și instalează singură actualizările (se poate dezactiva din setări). Ecranul de start nu se mai strică la font de sistem mare.

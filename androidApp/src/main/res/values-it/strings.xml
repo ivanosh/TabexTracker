@@ -288,4 +288,16 @@
     <string name="early_pill_title">Troppo presto?</string>
     <string name="early_pill_text">La prossima compressa è prevista alle %1$s. Non è consigliato prendere le compresse più spesso dello schema. Registrarla comunque?</string>
     <string name="early_pill_confirm">Registra comunque</string>
+    <string name="update_title">Aggiornamento disponibile</string>
+    <string name="update_text">È disponibile la versione %1$s.</string>
+    <string name="update_install">Aggiorna</string>
+    <string name="update_later">Più tardi</string>
+    <string name="update_downloading">Download dell\'aggiornamento…</string>
+    <string name="update_permission">Per installare l\'aggiornamento, consenti a questa app di installare app nelle impostazioni, poi torna qui.</string>
+    <string name="update_failed">Aggiornamento non riuscito. Controlla la connessione a internet e riprova.</string>
+    <string name="update_up_to_date">Hai la versione più recente.</string>
+    <string name="update_checking">Ricerca aggiornamenti…</string>
+    <string name="settings_auto_update">Cerca aggiornamenti automaticamente</string>
+    <string name="settings_check_now">Cerca aggiornamenti</string>
+    <string name="settings_version">Versione %1$s</string>
 </resources>

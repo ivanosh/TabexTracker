@@ -293,4 +293,16 @@
     <string name="early_pill_title">Не рано?</string>
     <string name="early_pill_text">Следующая таблетка по графику в %1$s. Принимать чаще схемы не рекомендуется. Всё равно отметить?</string>
     <string name="early_pill_confirm">Отметить</string>
+    <string name="update_title">Доступно обновление</string>
+    <string name="update_text">Доступна версия %1$s.</string>
+    <string name="update_install">Обновить</string>
+    <string name="update_later">Позже</string>
+    <string name="update_downloading">Загрузка обновления…</string>
+    <string name="update_permission">Чтобы установить обновление, разрешите этому приложению установку приложений в настройках и вернитесь.</string>
+    <string name="update_failed">Не удалось обновить. Проверьте подключение к интернету и попробуйте ещё раз.</string>
+    <string name="update_up_to_date">У вас последняя версия.</string>
+    <string name="update_checking">Проверка обновлений…</string>
+    <string name="settings_auto_update">Проверять обновления автоматически</string>
+    <string name="settings_check_now">Проверить обновления</string>
+    <string name="settings_version">Версия %1$s</string>
 </resources>

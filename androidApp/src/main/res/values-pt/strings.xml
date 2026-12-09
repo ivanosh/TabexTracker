@@ -288,4 +288,16 @@
     <string name="early_pill_title">Demasiado cedo?</string>
     <string name="early_pill_text">O próximo comprimido está previsto para as %1$s. Não é recomendado tomar comprimidos com mais frequência do que o horário indica. Registar mesmo assim?</string>
     <string name="early_pill_confirm">Registar mesmo assim</string>
+    <string name="update_title">Atualização disponível</string>
+    <string name="update_text">A versão %1$s está disponível.</string>
+    <string name="update_install">Atualizar</string>
+    <string name="update_later">Mais tarde</string>
+    <string name="update_downloading">A transferir a atualização…</string>
+    <string name="update_permission">Para instalar a atualização, permita que esta aplicação instale aplicações nas definições e volte.</string>
+    <string name="update_failed">Não foi possível atualizar. Verifique a ligação à internet e tente novamente.</string>
+    <string name="update_up_to_date">Tem a versão mais recente.</string>
+    <string name="update_checking">A procurar atualizações…</string>
+    <string name="settings_auto_update">Procurar atualizações automaticamente</string>
+    <string name="settings_check_now">Procurar atualizações</string>
+    <string name="settings_version">Versão %1$s</string>
 </resources>

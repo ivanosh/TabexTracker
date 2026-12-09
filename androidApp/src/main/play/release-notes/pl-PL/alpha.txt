@@ -1,1 +1,1 @@
-Nowa nazwa: Kurs cytyzyny. Aplikacja jest dostępna w 17 językach. Przy każdym uruchomieniu nowa losowa ciekawostka o korzyściach z niepalenia.
+Aplikacja jest teraz dostępna na GitHubie i przez Obtainium: wersja z GitHuba sama sprawdza i instaluje aktualizacje (można to wyłączyć w ustawieniach). Ekran startowy nie psuje się już przy dużej czcionce systemowej.

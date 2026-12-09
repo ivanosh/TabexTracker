@@ -292,4 +292,16 @@
     <string name="early_pill_title">Příliš brzy?</string>
     <string name="early_pill_text">Další tableta je na řadě v %1$s. Užívat tablety častěji, než určuje rozpis, se nedoporučuje. Přesto zapsat?</string>
     <string name="early_pill_confirm">Přesto zapsat</string>
+    <string name="update_title">Je k dispozici aktualizace</string>
+    <string name="update_text">Je k dispozici verze %1$s.</string>
+    <string name="update_install">Aktualizovat</string>
+    <string name="update_later">Později</string>
+    <string name="update_downloading">Stahování aktualizace…</string>
+    <string name="update_permission">Pro instalaci aktualizace povolte této aplikaci v nastavení instalovat aplikace a vraťte se.</string>
+    <string name="update_failed">Aktualizace se nezdařila. Zkontrolujte připojení k internetu a zkuste to znovu.</string>
+    <string name="update_up_to_date">Máte nejnovější verzi.</string>
+    <string name="update_checking">Hledání aktualizací…</string>
+    <string name="settings_auto_update">Automaticky hledat aktualizace</string>
+    <string name="settings_check_now">Zkontrolovat aktualizace</string>
+    <string name="settings_version">Verze %1$s</string>
 </resources>

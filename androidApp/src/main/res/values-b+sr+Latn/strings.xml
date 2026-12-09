@@ -302,4 +302,16 @@
     <string name="early_pill_title">Prerano?</string>
     <string name="early_pill_text">Sledeća tableta je predviđena u %1$s. Ne preporučuje se uzimanje tableta češće od rasporeda. Ipak zabeležiti?</string>
     <string name="early_pill_confirm">Ipak zabeleži</string>
+    <string name="update_title">Dostupno ažuriranje</string>
+    <string name="update_text">Dostupna je verzija %1$s.</string>
+    <string name="update_install">Ažuriraj</string>
+    <string name="update_later">Kasnije</string>
+    <string name="update_downloading">Preuzimanje ažuriranja…</string>
+    <string name="update_permission">Da biste instalirali ažuriranje, dozvolite ovoj aplikaciji da instalira aplikacije u podešavanjima i vratite se.</string>
+    <string name="update_failed">Ažuriranje nije uspelo. Proverite internet vezu i pokušajte ponovo.</string>
+    <string name="update_up_to_date">Imate najnoviju verziju.</string>
+    <string name="update_checking">Provera ažuriranja…</string>
+    <string name="settings_auto_update">Automatski proveravaj ažuriranja</string>
+    <string name="settings_check_now">Proveri ažuriranja</string>
+    <string name="settings_version">Verzija %1$s</string>
 </resources>
