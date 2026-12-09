@@ -6,6 +6,7 @@ import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageInstaller
 import android.os.Build
+import android.util.Log
 import androidx.core.content.edit
 import androidx.core.content.pm.PackageInfoCompat
 import java.io.File
@@ -73,6 +74,7 @@ class GithubUpdater(private val app: Application) : AppUpdater {
                 }
             } catch (e: Exception) {
                 if (e is kotlinx.coroutines.CancellationException) throw e
+                Log.w(TAG, "Update check failed", e)
                 mutableState.value = if (manual) UpdateState.Failed else UpdateState.Idle
                 return@launch
             }
@@ -95,6 +97,7 @@ class GithubUpdater(private val app: Application) : AppUpdater {
                 }
             } catch (e: Exception) {
                 if (e is kotlinx.coroutines.CancellationException) throw e
+                Log.w(TAG, "Update download failed", e)
                 mutableState.value = UpdateState.Failed
                 return@launch
             }
@@ -145,14 +148,17 @@ class GithubUpdater(private val app: Application) : AppUpdater {
                 withContext(Dispatchers.IO) { commitSession(file) }
             } catch (e: Exception) {
                 if (e is kotlinx.coroutines.CancellationException) throw e
+                Log.w(TAG, "Update install failed", e)
                 mutableState.value = UpdateState.Failed
             }
         }
     }
 
     private fun fetchReleases(): String {
-        val connection = open("https://api.github.com/repos/${BuildConfig.UPDATE_REPO}/releases?per_page=10")
-        connection.setRequestProperty("Accept", "application/vnd.github+json")
+        val connection = open(
+            "https://api.github.com/repos/${BuildConfig.UPDATE_REPO}/releases?per_page=10",
+            accept = "application/vnd.github+json"
+        )
         return try {
             connection.inputStream.bufferedReader().use { it.readText() }
         } finally {
@@ -235,12 +241,14 @@ class GithubUpdater(private val app: Application) : AppUpdater {
         }
     }
 
-    private fun open(url: String): HttpURLConnection {
+    /** Все заголовки ставятся до `responseCode`: после него соединение уже открыто. */
+    private fun open(url: String, accept: String? = null): HttpURLConnection {
         val connection = URL(url).openConnection() as HttpURLConnection
         connection.connectTimeout = 15_000
         connection.readTimeout = 30_000
         connection.instanceFollowRedirects = true
         connection.setRequestProperty("User-Agent", "CytisineTracker/${BuildConfig.VERSION_NAME} (Android)")
+        if (accept != null) connection.setRequestProperty("Accept", accept)
         val code = connection.responseCode
         if (code != HttpURLConnection.HTTP_OK) {
             connection.disconnect()
@@ -250,6 +258,7 @@ class GithubUpdater(private val app: Application) : AppUpdater {
     }
 
     private companion object {
+        const val TAG = "GithubUpdater"
         const val KEY_AUTO_CHECK = "auto_check"
         const val KEY_LAST_CHECK = "last_check"
         const val KEY_POSTPONED = "postponed_version"

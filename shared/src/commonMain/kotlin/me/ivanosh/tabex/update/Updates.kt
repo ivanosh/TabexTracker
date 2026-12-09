@@ -45,6 +45,12 @@ object UpdateResolver {
     fun parseReleases(body: String): List<GithubRelease> = json.decodeFromString(body)
 
     /**
+     * Текст для окна обновления: только описание изменений. Всё после строки `---`
+     * (инструкция по установке, SHA-256 APK и сертификата) — для страницы релиза.
+     */
+    fun releaseNotes(body: String): String = body.replace("\r\n", "\n").split(Regex("(?m)^---\\s*$")).first().trim()
+
+    /**
      * Самый новый опубликованный (не черновик, не пре-релиз) релиз с APK,
      * если его версия выше [currentVersion]; иначе `null`.
      */
@@ -63,7 +69,7 @@ object UpdateResolver {
             ?.let { (version, release, apk) ->
                 AvailableUpdate(
                     version = version.toString(),
-                    notes = release.body.orEmpty().trim(),
+                    notes = releaseNotes(release.body.orEmpty()),
                     apkUrl = apk.downloadUrl,
                     apkSize = apk.size,
                     sha256 = apk.digest?.takeIf { it.startsWith("sha256:") }?.removePrefix("sha256:")?.lowercase(),
