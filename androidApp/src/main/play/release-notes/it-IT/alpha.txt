@@ -1,1 +1,1 @@
-Corretto il controllo degli aggiornamenti: le versioni 1.3 e 1.3.1 non riuscivano a contattare GitHub. La finestra di aggiornamento ora mostra solo le novità.
+Versione di manutenzione senza modifiche visibili. Se l’app ti ha proposto da sola questo aggiornamento, gli aggiornamenti automatici da GitHub funzionano.
