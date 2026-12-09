@@ -1,1 +1,1 @@
-Nu verkrijgbaar via GitHub en Obtainium: de GitHub-versie zoekt en installeert zelf updates (uit te zetten in de instellingen). Het startscherm wordt nu goed weergegeven met een grote systeemletter.
+Onderhoudsversie zonder zichtbare wijzigingen. Als de app je deze update zelf heeft aangeboden, werken automatische updates via GitHub.

@@ -1,1 +1,1 @@
-Aplikace se nyní šíří přes GitHub a Obtainium: verze z GitHubu sama hledá a instaluje aktualizace (lze vypnout v nastavení). Úvodní obrazovka se už nerozbíjí s velkým systémovým písmem.
+Údržbová verze bez viditelných změn. Pokud vám aplikace tuto aktualizaci sama nabídla, automatické aktualizace z GitHubu fungují.

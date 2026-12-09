@@ -13,8 +13,8 @@ android {
         applicationId = "me.ivanosh.tabex"
         minSdk = libs.versions.minSdk.get().toInt()
         targetSdk = libs.versions.targetSdk.get().toInt()
-        versionCode = 4
-        versionName = "1.3"
+        versionCode = 5
+        versionName = "1.3.1"
     }
 
     // Ключ разработчика хранится вне репозитория: локально — путь из окружения,
