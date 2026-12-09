@@ -1,1 +1,1 @@
-Ahora se distribuye en GitHub y mediante Obtainium: la versión de GitHub busca e instala las actualizaciones por sí sola (se puede desactivar en los ajustes). La pantalla de inicio ya no se rompe con fuentes del sistema grandes.
+Versión de mantenimiento sin cambios visibles. Si la app te ha ofrecido esta actualización por sí sola, las actualizaciones automáticas desde GitHub funcionan.

@@ -1,1 +1,1 @@
-Jetzt über GitHub und Obtainium erhältlich: Die GitHub-Version sucht und installiert Updates selbst (in den Einstellungen abschaltbar). Der Startbildschirm funktioniert jetzt auch mit großer Systemschrift.
+Wartungsversion ohne sichtbare Änderungen. Wenn die App Ihnen dieses Update selbst angeboten hat, funktionieren automatische Updates von GitHub.

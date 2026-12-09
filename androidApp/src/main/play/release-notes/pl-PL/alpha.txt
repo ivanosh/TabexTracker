@@ -1,1 +1,1 @@
-Aplikacja jest teraz dostępna na GitHubie i przez Obtainium: wersja z GitHuba sama sprawdza i instaluje aktualizacje (można to wyłączyć w ustawieniach). Ekran startowy nie psuje się już przy dużej czcionce systemowej.
+Wydanie techniczne bez widocznych zmian. Jeśli aplikacja sama zaproponowała tę aktualizację, automatyczne aktualizacje z GitHuba działają.

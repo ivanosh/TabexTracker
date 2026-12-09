@@ -1,1 +1,1 @@
-New name: Cytisine Tracker. Now distributed on GitHub and via Obtainium: the GitHub version can check for updates and install them itself (can be turned off in Settings). The start screen no longer breaks with large system fonts.
+Maintenance release: no visible changes. If the app offered you this update, automatic updates from GitHub work.

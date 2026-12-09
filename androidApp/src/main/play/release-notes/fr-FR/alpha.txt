@@ -1,1 +1,1 @@
-Désormais distribuée sur GitHub et via Obtainium : la version GitHub recherche et installe elle-même les mises à jour (désactivable dans les paramètres). L’écran d’accueil ne se casse plus avec une grande police système.
+Version de maintenance sans changement visible. Si l’app vous a proposé cette mise à jour d’elle-même, les mises à jour automatiques depuis GitHub fonctionnent.

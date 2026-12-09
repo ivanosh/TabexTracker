@@ -1,1 +1,1 @@
-Aplicația se distribuie acum prin GitHub și Obtainium: versiunea de pe GitHub caută și instalează singură actualizările (se poate dezactiva din setări). Ecranul de start nu se mai strică la font de sistem mare.
+Versiune de întreținere, fără modificări vizibile. Dacă aplicația v-a oferit singură această actualizare, actualizările automate de pe GitHub funcționează.

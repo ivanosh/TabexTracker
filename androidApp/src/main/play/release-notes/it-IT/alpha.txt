@@ -1,1 +1,1 @@
-Ora distribuita su GitHub e tramite Obtainium: la versione GitHub cerca e installa da sola gli aggiornamenti (disattivabile nelle impostazioni). La schermata iniziale non si rompe più con caratteri di sistema grandi.
+Versione di manutenzione senza modifiche visibili. Se l’app ti ha proposto da sola questo aggiornamento, gli aggiornamenti automatici da GitHub funzionano.
